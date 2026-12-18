@@ -507,9 +507,17 @@ export function elevator(b: Build, f: number, east: boolean) {
     light,
     85,
   )
-  b.form('round', 0, 2.531, 0, 7.31, 5.061, 4.799, '#f5eee4', 'marble')
+  b.box(0, 4, 0, 7.31, 2.12, 4.799, '#f5eee4', 'marble')
+  for (const side of [-1, 1]) b.box(side * 2.9, 1.49, 0, 1.48, 2.98, 4.79, '#f5eee4', 'marble')
   for (const dir of [0, Math.PI])
     b.at(0, 0, dir, () => {
+      if (dir === (east ? Math.PI : 0)) {
+        for (const k of [-1, 1]) b.box(k * 2.33, 1.42, 2.383, 2.42, 2.84, 0.088, '#e4d3bf', 'travertine')
+        b.box(0, 3.8, 2.383, 7.02, 2.03, 0.088, '#e4d3bf', 'travertine')
+        b.panel(0, 3.732, 2.46, 3.77, 0.705, tag)
+        b.box(0, 3.292, 2.453, 7.1, 0.024, 0.114, light, 'glow')
+        return
+      }
       b.box(0, 2.399, 2.383, 7.02, 4.78, 0.088, '#e4d3bf', 'travertine')
       for (const y of [0.094, 3.316, 4.117, 4.652]) {
         b.box(0, y, 2.434, 7.03, 0.046, 0.079, trim, 'brass')

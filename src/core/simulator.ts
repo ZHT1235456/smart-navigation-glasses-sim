@@ -1,3 +1,4 @@
+import { LiftVisit } from './lift'
 import {
   closestPortal,
   byId,
@@ -81,6 +82,7 @@ export class Simulator {
   private recentPause?: Memory
   legs: Route = []
   transfer: Transfer | null = null
+  lift?: LiftVisit
   seat?: RestStop
   escort = new Escort()
   journey = new Journey()
@@ -148,6 +150,7 @@ export class Simulator {
   // Navigation keeps the actual aisle approach. Only the wearer's eyes
   // travel over the cushion, so a seat never becomes a traversable shortcut.
   get eyes() {
+    if (this.lift?.crossing) return { ...this.lift.position(this.truth.floor), y: 1.61 }
     const s = this.seat
     if (!s) return { ...this.truth, y: 1.61 + Math.sin(this.walked * 4.8) * 0.019 }
     const p = s.seats[s.visitor]
@@ -339,6 +342,27 @@ export class Simulator {
     if (depth < 0.95 || Math.abs(Math.abs(lane) - 1.155) > 0.84) return false
     return this.board(this.truth.floor + (lane < 0 ? 1 : -1))
   }
+  callLift(direction: number) {
+    const p = this.landing
+    if (
+      !p ||
+      p.kind !== 'lift' ||
+      this.lift?.crossing ||
+      Math.abs(direction) !== 1 ||
+      !levelsOf(this.truth.floor).includes(this.truth.floor + direction)
+    )
+      return false
+    if (this.lift?.port.key === p.key && !this.lift.closing) return false
+    this.lift = new LiftVisit(p, direction)
+    this.onChange()
+    return true
+  }
+  pressFloor(floor: number) {
+    const car = this.lift
+    if (!car?.canSelect(this.truth.floor, floor) || this.transfer) return false
+    car.arrived = false
+    return this.board(floor)
+  }
   board(floor: number) {
     const portal = this.landing
     const from = this.truth.floor
@@ -359,8 +383,14 @@ export class Simulator {
   private ride(dt: number) {
     const trip = this.transfer!
     trip.left -= dt
+    if (this.lift?.crossing) this.lift.open = Math.max(0, this.lift.open - dt / 1.25)
     if (trip.left > 0) return
     const q = trip.to
+    if (this.lift?.crossing) {
+      this.lift.open = 0
+      this.lift.arrived = true
+      this.lift.hold = 14
+    }
     this.transfer = null
     this.truth = point(q)
     this.lastStep = point(q)
@@ -439,6 +469,7 @@ export class Simulator {
   }
   tick(dt: number, dir?: Vec, realDt = dt, pace = 1) {
     if (this.reached) this.secondsAtStop += realDt
+    if (this.lift && !this.transfer && this.lift.update(realDt, this.truth)) this.lift = undefined
     this.advance(dt, dir, pace)
     if (!this.round) this.escort.step(this, dt, realDt)
   }
@@ -462,6 +493,31 @@ export class Simulator {
       else {
         this.settling = Math.max(0, this.settling - dt / 0.77)
         if (!this.settling) this.seat = undefined
+        return
+      }
+    }
+    const car = this.lift
+    if (car && (car.crossing || manual)) {
+      const scale = manual ? (SPEED * dt * pace) / Math.max(1, Math.hypot(dir.x, dir.z)) : 0
+      const before = this.eyes
+      if (car.step(this.truth, (dir?.x ?? 0) * scale, (dir?.z ?? 0) * scale) || car.crossing) {
+        const at = car.position(this.truth.floor)
+        const distance = dist(before, at)
+        this.wasMoving = distance > 0.0001
+        this.walked += distance
+        this.journey.moving(this, dt, this.wasMoving)
+        this.reading = undefined
+        this.detector.reset()
+        if (car.depth < 1.25) {
+          car.crossing = false
+          car.arrived = false
+          car.hold = 3
+          this.truth = at
+          this.lastStep = point(at)
+          this.tracker.transfer(at)
+          this.appendTrail(true)
+          this.onChange()
+        }
         return
       }
     }

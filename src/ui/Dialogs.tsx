@@ -20,7 +20,7 @@ import {
 import { seaName } from '../core/ocean'
 import { Experience } from './Experience'
 import type { Simulator, Mode } from '../core/simulator'
-import { dist, levelsOf, kindNames, level, placesFor, searchText, type Destination } from '../core/mall'
+import { dist, kindNames, placesFor, searchText, type Destination } from '../core/mall'
 import { metrics, type Sample } from '../core/localization'
 import { exportTrace } from '../export'
 import { Modal, Switch, Choice, PlaceRow, since } from './visuals'
@@ -39,7 +39,6 @@ export type Sheet =
   | 'memory'
   | 'destinations'
   | 'reset'
-  | 'ride'
   | 'clear'
   | 'details'
 interface Props {
@@ -325,30 +324,6 @@ export default function Dialogs(props: Props) {
         </footer>
       </Modal>
     )
-  if (sheet === 'ride') {
-    const p = sim.landing
-    if (p?.kind !== 'lift') return null
-    const list = levelsOf(sim.pos.floor).filter((f) => f !== sim.pos.floor)
-    return (
-      <Modal title={'搭乘' + p.name} dismiss={close}>
-        <p>你已到达换层点，选择要前往的楼层。</p>
-        <div className="lift-grid">
-          {list.map((f) => (
-            <button
-              key={f}
-              className={'btn' + (sim.suggestedFloor === f ? ' primary' : '')}
-              onClick={() => {
-                if (sim.board(f)) close()
-              }}
-            >
-              {level(f)}
-              {sim.suggestedFloor === f ? ' · 路线' : ''}
-            </button>
-          ))}
-        </div>
-      </Modal>
-    )
-  }
   if (sheet === 'details')
     return (
       <Modal title={'前往 ' + (sim.goal?.name ?? '目的地')} dismiss={close}>
@@ -439,7 +414,7 @@ export default function Dialogs(props: Props) {
             <kbd>Q / E</kbd>向左或向右转身
             <kbd>触屏</kbd>左侧按住滑动行走，右侧拖动环顾
             <kbd>I</kbd>隐藏或恢复镜片上的辅助提示
-            <kbd>F</kbd>坐下或起身、开始游玩、直梯选层。扶梯直接走入
+            <kbd>F</kbd>坐下或起身、开始游玩。直梯先呼梯，走入后点选楼层。扶梯直接走入
             <kbd>C</kbd>面向附近路人，与对方聊天或询问线索
             <kbd>B / N</kbd>召唤导游或换装、到站后前往下一站
             <kbd>J</kbd>

@@ -1,7 +1,7 @@
 import { useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Check, LayoutGrid } from 'lucide-react'
-import type { Destination } from './core/mall'
+import { level, levelsOf, type Destination } from './core/mall'
 import type { Policy } from './core/route'
 import { interpret, type Turn } from './core/dialogue'
 import type { Mode } from './core/simulator'
@@ -362,10 +362,11 @@ function App() {
     }
   })
   const portal = sim.landing
+  const lift = sim.lift?.port.key === portal?.key ? sim.lift : undefined
   const available = sim.availableSeat
   const exhibit = inRange(sim)
   const machine = !sim.moving && !sim.transfer && !sim.seated ? nearMachine(sim.truth) : undefined
-  const transferNear = portal && !available && (!sim.moving || portal.kind === 'escalator')
+  const transferNear = portal && !available && (!sim.moving || portal.kind === 'escalator' || !!lift)
   const busy = !!sheet || menu || book
   const clear = !busy && !typing && !quiet && !sim.transfer
   return (
@@ -388,7 +389,6 @@ function App() {
         talking={guest}
         blocked={busy || typing || !!guest || !!sim.round || !!sim.lens?.shot}
         paused={busy || !!sim.lens?.shot}
-        openLift={() => change('ride')}
       />
       <Optics />
       {!guest && !sim.round && !sim.lens && (
@@ -423,9 +423,38 @@ function App() {
             </span>
           )}
           {clear && transferNear && portal.kind === 'lift' && !exhibit && !machine && (
-            <button className="optical-action" onClick={() => change('ride')}>
-              <kbd>F</kbd> 搭乘{portal.name}
-            </button>
+            <div className="optical-action lift-action" data-inside={!!lift?.crossing}>
+              {!lift || lift.closing ? (
+                <>
+                  <span>{portal.name}</span>
+                  {levelsOf(sim.truth.floor).includes(sim.truth.floor + 1) && (
+                    <button aria-label="呼叫上行直梯" onClick={() => sim.callLift(1)}>
+                      ▲ 上行
+                    </button>
+                  )}
+                  {levelsOf(sim.truth.floor).includes(sim.truth.floor - 1) && (
+                    <button aria-label="呼叫下行直梯" onClick={() => sim.callLift(-1)}>
+                      ▼ 下行
+                    </button>
+                  )}
+                </>
+              ) : (
+                <span role="status">
+                  {lift.wait > 0
+                    ? (lift.direction > 0 ? '上行' : '下行') + '已呼叫 · 请稍候'
+                    : !lift.ready
+                      ? '正在开门'
+                      : lift.arrived
+                        ? '已到站 · 请走出直梯'
+                        : lift.inside
+                          ? '点击轿厢内的楼层按钮' +
+                            (sim.suggestedFloor != null && !sim.guidancePaused
+                              ? ' · ' + level(sim.suggestedFloor)
+                              : '')
+                          : '门已开 · 请走进直梯'}
+                </span>
+              )}
+            </div>
           )}
           {clear && exhibit && (
             <button className="optical-action" onClick={find}>

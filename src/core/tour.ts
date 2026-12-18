@@ -26,7 +26,7 @@ export function story(p: Destination) {
   if (highlights[p.id]) return highlights[p.id]
   const cue = motifWords(p.name).split(' ')[0]
   if (cue && spot?.room) return '认一认门头上的' + cue + '。下次可以说“去有' + cue + '标志的店”。'
-  if (p.kind === 'lift') return '按 F 可以选择楼层。想避开扶梯，也可以直接说“只坐直梯”。'
+  if (p.kind === 'lift') return '先按上行或下行，开门后走进轿厢，再按楼层按钮。想避开扶梯，也可以直接说“只坐直梯”。'
   if (p.kind === 'escalator') return '面向扶梯，右侧上行，左侧下行。直接走入开放的梯道，我在出口等你。'
   if (p.kind === 'wc') return '这里是公共卫生间。说“原路返回”可以沿来时的路线回去。'
   if (p.kind === 'gate') return '这是' + level(p.floor) + '的' + p.name + '。可以给这里起一个自己熟悉的名字。'

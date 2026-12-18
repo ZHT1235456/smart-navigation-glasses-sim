@@ -91,14 +91,16 @@ export function filmInput({ page, shot, skip, width, height, fps }) {
           await aim(west ? Math.PI : -Math.PI / 2)
           await forward(1200 / moveSpeed, false)
         } else {
-          assert.ok(await page.getByRole('button', { name: /搭乘/ }).count(), 'No boarding prompt')
+          await aim(-portal.face)
           if (station && !showedRide) await shot('抵达换层点', 1.3)
-          await press('f')
-          const menu = page.getByRole('dialog')
-          const floor = menu.getByRole('button', { name: new RegExp('^' + level(next.floor)) })
-          await floor.waitFor()
+          await page
+            .getByRole('button', { name: next.floor > s.truth.floor ? '呼叫上行直梯' : '呼叫下行直梯' })
+            .click()
+          for (let n = 0; n < 60 && !(await page.getByText('门已开 · 请走进直梯').count()); n++)
+            await skip(160)
+          await forward(3850 / moveSpeed, false)
           if (station && !showedRide) await shot(station, 1.96)
-          await floor.click()
+          await press(String(next.floor >= 6 ? next.floor - 5 : next.floor))
         }
         await skip(300)
         const status = page.locator('.ride-status')
@@ -110,6 +112,12 @@ export function filmInput({ page, shot, skip, width, height, fps }) {
         for (let n = 0; n < 160 && (await status.count()); n++) await skip(290)
         assert.equal((await saved()).truth.floor, next.floor)
         if (ride && !showedRide) await shot('到达 ' + level(next.floor), 1.4)
+        if (portal.kind === 'lift') {
+          for (let n = 0; n < 40 && !(await page.getByText('已到站 · 请走出直梯').count()); n++)
+            await skip(160)
+          await aim(Math.PI - portal.face)
+          await forward(3560 / moveSpeed, false)
+        }
         showedRide = true
         continue
       }

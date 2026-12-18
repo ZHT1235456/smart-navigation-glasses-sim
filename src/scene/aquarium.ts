@@ -126,56 +126,21 @@ function threshold(b: Build, floor: number, wash = false) {
 }
 function elevator(b: Build, block: Block, floor: number, h: number) {
   const { x, z, w, d } = block
-  b.box(x, h / 2, z, w, h, d, sea)
+  b.box(x, (h + 2.85) / 2, z, w, h - 2.85, d, sea)
+  for (const side of [-1, 1]) b.box(x + side * 2.33, 1.43, z, 0.94, 2.86, d, sea)
   for (let j = 0; j < 4; j++) {
     b.at(x, z, j * pi * 0.5, () => {
       const span = j % 2 ? d : w,
         depth = (j % 2 ? w : d) * 0.5
       b.at(0, depth, 0, () => {
-        b.box(0, 0.124, 0, span, 0.248, 0.123, brass, 'metal')
-        for (let n = 0; n < 20; n++) b.box((n - 9.5) * span * 0.05, h / 2, 0, 0.091, h, 0.108, smoke, 'metal')
-        if (j !== 2) {
-          b.panel(0, 2.77, 0.077, 2.56, 1.01, letters('直梯   ' + level(floor), 'LIFT', night, led, 91))
+        if (j === 2) {
+          for (const side of [-1, 1]) b.box(side * 1.96, 1.43, 0, 1.68, 2.86, 0.11, night)
+          b.panel(0, 3.668, 0.159, 4.48, 0.88, letters(seaLift.name, 'TIDAL LIFT', night, gold, 96))
           return
         }
-        b.box(0, 1.616, 0, 3.16, 3.23, 0.276, night)
-        for (const s of [-1, 1]) {
-          b.box(0.637 * s, 1.373, 0.177, 1.259, 2.746, 0.114, '#667580', 'metal')
-          b.box(1.371 * s, 1.42, 0.148, 0.134, 2.84, 0.269, brass, 'metal')
-          b.box(1.291 * s, 1.42, 0.28, 0.023, 2.84, 0.067, gold, 'glow')
-          b.box(0.341 * s, 1.371, 0.246, 0.019, 2.732, 0.024, smoke, 'metal')
-        }
-        b.panel(0, 3.668, 0.159, 4.48, 0.88, letters(seaLift.name, 'TIDAL LIFT', night, gold, 96))
-        b.panel(
-          0,
-          2.996,
-          0.183,
-          1.4,
-          0.354,
-          letters(level(floor) + '   ' + (floor === 6 ? '↑' : '↓'), '', night, led, 145),
-        )
-        b.box(1.84, 1.292, 0.172, 0.221, 0.844, 0.061, night)
-        b.ball(1.84, 1.27, 0.227, 0.081, 0.081, 0.037, gold)
-        b.panel(
-          -1.974,
-          1.832,
-          0.168,
-          0.762,
-          1.471,
-          paint(360, 680, (c) => {
-            c.fillStyle = '#102034'
-            c.fillRect(0, 0, 360, 680)
-            c.textAlign = 'center'
-            for (let i = 0; i < 2; i++) {
-              c.fillStyle = floor === 7 - i ? gold : '#e6f8ff'
-              c.font = 'bold 60px Arial'
-              c.fillText(2 - i + 'F', 180, 101 + 302 * i)
-              c.font = '33px "Microsoft YaHei"'
-              c.fillText(i ? '远洋巨幕' : '海藻森林', 180, 167 + 302 * i)
-              c.fillText(i ? '鲨影隧道' : '海龟湾', 180, 218 + 302 * i)
-            }
-          }),
-        )
+        b.box(0, 0.124, 0, span, 0.248, 0.123, brass, 'metal')
+        for (let n = 0; n < 20; n++) b.box((n - 9.5) * span * 0.05, h / 2, 0, 0.091, h, 0.108, smoke, 'metal')
+        b.panel(0, 2.77, 0.077, 2.56, 1.01, letters('直梯   ' + level(floor), 'LIFT', night, led, 91))
       })
     })
   }

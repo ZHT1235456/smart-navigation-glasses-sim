@@ -20,7 +20,6 @@ interface Props {
   paused: boolean
   update: () => void
   quiet: boolean
-  openLift: () => void
   meet: (visitor: Neighbour) => void
   play: (machine: Machine) => void
   find: () => void
@@ -93,7 +92,15 @@ export default function Stage(props: Props) {
     const finder = new ViewFinder()
     finder.warm()
     const see = (next: number, drawn: boolean) => {
-      if (!v || sim.transfer || sim.seat || sim.round || sim.lens || live.current.talking) {
+      if (
+        !v ||
+        sim.lift?.crossing ||
+        sim.transfer ||
+        sim.seat ||
+        sim.round ||
+        sim.lens ||
+        live.current.talking
+      ) {
         finder.reset()
         if (sim.reading?.source === 'view') sim.reading = undefined
         return
@@ -149,7 +156,16 @@ export default function Stage(props: Props) {
         }
       } else finder.reset()
       const fallback = () => {
-        if (!active || sim.transfer || sim.lens || sim.round || sim.seat || live.current.talking) return
+        if (
+          !active ||
+          sim.lift?.crossing ||
+          sim.transfer ||
+          sim.lens ||
+          sim.round ||
+          sim.seat ||
+          live.current.talking
+        )
+          return
         sim.reading = undefined
         if (!scene || !inFrame(scene.place, sim.pos, sim.yaw, v.vertical - 0.067)) return
         if (sim.observe(scene)) live.current.update()
@@ -161,7 +177,16 @@ export default function Stage(props: Props) {
       busy = true
       v.scan()
         .then((r) => {
-          if (!active || sim.transfer || sim.lens || sim.round || sim.seat || live.current.talking) return
+          if (
+            !active ||
+            sim.lift?.crossing ||
+            sim.transfer ||
+            sim.lens ||
+            sim.round ||
+            sim.seat ||
+            live.current.talking
+          )
+            return
           if (!r.fix || !r.place || sim.pos.floor !== r.place.floor) return fallback()
           const anchor = r.place
           if (!consistent(sim.tracker, sim.yaw, anchor, r.fix)) return fallback()
@@ -196,7 +221,7 @@ export default function Stage(props: Props) {
         const angle =
           Number(k.has('e') || k.has('arrowright') || (sim.lens && k.has('d'))) -
           Number(k.has('q') || k.has('arrowleft') || (sim.lens && k.has('a')))
-        if (angle && !state.blocked && !sim.transfer) {
+        if (angle && !state.blocked && (!sim.transfer || sim.lift?.crossing)) {
           sim.yaw = wrap(sim.yaw + angle * dt * (sim.lens ? 0.825 / sim.lens.zoom : 1.923))
         }
         if (!state.blocked && sim.lens && v) {
@@ -270,7 +295,9 @@ export default function Stage(props: Props) {
       ) {
         ui = next
         const guest =
-          !state.blocked && !state.quiet && !sim.moving && !sim.lens ? v?.neighbour(sim) : undefined
+          !state.blocked && !state.quiet && !sim.moving && !sim.lift?.crossing && !sim.lens
+            ? v?.neighbour(sim)
+            : undefined
         near((old) => (old?.seed === guest?.seed ? old : guest))
         state.update()
       }
@@ -298,10 +325,14 @@ export default function Stage(props: Props) {
         return
       if (AXES.includes(k)) {
         ev.preventDefault()
-        if (!ev.repeat && !sim.transfer) keys.current.add(k)
+        if (
+          !ev.repeat &&
+          (!sim.transfer || (sim.lift?.crossing && ['q', 'e', 'arrowleft', 'arrowright'].includes(k)))
+        )
+          keys.current.add(k)
       }
       if (sim.lens) return
-      if (!ev.repeat && k === 'c' && !sim.transfer && !sim.moving) {
+      if (!ev.repeat && k === 'c' && !sim.lift?.crossing && !sim.transfer && !sim.moving) {
         const person = v?.neighbour(sim)
         if (person) state.meet(person)
         else sim.notify(sim.settings.crowd ? '靠近一位路人，面向对方按 C' : '请先在设置中开启客流')
@@ -325,8 +356,9 @@ export default function Stage(props: Props) {
         sim.rest()
         return
       }
-      if (!ev.repeat && k === 'f' && !sim.transfer && !sim.moving && sim.landing?.kind === 'lift')
-        state.openLift()
+      if (!ev.repeat && sim.lift?.inside && /^[0-5]$/.test(k) && !sim.transfer) {
+        if (sim.pressFloor(Number(k) + (sim.sea ? 5 : 0))) release()
+      }
     }
     const up = (ev: KeyboardEvent) => keys.current.delete(ev.key.toLowerCase())
     const blur = () => {
@@ -334,7 +366,8 @@ export default function Stage(props: Props) {
       persist(sim)
     }
     const lockMove = (ev: MouseEvent) => {
-      if (!v || live.current.blocked || sim.transfer || !document.pointerLockElement) return
+      if (!v || live.current.blocked || (sim.transfer && !sim.lift?.crossing) || !document.pointerLockElement)
+        return
       v.rotate(sim, ev.movementX, ev.movementY)
     }
     const loss = (e: Event) => {
@@ -388,7 +421,14 @@ export default function Stage(props: Props) {
       return
     }
     const d = drag.current
-    if (!d || d.id !== e.pointerId || !view.current || document.pointerLockElement || sim.transfer) return
+    if (
+      !d ||
+      d.id !== e.pointerId ||
+      !view.current ||
+      document.pointerLockElement ||
+      (sim.transfer && !sim.lift?.crossing)
+    )
+      return
     const dx = e.clientX - d.x,
       dy = e.clientY - d.y
     if (dx === 0 && dy === 0) return
@@ -415,7 +455,11 @@ export default function Stage(props: Props) {
             sim.lens.request = true
             return
           }
-          if (sim.transfer || (e.pointerType === 'mouse' && e.button !== 0)) return
+          if ((sim.transfer && !sim.lift?.crossing) || (e.pointerType === 'mouse' && e.button !== 0)) return
+          if (sim.landing?.kind === 'lift' && view.current?.pressLift(sim, e.clientX, e.clientY)) {
+            release()
+            return
+          }
           const id = e.pointerId,
             x = e.clientX,
             y = e.clientY

@@ -164,7 +164,7 @@ function zone(pose: Pose) {
 
 type Select = (s: Sheet | null) => void
 export function Guide({ sim: s, change, ask }: { sim: Simulator; change: Select; ask: () => void }) {
-  if (s.transfer) return null
+  if (s.transfer || s.lift?.crossing) return null
   if (s.escort.active && s.reached && (s.escort.pending || s.secondsAtStop < 8))
     return (
       <TourStop

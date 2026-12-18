@@ -12,7 +12,7 @@ import { Finishes } from './finishes'
 import { GuideBody } from './guideBody'
 import { BatchDetail, disposeTree } from './build'
 import { paintPath } from './path'
-import { clamp, closestPortal, dist, heading, wrap, type Pose, type Place } from '../core/mall'
+import { clamp, portalsAt, dist, heading, wrap, type Pose, type Place } from '../core/mall'
 import type { Simulator } from '../core/simulator'
 import type { Route } from '../core/route'
 import { loadModel, observe, signLocation, signHeight, type Scan } from '../vision/observe'
@@ -35,7 +35,7 @@ export class SceneView {
   private activeGame?: ArcadeRound
   private zoom = 0
   private lastTime = 0
-  private cabin?: LiftInterior
+  private cars: LiftInterior[] = []
   private treads = new Treads()
   private readonly waterTime = { value: 0 }
   private details = new BatchDetail()
@@ -149,16 +149,7 @@ export class SceneView {
       this.eyes.updateProjectionMatrix()
       this.dirty = true
     }
-    const trip = sim.transfer
-    if (trip && closestPortal(trip.to).kind === 'lift') {
-      const frame = ['cabin', sim.truth.floor, trip.to.floor, trip.left].join(',')
-      if (!this.dirty && frame === this.lastFrame) return false
-      this.cabin ??= new LiftInterior(sim.sea)
-      this.cabin.render(this.renderer, this.eyes, sim.truth.floor, trip.to.floor, trip.left, trip.total)
-      this.lastFrame = frame
-      this.dirty = false
-      return false
-    }
+    const trip = sim.lift?.crossing ? null : sim.transfer
     // Both lanes belong to the lower landing, including on a downward ride.
     const floor = trip ? Math.min(sim.truth.floor, trip.to.floor) : sim.truth.floor
     const ride = trip
@@ -169,10 +160,7 @@ export class SceneView {
         this.mirror.geometry.dispose()
         this.mirror.geometry = paving(isSea(floor) ? 1 : floor, 124)
       }
-      if (isSea(this.floor) !== isSea(floor)) {
-        this.cabin?.dispose()
-        this.cabin = undefined
-      }
+
       this.floor = floor
       this.mirror.forceUpdate = true
       if (this.model) disposeTree(this.model)
@@ -205,6 +193,10 @@ export class SceneView {
         }
       }
       this.model = this.aquarium?.model ?? buildFloor(floor, this.finishes, this.waterTime, this.mirror)
+      this.cars = portalsAt(floor)
+        .filter((p) => p.kind === 'lift')
+        .map((p) => new LiftInterior(p, floor))
+      for (const car of this.cars) this.model.add(car.group)
       this.openings = this.model.children.filter((child) => child.userData.aperture)
       this.canopy = this.aquarium?.ceiling ?? buildCeiling(floor, this.finishes)
       this.scene.add(this.model, this.canopy)
@@ -226,6 +218,7 @@ export class SceneView {
       this.scene.add(this.people.group)
       this.dirty = true
     }
+    for (const car of this.cars) car.update(sim)
     const eye = sim.eyes
     this.waterTime.value = sim.time
     if (sim.time !== this.lastTime) this.dirty = true
@@ -286,7 +279,7 @@ export class SceneView {
       this.dirty = true
     }
     const frame = [floor, sim.yaw, eye.x, eye.z, eye.y, this.vertical, trip?.left].join(',')
-    this.redrawPath(trip || this.activeGame ? [] : route, floor)
+    this.redrawPath(trip || sim.lift?.crossing || this.activeGame ? [] : route, floor)
     if (frame === this.lastFrame && !this.dirty) return false
     this.lastFrame = frame
     this.dirty = false
@@ -354,6 +347,17 @@ export class SceneView {
     this.vertical = Math.atan2(signHeight(p) - 1.61, dist(sim.pos, sign)) + 0.067
     this.dirty = true
   }
+  pressLift(sim: Simulator, x: number, y: number) {
+    const rect = this.renderer.domElement.getBoundingClientRect()
+    const ray = new T.Raycaster()
+    ray.setFromCamera(
+      document.pointerLockElement
+        ? new T.Vector2()
+        : new T.Vector2((2 * (x - rect.left)) / rect.width - 1, 1 - (2 * (y - rect.top)) / rect.height),
+      this.eyes,
+    )
+    return this.cars.some((car) => car.press(sim, ray))
+  }
   frameSubject(sim: Simulator) {
     if (!this.aquarium || !sim.lens || sim.lens.shot) return
     focusLens(sim.lens, this.aquarium.targets, this.eyes, this.opaque, this.people?.group, this.guide?.group)
@@ -382,7 +386,6 @@ export class SceneView {
     this.aquarium = undefined
     this.opaque = []
     this.guide?.dispose()
-    this.cabin?.dispose()
     this.treads.dispose()
     this.people?.dispose()
     for (const m of this.machines) m.dispose()

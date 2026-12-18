@@ -1,6 +1,6 @@
 import { expect, type Page } from '@playwright/test'
 import { mkdirSync } from 'node:fs'
-import { closestPortal, catalogue, level, heading, dist, type Pose, type Destination } from '../src/core/mall'
+import { closestPortal, catalogue, heading, dist, type Pose, type Destination } from '../src/core/mall'
 import { plan, SPEED, type Policy } from '../src/core/route'
 import { sightline } from '../src/scene/arrival'
 import { signLocation, signHeight } from '../src/vision/observe'
@@ -218,18 +218,69 @@ export async function walk(
       await legs(page, [edge, { ...edge, x: edge.x - (west ? 0 : 0.96), z: edge.z + (west ? 0.96 : 0) }])
       await expect(page.getByRole('dialog')).toHaveCount(0)
     } else {
-      await expect(page.getByRole('button', { name: /搭乘/ })).toBeVisible()
+      const from = path[i - 1]
+      const call = page.getByRole('button', { name: p.floor > from.floor ? '呼叫上行直梯' : '呼叫下行直梯' })
+      await expect(call).toBeVisible()
       await opts.beforeRide?.(p.floor)
-      await page.keyboard.press('f')
-      await page
-        .getByRole('dialog')
-        .getByRole('button', { name: new RegExp('^' + level(p.floor)) })
-        .click()
+      if (p.floor === 2 && from.floor === 1) {
+        // Approach facing the actual up arrow outside the car.
+        await legs(page, [
+          { floor: from.floor, x: p.x + Math.sin(portal.face) * 0.55, z: p.z + Math.cos(portal.face) * 0.55 },
+          from,
+        ])
+        await snap(page, 'lift-hall')
+        const hall = (await page.locator('.stage canvas').boundingBox())!
+        const scale = hall.height / (2 * Math.tan((33 * Math.PI) / 180) * 1.8)
+        await page.mouse.click(
+          hall.x + hall.width / 2 + 1.51 * scale,
+          hall.y + hall.height / 2 + 0.06 * scale,
+        )
+      } else await call.click()
+      await expect(page.locator('.lift-action')).toContainText('请稍候')
+      await expect(page.locator('.lift-action')).toContainText('请走进直梯', { timeout: 35000 })
+      await legs(page, [
+        { floor: from.floor, x: p.x - Math.sin(portal.face), z: p.z - Math.cos(portal.face) },
+      ])
+      await snap(page, p.floor >= 6 ? 'sea-lift-open' : 'lift-open')
+      await page.keyboard.down('w')
+      try {
+        await page.evaluate(async () => {
+          const w = window as InputWindow
+          w.testStride = 130
+          for (let i = 0; i < 16; i++)
+            await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+          w.testStride = undefined
+        })
+        await expect(page.locator('.lift-action')).toContainText('轿厢内')
+      } finally {
+        await page.keyboard.up('w')
+      }
+      await snap(page, p.floor >= 6 ? 'sea-lift-panel' : 'lift-panel')
+      // Click the printed number in the 3D cabin, using the same camera projection as the scene.
+      const box = (await page.locator('.stage canvas').boundingBox())!
+      const focal =
+        box.height / (2 * Math.max(Math.tan((33 * Math.PI) / 180), (0.86 * box.height) / box.width))
+      const index = p.floor >= 6 ? p.floor - 6 : p.floor
+      const scale = focal / (5.035 - 3.56)
+      await page.mouse.click(
+        box.x + box.width / 2 + (index % 2 ? 0.193 : -0.193) * scale,
+        box.y + box.height / 2 + (1.61 - (p.floor >= 6 ? 1.49 : 1.15 + Math.floor(index / 2) * 0.34)) * scale,
+      )
     }
     await expect(page.locator('.ride-status')).toBeVisible()
     await opts.ride?.(p.floor)
     await expect(page.locator('.ride-status')).toHaveCount(0, { timeout: 50000 })
     expect((await saved(page)).truth.floor).toBe(p.floor)
+    if (portal.kind === 'lift') {
+      await expect(page.locator('.lift-action')).toContainText('请走出直梯')
+      await page.keyboard.down('s')
+      try {
+        await expect(page.getByText('已到站 · 请走出直梯')).toHaveCount(0)
+      } finally {
+        await page.keyboard.up('s')
+      }
+      await legs(page, [p])
+    }
   }
   await legs(page, segment)
   expect(dist((await saved(page)).truth, target)).toBeLessThan(0.13)

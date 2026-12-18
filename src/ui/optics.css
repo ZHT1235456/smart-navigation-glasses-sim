@@ -1078,3 +1078,28 @@
     display: inline;
   }
 }
+
+.wearable .lift-action button {
+  color: inherit;
+  background: #ffffff18;
+  border: 1px solid #ffffff44;
+  border-radius: 18px;
+  min-height: 36px;
+  padding: 5px 12px;
+  white-space: nowrap;
+}
+.wearable .lift-action button:hover {
+  background: #ffffff35;
+}
+.wearable .lift-action:has([role='status']) {
+  pointer-events: none;
+}
+
+.wearable .optical-action.lift-action {
+  translate: none;
+  transform: translateX(-50%);
+}
+.wearable .lift-action[data-inside='true'] {
+  bottom: 13vh;
+  font-size: 13px;
+}

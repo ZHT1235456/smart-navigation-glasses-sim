@@ -1,6 +1,8 @@
+import type { Simulator } from '../core/simulator'
+import type { LiftPort } from '../core/lift'
 import * as T from 'three'
-import { Build, disposeTree, paint } from './build'
-import { clamp, closestPortal, level, type Pose } from '../core/mall'
+import { Build, paint } from './build'
+import { clamp, closestPortal, level, levelsOf, type Pose } from '../core/mall'
 
 function metalPanel(base: string, dark: string, bright: string, seed: number) {
   return paint(336, 768, (c) => {
@@ -167,141 +169,139 @@ export function escalatorPose(exit: Pose, up: boolean, t: number) {
 }
 
 export class LiftInterior {
-  private scene = new T.Scene()
+  group: T.Group
   private doors: T.Mesh[] = []
-  private signs: T.Mesh[] = []
-  constructor(sea = false) {
-    const b = new Build(318)
-    this.scene.background = new T.Color('#ded1c1')
-    const sun = new T.DirectionalLight(0xfff2d5, 1.6)
-    sun.position.set(-0.71, 3.2, 1.2)
-    this.scene.add(sun, new T.HemisphereLight(0xfffcef, 0xe7dccc, 2.08))
-    const bronze = '#b5986e',
-      trim = '#665747',
-      light = '#fff5d0'
-    b.box(0, 1.38, -1.71, 3, 2.78, 0.09, '#dcc7a3')
-    b.box(0, -0.032, 0, 2.7, 0.055, 3.4, '#ccbeab')
-    b.box(0, 2.73, 0, 2.7, 0.07, 3.4, '#f6eee0')
-    for (let i = -3; i <= 3; i++) b.box(i * 0.31, 2.672, -0.15, 0.21, 0.036, 2.38, light, 'glow')
-    b.box(0, 2.428, -1.313, 2.69, 0.551, 0.089, bronze, 'metal')
-    b.box(0, 2.396, -1.237, 0.808, 0.298, 0.038, '#423b37')
-    b.box(0, 2.675, -1.204, 2.46, 0.02, 0.161, light, 'glow')
-    b.box(0, 2.149, -1.253, 1.773, 0.044, 0.137, trim)
-    b.box(0, 2.136, -1.202, 1.736, 0.014, 0.028, light, 'glow')
-    b.panel(
-      0,
-      1.135,
-      -1.665,
-      2.582,
-      2.236,
-      paint(768, 636, (c) => {
-        c.fillStyle = '#e1cbb0'
-        c.fillRect(0, 0, 768, 636)
-        for (let i = 0; i < 9; i++) {
-          c.fillStyle = i % 2 ? '#a88870' : '#c4a383'
-          c.fillRect(i * 96, 0, 35, 636)
-        }
-        c.fillStyle = '#6f4529'
-        c.fillRect(110, 166, 548, 178)
-        c.fillStyle = '#fff4dc'
-        c.textAlign = 'center'
-        c.font = 'bold 51px "Microsoft YaHei"'
-        c.fillText(sea ? '澜 汀 水 族 馆' : '云 屿 环 廊', 384, 248)
-        c.font = '23px Arial'
-        c.fillText(sea ? 'T I D A L   H A L L' : 'I S L E    A R C', 384, 298)
-        c.fillStyle = '#f9e4c1'
-        c.fillRect(0, 516, 768, 120)
-      }),
-    )
-    for (const side of [-1, 1]) {
-      this.doors.push(
-        b.panel(
-          side * 0.404,
-          1.069,
-          -1.354,
-          0.801,
-          2.136,
-          metalPanel('#b5a99a', '#827872', '#dccbb2', side * 42),
-        ),
-      )
-      b.panel(side * 1.081, 1.35, -1.221, 0.523, 2.7, metalPanel('#a28b70', '#74634d', '#c7ac85', 584 + side))
-      b.box(side * 0.837, 1.07, -1.265, 0.049, 2.14, 0.153, trim)
-      b.box(side * 0.864, 1.07, -1.189, 0.017, 2.144, 0.022, light, 'glow')
-      b.at(1.335 * side, 0, (-side * Math.PI) / 2, () => {
-        b.box(0, 1.345, 0, 3.42, 2.69, 0.087, '#996949')
-        for (let j = -11; j <= 11; j++) b.box(j * 0.145, 1.35, 0.041, 0.021, 2.7, 0.023, '#714e35')
-        b.box(0, 2.57, 0.066, 3.16, 0.061, 0.08, light, 'glow')
-        b.box(0, 1.46, 0.071, 3.1, 1.85, 0.047, '#996c4f')
-        b.box(0, 0.86, 0.154, 2.41, 0.068, 0.071, bronze, 'metal')
-        for (const s of [-1, 1]) b.box(s * 0.99, 0.86, 0.103, 0.045, 0.05, 0.085, trim)
-      })
-      const controls = paint(224, 834, (c) => {
-        c.fillStyle = '#443b36'
-        c.fillRect(0, 0, 224, 834)
-        c.strokeStyle = '#dac7a7'
-        c.lineWidth = 2
-        c.strokeRect(9, 9, 206, 816)
-        c.textAlign = 'center'
-        c.fillStyle = '#fff2d7'
-        c.font = 'bold 29px Arial'
-        c.fillText(sea ? 'TIDAL' : 'ISLE ARC', 112, 67)
-        c.font = '17px "Microsoft YaHei"'
-        c.fillText(sea ? '澜 汀 水 族 馆' : '云 屿 环 廊', 112, 104)
-        for (let f = 0; f < (sea ? 2 : 6); f++) {
-          const i = (sea ? 1 : 5) - f,
-            x = 66 + (i % 2) * 92,
-            y = 218 + Math.floor(i / 2) * 138
-          c.beginPath()
-          c.arc(x, y, 33, 0, Math.PI * 2)
-          c.stroke()
-          c.font = 'bold 25px Arial'
-          c.fillText(level(sea ? f + 6 : f), x, y + 8)
-        }
-        c.fillStyle = '#d6c3a6'
-        c.fillRect(38, 595, 148, 2)
-        c.font = '21px "Microsoft YaHei"'
-        c.fillText('◀ ▶    ▶ ◀', 112, 671)
-        c.font = '18px "Microsoft YaHei"'
-        c.fillText('请留意脚下', 112, 765)
-      })
-      b.panel(side * 1.069, 1.34, -1.195, 0.278, 1.076, controls)
-    }
-    for (let floor = 0; floor < (sea ? 2 : 6); floor++) {
-      const tex = paint(396, 144, (c) => {
-        c.fillStyle = '#332e2d'
-        c.fillRect(0, 0, 396, 144)
-        c.fillStyle = '#ffe8b5'
-        c.font = 'bold 90px Arial'
-        c.textAlign = 'center'
-        c.fillText(level(sea ? floor + 6 : floor), 194, 104)
-      })
-      this.signs.push(b.panel(0, 2.395, -1.211, 0.776, 0.264, tex))
-    }
-    this.scene.add(b.finish())
-  }
-  render(
-    renderer: T.WebGLRenderer,
-    camera: T.PerspectiveCamera,
-    from: number,
-    to: number,
-    left: number,
-    total: number,
+  private keys: { mesh: T.Mesh; hall: boolean; value: number }[] = []
+  private displays: { floor: number; mesh: T.Mesh }[] = []
+  constructor(
+    readonly port: LiftPort,
+    floor: number,
   ) {
-    const open = 1 - smooth(clamp(Math.min(left, total - left) / 2.4, 0, 1))
-    this.doors.forEach((mesh, i) => {
-      mesh.position.x = (i === 0 ? -1 : 1) * (0.404 + open * 0.79)
-    })
-    const t = clamp((total - left - 3) / (total - 6), 0, 1)
-    const at = Math.round(from + (to - from) * smooth(t))
-    this.signs.forEach((m, i) => {
-      m.visible = i === (at >= 6 ? at - 6 : at)
-    })
-    camera.position.set(0, 1.61 + Math.sin(Math.PI * 2 * t) * 0.009, 0.59)
-    camera.rotation.set(0.022, 0, 0, 'YXZ')
-    camera.updateMatrixWorld()
-    renderer.render(this.scene, camera)
+    const b = new Build(518)
+    const sea = floor >= 6,
+      trim = sea ? '#90d5de' : '#d7ac77',
+      accent = sea ? '#c5fcff' : '#fff1ca',
+      dark = sea ? '#132c43' : '#453630'
+    const wall = sea ? '#20415a' : '#875a40'
+    const levels = levelsOf(floor)
+    const label = (text: string, size = 76) =>
+      paint(384, 144, (c) => {
+        c.fillStyle = '#141b21'
+        c.fillRect(0, 0, 384, 144)
+        c.fillStyle = accent
+        c.textAlign = 'center'
+        c.font = 'bold ' + size + 'px Arial, Microsoft YaHei'
+        c.fillText(text, 192, 98)
+      })
+    const key = (x: number, y: number, z: number, hall: boolean, value: number) => {
+      const icon = hall ? (value > 0 ? '▲' : '▼') : level(value)
+      const tex = paint(192, 192, (c) => {
+        const rim = c.createLinearGradient(38, 12, 141, 181)
+        for (const [at, color] of [
+          [0, '#fff9e8'],
+          [0.23, trim],
+          [0.52, '#635a52'],
+          [0.73, accent],
+          [1, trim],
+        ] as const)
+          rim.addColorStop(at, color)
+        c.fillStyle = rim
+        c.beginPath()
+        c.arc(96, 96, 90, 0, 2 * Math.PI)
+        c.fill()
+        const face = c.createLinearGradient(0, 17, 0, 172)
+        face.addColorStop(0, '#42474b')
+        face.addColorStop(0.65, '#1b2026')
+        face.addColorStop(1, '#0a1014')
+        c.fillStyle = face
+        c.beginPath()
+        c.arc(96, 96, 84, 0, 2 * Math.PI)
+        c.fill()
+        c.lineWidth = 3
+        c.strokeStyle = trim
+        c.beginPath()
+        c.arc(96, 96, 80, 0, 2 * Math.PI)
+        c.stroke()
+        c.fillStyle = '#fff'
+        c.font = 'bold 66px Arial'
+        c.textAlign = 'center'
+        c.fillText(icon, 96, 118)
+      })
+      const mesh = b.panel(x, y, z, 0.25, 0.25, tex)
+      mesh.material.alphaTest = 0.5
+      this.keys.push({ mesh, hall, value })
+    }
+    // The exterior sill and both faces of the car door share one opening.
+    b.box(0, 0.018, -3.5, 3.57, 0.036, 3.6, '#c0b4a2', 'marble')
+    b.box(0, 2.8, -3.54, 3.62, 0.14, 3.46, dark)
+    b.box(0, 2.716, -3.52, 2.77, 0.025, 2.55, accent, 'glow')
+    b.box(0, 1.4, -5.25, 3.62, 2.8, 0.1, wall, 'oak')
+    b.box(0, 1.4, -5.17, 1.08, 2.65, 0.11, trim, 'brass')
+    b.box(0, 1.4, -5.09, 1, 2.58, 0.08, '#192026', 'metal')
+    b.box(0, 2.91, -2.08, 2.53, 0.41, 0.31, dark)
+    for (const side of [-1, 1]) {
+      b.box(side * 1.17, 1.38, -2.08, 0.14, 2.76, 0.31, trim, 'brass')
+      b.box(side * 1.095, 1.38, -1.91, 0.026, 2.72, 0.035, accent, 'glow')
+      b.box(side * 1.46, 1.37, -2.27, 0.75, 2.74, 0.075, dark, 'metal')
+      b.box(side * 1.78, 1.37, -3.68, 0.12, 2.74, 3.19, wall, 'oak')
+      b.box(side * 1.68, 1.68, -3.72, 0.04, 1.57, 2.72, sea ? '#47738b' : '#c39f7e', 'satin')
+      b.box(side * 1.58, 0.91, -3.72, 0.083, 0.073, 2.62, trim, 'brass')
+      for (let i = 0; i < 8; i++)
+        b.box(side * (0.67 + 0.135 * i), 1.37, -5.16, 0.042, 2.74, 0.07, trim, 'brass')
+      const door = b.panel(
+        side * 0.555,
+        1.36,
+        -2.13,
+        1.106,
+        2.72,
+        metalPanel(sea ? '#7497a7' : '#b5a99a', '#706c69', sea ? '#bde4f7' : '#dccbb2', side * 42),
+      )
+      door.material.side = T.DoubleSide
+      this.doors.push(door)
+    }
+    for (let i = 0; i < 4; i++) b.box(0, 0.041, -1.92 - i * 0.064, 2.21, 0.012, 0.023, dark, 'metal')
+    b.box(1.51, 1.39, -1.92, 0.38, 0.83, 0.11, trim, 'brass')
+    b.box(1.51, 1.39, -1.84, 0.32, 0.77, 0.064, '#192026', 'metal')
+    for (const sign of [1, -1])
+      if (levels.includes(floor + sign)) key(1.51, 1.39 + sign * 0.16, -1.8, true, sign)
+    for (const f of levels) {
+      const index = levels.length - 1 - levels.indexOf(f)
+      key(index % 2 ? 0.193 : -0.193, sea ? 1.49 : 1.15 + Math.floor(index / 2) * 0.34, -5.035, false, f)
+      for (const [y, z] of [
+        [2.9, -1.912],
+        [2.27, -5.035],
+      ])
+        this.displays.push({ floor: f, mesh: b.panel(0, y, z, 0.82, 0.31, label(level(f))) })
+    }
+    b.panel(0, 0.68, -5.036, 0.85, 0.31, label(sea ? '潮 汐 直 梯' : '云 屿 环 廊', 49))
+    this.group = b.finish()
+    this.group.position.set(port.x, 0, port.z)
+    this.group.rotation.y = port.face
   }
-  dispose() {
-    disposeTree(this.scene)
+  update(s: Simulator) {
+    const visit = s.lift?.port.key === this.port.key ? s.lift : undefined
+    const trip = visit?.crossing ? s.transfer : null
+    const t = trip ? clamp((trip.total - trip.left - 1.3) / (trip.total - 2), 0, 1) : 0
+    const at = trip ? Math.round(s.truth.floor + (trip.to.floor - s.truth.floor) * smooth(t)) : s.truth.floor
+    const waiting = visit && visit.wait > 1.1
+    for (const d of this.displays)
+      d.mesh.visible = d.floor === (waiting ? s.truth.floor + visit.direction : at)
+    this.doors.forEach((m, i) => (m.position.x = (i ? 1 : -1) * (0.555 + smooth(visit?.open ?? 0) * 1.11)))
+    for (const k of this.keys) {
+      const lit = k.hall
+        ? visit && !visit.crossing && visit.direction === k.value
+        : trip?.to.floor === k.value
+      ;(k.mesh.material as T.MeshBasicMaterial).color.set(
+        lit ? '#70ffcb' : !k.hall && k.value === at ? '#777777' : '#ffffff',
+      )
+    }
+  }
+  press(s: Simulator, ray: T.Raycaster) {
+    if (s.landing?.key !== this.port.key || s.transfer) return false
+    for (const k of this.keys) {
+      if (k.hall === !!s.lift?.crossing || !ray.intersectObject(k.mesh, false).length) continue
+      return k.hall ? s.callLift(k.value) : s.pressFloor(k.value)
+    }
+    return false
   }
 }
