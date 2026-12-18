@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <title>第一人称美术校验</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      main {
+        position: absolute;
+        inset: 0;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <main><canvas></canvas></main>
+    <script type="module">
+      import { SceneView } from '/src/scene/view.ts'
+      import { Simulator } from '/src/core/simulator.ts'
+      import { walkable } from '/src/core/geometry.ts'
+      import { wrap, dist } from '/src/core/mall.ts'
+      const canvas = document.querySelector('canvas')
+      const view = new SceneView(canvas, canvas.parentElement)
+      window.studyView = view
+      const tick = () => new Promise((resolve) => requestAnimationFrame(resolve))
+      let visitor, shot
+      const step = (u) => {
+        const { a, b, seconds } = shot
+        const t = u * u * (3 - 2 * u)
+        const mix = (i) => a[i] + (b[i] - a[i]) * t
+        const p = { floor: shot.floor ?? (shot.ride ? 2 : 1), x: mix(0), z: mix(1) }
+        if (shot.ride)
+          visitor.transfer = { to: { floor: p.floor - 1, x: -13, z: -9.4 }, total: 10, left: 8.4 - seconds * u }
+        if (!walkable(p)) throw new Error(shot.label + ' 超出行走通道 ' + JSON.stringify(p))
+        visitor.walked += dist(visitor.truth, p)
+        visitor.truth = p
+        visitor.time = seconds * u
+        visitor.yaw = wrap(a[2] + wrap(b[2] - a[2]) * t)
+        view.vertical = mix(3) + 0.067
+        view.refresh()
+        view.render(visitor, [])
+      }
+      window.startClip = async (config) => {
+        shot = config
+        visitor = new Simulator('personal', {
+          x: shot.a[0],
+          z: shot.a[1],
+          floor: shot.floor ?? (shot.ride ? 2 : 1),
+        })
+        view.reflect(true)
+        step(0)
+        await view.ready()
+        for (let i = 0; i < 9; i++) {
+          step(0)
+          await tick()
+        }
+      }
+      window.frame = (u) => {
+        step(u)
+        return view.renderer.getContext().getError()
+      }
+    </script>
+  </body>
+</html>

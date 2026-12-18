@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+  <head>
+    <title>行人模型校验</title>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        margin: 0;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import * as T from 'three'
+      import { Person, shopperTemplate, COSTUMES } from '/src/scene/person.ts'
+      const renderer = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true })
+      document.body.appendChild(renderer.domElement)
+      const scene = new T.Scene()
+      const sun = new T.DirectionalLight(0xfff2de, 1.76)
+      sun.position.set(-40, 75, 23)
+      scene.add(sun, new T.HemisphereLight(0xfffdfa, 0xe6dfe8, 1.93))
+      const fill = new T.DirectionalLight(0xe5eaff, 0.67)
+      fill.position.set(14, 20, -23)
+      scene.add(fill)
+      scene.fog = new T.FogExp2(0xf2ece0, 0.009)
+      const list = await Promise.all(
+        Array.from({ length: COSTUMES }, async (_, id) => {
+          const actor = new Person(await shopperTemplate(id), id, id, 17912 + id * 68473, 1, 1)
+          return actor
+        }),
+      )
+      // A neutral studio backdrop is only used for the head-turn reel.
+      const studio = document.createElement('canvas')
+      studio.width = studio.height = 512
+      const c = studio.getContext('2d')
+      const light = c.createRadialGradient(173, 185, 16, 238, 280, 411)
+      light.addColorStop(0, '#fffaf1')
+      light.addColorStop(0.71, '#e5dbce')
+      light.addColorStop(1, '#c5b6a8')
+      c.fillStyle = light
+      c.fillRect(0, 0, 512, 512)
+      const wall = new T.CanvasTexture(studio)
+      wall.colorSpace = T.SRGBColorSpace
+      window.pose = ({
+        ids,
+        eyeClose,
+        width,
+        height,
+        cols = ids.length,
+        span = 0.34,
+        top = 1.8,
+        yaw = 0,
+        phase = 0.14,
+        time = 2.5,
+        motion = 0,
+        glance = 0,
+        dist = 2,
+        orbit = 0,
+        pitch = 0,
+        focusZ = 0,
+        phone = 0,
+        greeting = 0,
+        film = false,
+        color = 0xe6ded3,
+      }) => {
+        let rows = Math.ceil(ids.length / cols)
+        const w = width / cols,
+          h = height / rows,
+          half = span / 2,
+          side = (half * w) / h
+        if (renderer.domElement.width !== width || renderer.domElement.height !== height)
+          renderer.setSize(width, height)
+        scene.background = film ? wall : null
+        renderer.setClearColor(color)
+        renderer.setScissorTest(true)
+        const cam = new T.OrthographicCamera(-side, side, half, -half, 0.1, 9)
+        for (let i = 0; i < ids.length; i++) {
+          let a = list[ids[i]]
+          scene.add(a.root)
+          const choose = (v) => (Array.isArray(v) ? v[i] : v)
+          const angle = choose(orbit),
+            tilt = choose(pitch),
+            z = choose(focusZ)
+          cam.position.set(
+            -2.3 * Math.sin(angle) * Math.cos(tilt),
+            top - half + 2.3 * Math.sin(tilt),
+            z + 2.3 * Math.cos(angle) * Math.cos(tilt),
+          )
+          cam.lookAt(0, top - half, z)
+          a.root.rotation.y = choose(yaw)
+          a.animate(choose(dist), choose(time), choose(phase), choose(motion), choose(glance))
+          if (film) a.social(choose(time), 0, choose(phone), choose(greeting), choose(greeting), true)
+          if (eyeClose !== undefined) a.setExpression(choose(eyeClose), 0, 0, 0)
+          let x = (i % cols) * w,
+            y = height - (1 + Math.floor(i / cols)) * h
+          renderer.setViewport(x, y, w, h)
+          renderer.setScissor(x, y, w, h)
+          renderer.render(scene, cam)
+          scene.remove(a.root)
+        }
+      }
+    </script>
+  </body>
+</html>

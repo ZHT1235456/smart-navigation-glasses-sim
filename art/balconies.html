@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><link rel="icon" href="data:,"><title>环廊橱窗烘焙</title></head>
+<body>
+<script type="module">
+  import * as T from 'three'
+  import {Build,disposeTree} from '/src/scene/build.ts'
+  import {Finishes} from '/src/scene/finishes.ts'
+  import {shop} from '/src/scene/shops.ts'
+  import {floors} from '/src/core/mall.ts'
+
+  // Bake our own display geometry once. Higher floors can use a single
+  // cylindrical backdrop instead of drawing eighty additional interiors.
+  window.bake=async()=>{
+    const w=448,h=205
+    const canvas=document.createElement('canvas')
+    canvas.width=w*8;canvas.height=h*10
+    const dst=canvas.getContext('2d',{alpha:false})
+    const surfaces=new Finishes(()=>{},true)
+    await surfaces.ready
+    const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+    renderer.setSize(2*w,2*h)
+    const camera=new T.OrthographicCamera(-5.38,5.38,2.235,-2.235,.1,45)
+    camera.position.set(0,2.235,17)
+    const scene=new T.Scene()
+    scene.background=new T.Color('#ede0c9')
+    const sun=new T.DirectionalLight(0xfff4d8,1.64)
+    sun.position.set(-4,7,4)
+    scene.add(sun,new T.HemisphereLight(0xfffefa,0xeee2e1,1.74))
+    for(let f=1;f<=5;f++){
+      const units=floors[f].filter(s=>s.room).sort((a,b)=>a.x-b.x)
+      if(units.length!==16)throw Error('Unexpected bay count')
+      for(let half=0;half<2;half++){
+        const stores=units.slice(half*8,half*8+8)
+        const bearing=p=>Math.atan2(p.z,p.x-(half?17:-16))
+        stores.sort((p,q)=>bearing(p)-bearing(q))
+        for(const [index,p] of stores.entries()){
+          const b=new Build(5198+f*61+index+half*23,surfaces)
+          shop(b,{...p,face:0,x:0,z:7.6,room:{x:0,z:0,w:10.96,d:8.66}})
+          const group=b.finish()
+          scene.add(group)
+          renderer.render(scene,camera)
+          dst.drawImage(renderer.domElement,w*index,h*((f-1)*2+half),w,h)
+          disposeTree(group)
+        }
+      }
+    }
+    surfaces.dispose();renderer.dispose()
+    return canvas.toDataURL('image/webp',.948).split(',')[1]
+  }
+</script>
+</body>
+</html>

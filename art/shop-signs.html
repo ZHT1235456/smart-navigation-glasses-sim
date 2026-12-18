@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>店招图鉴 · 云屿环廊</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3efe8;color:#38291f;font-family:"Microsoft YaHei UI",sans-serif}
+main{width:min(1350px,94vw);margin:0 auto;padding:38px 0}
+header{display:flex;align-items:end;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;padding:0 0 26px}
+.eyebrow{letter-spacing:.24em;font-weight:700;color:#8c492d;font-size:12px}
+h1{font-family:"STKaiti","KaiTi",serif;font-size:clamp(42px,6vw,72px);margin:.16em 0 .12em}
+p{margin:0;color:#695647;line-height:1.8;font-size:14px}
+input,button,select{font-size:15px;font-family:inherit;accent-color:#973e19}
+input,select,.toggle{border:1px solid #cfc3b0;background:#fffcf6;min-height:45px;padding:10px 15px;border-radius:12px;color:inherit}
+.tools,aside,nav,footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tools{justify-content:space-between;padding:12px 0;border-block:1px solid #d4c7b7;margin-bottom:22px}
+aside{display:flex;gap:12px}
+aside input{width:min(320px,89vw)}
+button{cursor:pointer;color:inherit;border:0;background:none}
+nav button{font-size:14px;border-radius:10px;padding:9px 17px}
+nav button[aria-pressed=true],.toggle[aria-pressed=true]{color:#fff7e6;background:#71341d}
+nav button:hover,.toggle:hover{box-shadow:inset 0 0 0 1px #ad7142}
+section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(390px,100%),1fr));gap:18px}
+section button{display:grid;align-content:start;background:#fffdf9;overflow:hidden;border-radius:14px;box-shadow:0 2px 4px #61382012;padding:0;text-align:left}
+section button:is(:hover,:focus-visible){box-shadow:0 5px 16px #664d3426;outline:#ab723f solid 2px}
+header>b{font-size:13px;color:#776458;font-weight:500}
+img{display:block;width:100%;height:auto}
+.panel{aspect-ratio:16/3}
+.art{height:46px;width:46px;border-radius:15px}
+footer{padding:16px 17px;justify-content:space-between}
+footer>span{display:flex;align-items:center;gap:13px}
+b{font-weight:700;display:block;font-size:16px}
+small{display:block;font-size:13px;color:#86654e;margin-top:4px}
+em{font-size:13px;color:#724428;background:#f9f2e8;font-style:normal;border-radius:8px;padding:6px 8px}
+.only{grid-template-columns:repeat(auto-fill,minmax(min(138px,100%),1fr));gap:11px}
+.only button{padding:12px;justify-items:center;text-align:center}
+.only button b{font-size:14px;margin-top:6px}
+.only .art{width:100%;height:auto}
+dialog{max-width:min(1060px,96vw);max-height:88vh;border:none;color:inherit;border-radius:20px;padding:0;overflow:auto;background:#fffdf8}
+dialog::backdrop{background:#301d18ba;backdrop-filter:blur(7px)}
+dialog header{align-items:center;padding:16px 23px}
+dialog header button{width:39px;height:39px;border:1px solid #d6c9b7;border-radius:14px;font-size:20px}
+dialog header button:hover{background:#f8ecd8}
+dialog nav{gap:6px}
+.details{display:flex;align-items:center;justify-content:flex-start;gap:27px;padding:26px}
+.details .art{width:clamp(78px,13vw,182px);height:auto;border-radius:50%}
+.details h2{font-size:24px;margin:0 0 6px}
+q{display:block;margin:8px 0;color:#71371e;font-weight:bold}
+#empty{padding:32px 0;text-align:center}
+@media(max-width:600px){main{padding:20px 0}nav{gap:3px}nav button{font-size:13px;padding:10px 12px}.details{gap:14px;padding:17px}.details h2{font-size:18px}footer{padding:12px}dialog header{padding:12px 16px}.tools{margin-bottom:12px}section{gap:12px}}
+</style>
+</head>
+<body><main>
+<header><div><div class="eyebrow">云屿环廊　／　虚构商户</div><h1>店招图鉴</h1><p>按图形认店。点击店招，看看灯箱上的标志，也能找到问路的说法。</p></div><b id="count"></b></header>
+<div class="tools"><nav aria-label="楼层"></nav><aside><input type="search" aria-label="搜索店招" placeholder="搜索店名或图案，如铃铛、鲸尾"><button class="toggle" aria-pressed="false">只看商标</button></aside></div>
+<section></section>
+<p id="empty" hidden>没有找到这家店，换一个图案或切回全部楼层试试。</p>
+<dialog><header><b id="current"></b><nav><button title="上一家" aria-label="上一家">‹</button><button title="下一家" aria-label="下一家">›</button><button title="关闭" aria-label="关闭">×</button></nav></header><div id="preview"></div></dialog>
+</main><script>
+const rows=__PLATES__;
+const $=s=>document.querySelector(s), dialog=$('dialog'), search=$('input'), list=$('section')
+let floor='全部',icons=false,entries=[],index=0
+const logo=e=>'<img class="art" alt="'+e.name+'商标" src="'+e.blade+'">'
+const sign=e=>'<img class="panel" alt="'+e.name+'店招" src="'+e.panel+'">'
+const levels=e=>'<em>'+e.floors.join(' · ')+'</em>'
+function show(i){
+ index=(i+entries.length)%entries.length
+ const e=entries[index]
+ $('#current').textContent=(index+1)+' ／ '+entries.length+' 家'
+ $('#preview').innerHTML=sign(e)+'<div class="details">'+logo(e)+'<div><h2>'+e.name+'　'+levels(e)+'</h2><p>'+e.en+'　·　'+e.kind+'</p><q>去有'+e.words[0]+'图案的店</q><p>也可以试试“带我去'+e.name+'”。</p></div></div>'
+ if(!dialog.open)dialog.showModal()
+}
+const floors=['全部','B1','1F','2F','3F','4F','5F']
+$('.tools nav').innerHTML=floors.map(f=>'<button>'+f+'</button>').join('')
+function draw(){
+ document.querySelectorAll('.tools nav button').forEach((b,i)=>{b.setAttribute('aria-pressed',floors[i]===floor);b.onclick=()=>{floor=floors[i];draw()}})
+ const str=search.value.trim().replace(/\s/g,'').toLowerCase()
+ entries=rows.filter(r=>(floor==='全部'||r.floors.includes(floor))&&[r.name,r.en,r.kind,...r.words].some(s=>s.replace(/\s/g,'').toLowerCase().includes(str)))
+ list.className=icons?'only':''
+ list.replaceChildren(...entries.map((e,i)=>{
+  const b=document.createElement('button')
+  b.setAttribute('aria-label',e.name)
+  b.innerHTML=icons?logo(e)+'<b>'+e.name+'</b>':sign(e)+'<footer><span>'+logo(e)+'<span><b>'+e.name+'</b><small>'+e.words[0]+'</small></span></span>'+levels(e)+'</footer>'
+  b.onclick=()=>show(i)
+  return b
+ }))
+ $('#count').textContent=entries.length+' 家商户　／　'+entries.reduce((n,e)=>n+e.floors.filter(f=>floor==='全部'||f===floor).length,0)+' 个铺位'
+ $('#empty').hidden=entries.length>0
+}
+search.oninput=draw
+$('.toggle').onclick=()=>{icons=!icons;$('.toggle').setAttribute('aria-pressed',icons);draw()}
+const [back,next,close]=dialog.querySelectorAll('button')
+back.onclick=()=>show(index-1)
+next.onclick=()=>show(index+1)
+close.onclick=()=>dialog.close()
+dialog.addEventListener('click',e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)dialog.close()})
+dialog.onkeydown=e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)}
+draw()
+</script></body></html>
