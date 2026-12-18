@@ -212,6 +212,7 @@ export default function Stage(props: Props) {
         sim.round?.tick(dt)
         const n = Math.max(1, Math.ceil(duration / 0.05))
         for (let i = 0; i < n; i++) sim.tick(duration / n, dir, dt / n, pace)
+        if (dir && sim.transfer) release()
         if (!sim.sea) discover(sim)
       }
       if (v) {
@@ -324,7 +325,8 @@ export default function Stage(props: Props) {
         sim.rest()
         return
       }
-      if (!ev.repeat && k === 'f' && !sim.transfer && !sim.moving && sim.landing) state.openLift()
+      if (!ev.repeat && k === 'f' && !sim.transfer && !sim.moving && sim.landing?.kind === 'lift')
+        state.openLift()
     }
     const up = (ev: KeyboardEvent) => keys.current.delete(ev.key.toLowerCase())
     const blur = () => {

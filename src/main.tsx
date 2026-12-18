@@ -365,7 +365,7 @@ function App() {
   const available = sim.availableSeat
   const exhibit = inRange(sim)
   const machine = !sim.moving && !sim.transfer && !sim.seated ? nearMachine(sim.truth) : undefined
-  const transferNear = portal && !available && !sim.moving
+  const transferNear = portal && !available && (!sim.moving || portal.kind === 'escalator')
   const busy = !!sheet || menu || book
   const clear = !busy && !typing && !quiet && !sim.transfer
   return (
@@ -412,7 +412,17 @@ function App() {
               {message}
             </div>
           )}
-          {clear && transferNear && !exhibit && !machine && (
+          {clear && transferNear && portal.kind === 'escalator' && (
+            <span className="optical-action" style={{ pointerEvents: 'none' }}>
+              {sim.truth.floor === 5
+                ? '左侧下行'
+                : sim.truth.floor === 0
+                  ? '右侧上行'
+                  : '左侧下行 · 右侧上行'}
+              　走入即可搭乘
+            </span>
+          )}
+          {clear && transferNear && portal.kind === 'lift' && !exhibit && !machine && (
             <button className="optical-action" onClick={() => change('ride')}>
               <kbd>F</kbd> 搭乘{portal.name}
             </button>

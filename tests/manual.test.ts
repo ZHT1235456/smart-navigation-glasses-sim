@@ -101,3 +101,30 @@ test('到站阅读时间使用真实秒数，不随环境倍速缩短', () => {
   assert.ok(Math.abs(s.secondsAtStop - 1) < 1e-6)
   assert.equal(s.yaw, -2)
 })
+test('两庭扶梯按入口方向逐层搭乘，顶层与地下层禁止越界，横穿不搭乘', () => {
+  for (const west of [true, false])
+    for (let floor = 0; floor <= 5; floor++) {
+      const start = (lane: number) =>
+        new Simulator('demo', west ? { x: -13 + lane, z: -9.4, floor } : { x: 28.4, z: 1 + lane, floor })
+      const diagonal = start(0)
+      for (let i = 0; i < 32; i++) diagonal.tick(0.05, west ? { x: 1, z: 0.67 } : { x: -0.67, z: 1 })
+      assert.equal(diagonal.transfer, null)
+      const across = start(-1.155)
+      for (let i = 0; i < 34; i++) across.tick(0.05, west ? { x: 1, z: 0 } : { x: 0, z: 1 })
+      assert.equal(across.transfer, null)
+      for (const sign of [-1, 1]) {
+        const s = start(-sign * 1.155)
+        handsOff(s, 1)
+        for (let i = 0; i < 22 && !s.transfer; i++) s.tick(0.05, west ? { x: 0, z: 1 } : { x: -1, z: 0 })
+        const target = floor + sign
+        if (target < 0 || target > 5) {
+          assert.equal(s.transfer, null)
+          continue
+        }
+        assert.equal(s.transfer?.to.floor, target)
+        s.tick(11)
+        assert.equal(s.truth.floor, target)
+        handsOff(s, 2)
+      }
+    }
+})

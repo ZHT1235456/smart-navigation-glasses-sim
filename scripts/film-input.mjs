@@ -2,7 +2,7 @@
 // The scene receives ordinary mouse drags, movement keys and deliberate floor
 // choices. No scene, memory, target or position is injected into the page.
 import assert from 'node:assert/strict'
-import { catalogue, heading, dist, wrap, level } from '../src/core/mall.ts'
+import { closestPortal, catalogue, heading, dist, wrap, level } from '../src/core/mall.ts'
 import { plan, SPEED } from '../src/core/route.ts'
 import { sightline } from '../src/scene/arrival.ts'
 import { signHeight, signLocation } from '../src/vision/observe.ts'
@@ -81,14 +81,25 @@ export function filmInput({ page, shot, skip, width, height, fps }) {
       const next = path[i]
       if (s.truth.floor !== next.floor) {
         await skip(320)
-        assert.ok(await page.getByRole('button', { name: /搭乘/ }).count(), 'No boarding prompt')
-        if (station && !showedRide) await shot('抵达换层点', 1.3)
-        await press('f')
-        const menu = page.getByRole('dialog')
-        const floor = menu.getByRole('button', { name: new RegExp('^' + level(next.floor)) })
-        await floor.waitFor()
-        if (station && !showedRide) await shot(station, 1.96)
-        await floor.click()
+        const portal = closestPortal(next)
+        if (portal.kind === 'escalator') {
+          const west = portal.key === 'escalatorWest'
+          const lane = next.floor > s.truth.floor ? -1.155 : 1.155
+          const edge = { x: next.x + (west ? lane : 0), z: next.z + (west ? 0 : lane) }
+          await aim(heading(s.truth, edge))
+          await forward((dist(s.truth, edge) * 1000) / moveSpeed, false)
+          await aim(west ? Math.PI : -Math.PI / 2)
+          await forward(1200 / moveSpeed, false)
+        } else {
+          assert.ok(await page.getByRole('button', { name: /搭乘/ }).count(), 'No boarding prompt')
+          if (station && !showedRide) await shot('抵达换层点', 1.3)
+          await press('f')
+          const menu = page.getByRole('dialog')
+          const floor = menu.getByRole('button', { name: new RegExp('^' + level(next.floor)) })
+          await floor.waitFor()
+          if (station && !showedRide) await shot(station, 1.96)
+          await floor.click()
+        }
         await skip(300)
         const status = page.locator('.ride-status')
         assert.ok(await status.count(), 'Missing transfer')

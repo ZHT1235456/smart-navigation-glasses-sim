@@ -327,10 +327,8 @@ export default function Dialogs(props: Props) {
     )
   if (sheet === 'ride') {
     const p = sim.landing
-    if (!p) return null
-    const list = levelsOf(sim.pos.floor).filter(
-      (f) => f !== sim.pos.floor && (p.kind === 'lift' || Math.abs(f - sim.pos.floor) === 1),
-    )
+    if (p?.kind !== 'lift') return null
+    const list = levelsOf(sim.pos.floor).filter((f) => f !== sim.pos.floor)
     return (
       <Modal title={'搭乘' + p.name} dismiss={close}>
         <p>你已到达换层点，选择要前往的楼层。</p>
@@ -441,7 +439,7 @@ export default function Dialogs(props: Props) {
             <kbd>Q / E</kbd>向左或向右转身
             <kbd>触屏</kbd>左侧按住滑动行走，右侧拖动环顾
             <kbd>I</kbd>隐藏或恢复镜片上的辅助提示
-            <kbd>F</kbd>坐下或起身、开始游玩、在电梯旁选楼层
+            <kbd>F</kbd>坐下或起身、开始游玩、直梯选层。扶梯直接走入
             <kbd>C</kbd>面向附近路人，与对方聊天或询问线索
             <kbd>B / N</kbd>召唤导游或换装、到站后前往下一站
             <kbd>J</kbd>

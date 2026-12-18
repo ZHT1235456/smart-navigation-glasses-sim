@@ -326,6 +326,19 @@ export class Simulator {
     const next = this.legs.find((q) => q.floor !== this.truth.floor)
     return p && next && dist(next, p) < 0.1 ? next.floor : undefined
   }
+  private stepOntoEscalator(dir: Vec) {
+    const portal = this.landing
+    if (portal?.kind !== 'escalator') return false
+    // Local axes point into the flight and across its two 2.31 m lanes.
+    // Keep the common route waypoint and the central divider outside both gates.
+    const west = portal.key === 'escalatorWest'
+    const forward = west ? dir.z : -dir.x
+    if (forward <= Math.abs(west ? dir.x : dir.z) * 1.15) return false
+    const depth = west ? this.truth.z - portal.z : portal.x - this.truth.x
+    const lane = west ? this.truth.x - portal.x : this.truth.z - portal.z
+    if (depth < 0.95 || Math.abs(Math.abs(lane) - 1.155) > 0.84) return false
+    return this.board(this.truth.floor + (lane < 0 ? 1 : -1))
+  }
   board(floor: number) {
     const portal = this.landing
     const from = this.truth.floor
@@ -457,6 +470,7 @@ export class Simulator {
     if (manual) {
       const speed = (SPEED * dt * pace) / Math.max(1, Math.hypot(dir.x, dir.z))
       len = this.walk(move(this.truth, dir.x * speed, dir.z * speed))
+      if (len && !this.sea && this.stepOntoEscalator(dir)) return
       if (len && this.reached && dist(this.truth, this.reached) > 1.9) this.reached = null
     }
     this.wasMoving = len > 0.0001

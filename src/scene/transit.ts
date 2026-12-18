@@ -21,7 +21,7 @@ function newel(b: Build, x: number, y: number, z: number, exit: boolean) {
   b.form('return', center, y + height, z, 0.879, 0.879, 0.58, steel, 'brass', rotation)
   b.beam([center - 0.06 * sign, y + 0.201, z], [center + 0.083 * sign, y + 0.201, z], 0.105, rubber, 'metal')
 }
-function landing(b: Build, start: number, top: boolean) {
+function landing(b: Build, start: number, floor: number) {
   // Extend the threshold beneath the moving tread for its entire cycle.
   b.box(start + 0.538, 0.019, 0, 1.788, 0.059, 4.642, alloy, 'metal')
   b.box(start + 0.042, 0.059, 0, 0.489, 0.022, 4.397, '#858580', 'metal')
@@ -47,7 +47,7 @@ function landing(b: Build, start: number, top: boolean) {
     c.fillStyle = '#e9b34a'
     c.fillRect(2, 11, 508, 14)
   })
-  const led = (entry: boolean) =>
+  const led = (entry: boolean, down: boolean) =>
     paint(120, 120, (c) => {
       c.fillStyle = '#29282a'
       c.fillRect(0, 0, 120, 120)
@@ -60,6 +60,10 @@ function landing(b: Build, start: number, top: boolean) {
       c.lineWidth = 13
       c.beginPath()
       if (entry) {
+        if (down) {
+          c.translate(120, 120)
+          c.rotate(Math.PI)
+        }
         c.moveTo(60, 91)
         c.lineTo(60, 30)
         c.moveTo(36, 54)
@@ -78,7 +82,7 @@ function landing(b: Build, start: number, top: boolean) {
     const z = k * 2.221
     b.form('round', start + 0.409, 0.291, z, 0.455, 0.497, 0.253, '#33343b', 'metal')
     b.box(start + 0.635, 0.307, z, 0.027, 0.31, 0.186, '#2a2829')
-    b.panel(start + 0.652, 0.337, z, 0.165, 0.165, led(top ? k === 1 : k === -1), Math.PI / 2)
+    b.panel(start + 0.652, 0.337, z, 0.165, 0.165, led(k === 1 ? floor > 0 : floor < 5, k === 1), Math.PI / 2)
     b.box(start + 0.648, 0.156, z, 0.024, 0.023, 0.176, '#f9ecd5', 'glow')
   }
 }
@@ -278,7 +282,7 @@ export function waterFooting(b: Build) {
 export function escalators(b: Build, west: boolean, f: number) {
   const { start, run } = dimensions(west)
   const top = f === 5
-  landing(b, start, top)
+  landing(b, start, f)
   if (top) return upperLanding(b, west)
   const upper = start - run
   const middle = start - run / 2,

@@ -1,6 +1,6 @@
 import { expect, type Page } from '@playwright/test'
 import { mkdirSync } from 'node:fs'
-import { catalogue, level, heading, dist, type Pose, type Destination } from '../src/core/mall'
+import { closestPortal, catalogue, level, heading, dist, type Pose, type Destination } from '../src/core/mall'
 import { plan, SPEED, type Policy } from '../src/core/route'
 import { sightline } from '../src/scene/arrival'
 import { signLocation, signHeight } from '../src/vision/observe'
@@ -207,13 +207,25 @@ export async function walk(
     }
     await legs(page, segment)
     segment = []
-    await expect(page.getByRole('button', { name: /搭乘/ })).toBeVisible()
-    await opts.beforeRide?.(p.floor)
-    await page.keyboard.press('f')
-    await page
-      .getByRole('dialog')
-      .getByRole('button', { name: new RegExp('^' + level(p.floor)) })
-      .click()
+    const portal = closestPortal(p)
+    if (portal.kind === 'escalator') {
+      await expect(page.getByRole('button', { name: /搭乘/ })).toHaveCount(0)
+      await opts.beforeRide?.(p.floor)
+      const floor = path[i - 1].floor,
+        west = portal.key === 'escalatorWest'
+      const lane = p.floor > floor ? -1.155 : 1.155
+      const edge = { x: p.x + (west ? lane : 0), z: p.z + (west ? 0 : lane), floor }
+      await legs(page, [edge, { ...edge, x: edge.x - (west ? 0 : 0.96), z: edge.z + (west ? 0.96 : 0) }])
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+    } else {
+      await expect(page.getByRole('button', { name: /搭乘/ })).toBeVisible()
+      await opts.beforeRide?.(p.floor)
+      await page.keyboard.press('f')
+      await page
+        .getByRole('dialog')
+        .getByRole('button', { name: new RegExp('^' + level(p.floor)) })
+        .click()
+    }
     await expect(page.locator('.ride-status')).toBeVisible()
     await opts.ride?.(p.floor)
     await expect(page.locator('.ride-status')).toHaveCount(0, { timeout: 50000 })

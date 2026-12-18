@@ -212,12 +212,14 @@ test('定位样本导出与清空记忆确认', async ({ page }) => {
 
   expect((await saved(page)).memory).toHaveLength(0)
 })
-test('换层必须选择楼层，离开扶梯后不再迈步或转身', async ({ page }) => {
+test('走入扶梯无需按键或选层，离开扶梯后不再迈步或转身', async ({ page }) => {
   await faster(page)
   await ask(page, '带我去二楼的西庭扶梯')
   await walk(page, {
     look: false,
     beforeRide: async () => {
+      await page.keyboard.press('f')
+      await expect(page.getByRole('dialog')).toHaveCount(0)
       await still(page, 820)
       await expect(page.locator('.ride-status')).toHaveCount(0)
     },
