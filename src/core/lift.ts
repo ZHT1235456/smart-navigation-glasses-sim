@@ -27,11 +27,11 @@ export class LiftVisit {
   get ready() {
     return this.open === 1 && !this.closing
   }
-  position(floor: number): Pose {
+  position(floor: number, depth = this.depth, side = this.side): Pose {
     return {
       floor,
-      x: this.port.x + this.depth * this.dx - this.side * this.dz,
-      z: this.port.z + this.depth * this.dz + this.side * this.dx,
+      x: this.port.x + depth * this.dx - side * this.dz,
+      z: this.port.z + depth * this.dz + side * this.dx,
     }
   }
   update(dt: number, at: Pose) {

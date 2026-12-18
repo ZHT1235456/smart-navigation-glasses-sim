@@ -1,8 +1,9 @@
+import { plan } from '../core/route'
 import type { Simulator } from '../core/simulator'
 import type { LiftPort } from '../core/lift'
 import * as T from 'three'
 import { Build, paint } from './build'
-import { clamp, closestPortal, level, levelsOf, type Pose } from '../core/mall'
+import { clamp, closestPortal, dist, heading, level, levelsOf, type Pose } from '../core/mall'
 
 function metalPanel(base: string, dark: string, bright: string, seed: number) {
   return paint(336, 768, (c) => {
@@ -280,13 +281,17 @@ export class LiftInterior {
   }
   update(s: Simulator) {
     const visit = s.lift?.port.key === this.port.key ? s.lift : undefined
+    const guest = s.settings.crowd
+      ? s.passengers.find((p) => p.port.key === this.port.key && p.floor === s.truth.floor)
+      : undefined
+    const open = visit?.open ?? guest?.open ?? 0
     const trip = visit?.crossing ? s.transfer : null
     const t = trip ? clamp((trip.total - trip.left - 1.3) / (trip.total - 2), 0, 1) : 0
     const at = trip ? Math.round(s.truth.floor + (trip.to.floor - s.truth.floor) * smooth(t)) : s.truth.floor
     const waiting = visit && visit.wait > 1.1
     for (const d of this.displays)
       d.mesh.visible = d.floor === (waiting ? s.truth.floor + visit.direction : at)
-    this.doors.forEach((m, i) => (m.position.x = (i ? 1 : -1) * (0.555 + smooth(visit?.open ?? 0) * 1.11)))
+    this.doors.forEach((m, i) => (m.position.x = (i ? 1 : -1) * (0.555 + smooth(open) * 1.11)))
     for (const k of this.keys) {
       const lit = k.hall
         ? visit && !visit.crossing && visit.direction === k.value
@@ -303,5 +308,94 @@ export class LiftInterior {
       return k.hall ? s.callLift(k.value) : s.pressFloor(k.value)
     }
     return false
+  }
+}
+
+// Time the whole circuit in tread intervals. Every ride starts on an
+// integer tread, even after walking across a different floor's concourse.
+type Stop = { x: number; z: number; y: number }
+type Crossing = {
+  a: Stop
+  b: Stop
+  start: number
+  end: number
+  travel: number
+  length: number
+  belt: boolean
+}
+const circuits = new Map<number, Crossing[]>()
+function circuit(floor: number, westFirst: boolean) {
+  const key = floor * 2 + Number(westFirst)
+  const cached = circuits.get(key)
+  if (cached) return cached
+  const list: Crossing[] = []
+  const top = floor === 5,
+    other = top ? 4 : floor + 1,
+    height = top ? -rise : rise
+  let travel = 0
+  const add = (a: Stop, b: Stop, belt = false) => {
+    const length = dist(a, b)
+    if (length < 0.001) return
+    const start = list.at(-1)?.end ?? 0
+    const end = start + (belt ? count : Math.max(1, Math.round((length * count) / 11.6)))
+    list.push({ a, b, start, end, travel, length, belt })
+    if (!belt) travel += length
+  }
+  const flight = (west: boolean, outbound: boolean) => {
+    const normal = dimensions(west),
+      lower = returnFlight(west)
+    const run = top ? lower.length : normal.run
+    const start = (top ? lower.head : normal.start) + (0.5 * run) / count
+    const lane = (top ? 1 : -1) * (outbound ? 1 : -1) * 1.155
+    const at = (axis: number, y: number) => ({
+      x: west ? -13 + lane : 17 + axis,
+      z: west ? -axis : 1 + lane,
+      y,
+    })
+    return {
+      base: at(start, 0),
+      head: at(start - run, height),
+      lobby: at(west ? 9.5 : 11.55, 0),
+      bridge: at(top ? (west ? -2.64 : -10) : -12.18, height),
+    }
+  }
+  const first = flight(westFirst, true),
+    second = flight(!westFirst, false)
+  const across = (a: Stop, b: Stop, f: number) => {
+    const path = plan({ ...a, floor: f }, { ...b, floor: f })
+    let last = a
+    for (const p of path) {
+      const next = { x: p.x, z: p.z, y: a.y }
+      add(last, next)
+      last = next
+    }
+    add(last, b)
+  }
+  add(first.base, first.head, true)
+  add(first.head, first.bridge)
+  across(first.bridge, second.bridge, other)
+  add(second.bridge, second.head)
+  add(second.head, second.base, true)
+  add(second.base, second.lobby)
+  across(second.lobby, first.lobby, floor)
+  add(first.lobby, first.base)
+  circuits.set(key, list)
+  return list
+}
+export function riderPose(west: boolean, floor: number, time: number, slot: number, size: number) {
+  const legs = circuit(floor, west)
+  const period = legs[legs.length - 1].end
+  const offset = Math.floor((slot * period) / size) + (west ? 9 : 17) + (slot % 3) * 2
+  const t = ((time * count) / 10 + offset) % period
+  const edge = legs.find((e) => t < e.end)!
+  const { a, b, start, end, length, belt } = edge
+  const u = (t - start) / (end - start)
+  return {
+    x: a.x + (b.x - a.x) * u,
+    z: a.z + (b.z - a.z) * u,
+    y: a.y + (b.y - a.y) * u + 0.034,
+    yaw: heading(a, b),
+    walk: belt ? 0 : 1,
+    travel: edge.travel + (belt ? 0 : length * u),
   }
 }

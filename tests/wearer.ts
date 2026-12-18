@@ -236,7 +236,8 @@ export async function walk(
           hall.y + hall.height / 2 + 0.06 * scale,
         )
       } else await call.click()
-      await expect(page.locator('.lift-action')).toContainText('请稍候')
+      // A car called by another passenger may already be at this floor.
+      await expect(page.locator('.lift-action')).toContainText(/请稍候|正在开门|请走进直梯/)
       await expect(page.locator('.lift-action')).toContainText('请走进直梯', { timeout: 35000 })
       await legs(page, [
         { floor: from.floor, x: p.x - Math.sin(portal.face), z: p.z - Math.cos(portal.face) },

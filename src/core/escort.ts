@@ -1,3 +1,4 @@
+import type { LiftVisit } from './lift'
 import { sameVenue, isSea } from './ocean'
 import { catalogue as byId, clamp, dist, heading, point, wrap, type Pose, type Destination } from './mall'
 import { decks } from './layout'
@@ -161,6 +162,10 @@ export class Escort {
   halt = 0
   nod = 0
   handSide = -1
+  private completedCar?: LiftVisit
+  private riding?: LiftVisit
+  private cabinDepth = 0
+  private leaving = false
   private reserve?: Pose
   private timeToPlan = 0
   private waypoint?: Pose
@@ -293,8 +298,84 @@ export class Escort {
       this.waypoint = path[2]
     if (this.waypoint === a) this.bearing = s.yaw
   }
+  get boarding() {
+    return !!this.riding && !this.leaving && this.cabinDepth < 3.12
+  }
+  get exiting() {
+    return !!this.riding && this.leaving
+  }
+  private accompany(s: Simulator, car: LiftVisit, dt: number, realDt: number) {
+    const floor = s.truth.floor
+    const a = this.pose ?? car.position(floor, 0, -1.5)
+    this.pose = a
+    const inward = -car.port.face
+    const outer = car.position(floor, 0.62, -0.64)
+    if (this.riding !== car) {
+      this.riding = car
+      this.cabinDepth = 0
+      this.leaving = false
+      this.vx = this.vz = this.gesture = this.halt = this.invite = this.turn = 0
+      this.waypoint = this.reserve = undefined
+      this.timeToPlan = 0
+    }
+    this.age += dt
+    this.elapsed = (this.elapsed ?? 0) + realDt
+    this.role = 'ride'
+    this.leaving = !car.crossing && this.cabinDepth > 0
+    let b: Pose
+    if (this.cabinDepth === 0) {
+      const target = car.crossing ? outer : car.position(floor, 0.12, -1.42)
+      if (!this.waypoint || this.timeToPlan <= 0 || visible(a, target, 0.36)) {
+        this.choosePath(s, target)
+        this.timeToPlan = 0.35
+      }
+      this.timeToPlan -= dt
+      const dest = this.waypoint ?? target
+      const d = dist(a, dest)
+      const k = Math.min(1, (dt * 2.25) / Math.max(0.001, d))
+      b = move(a, (dest.x - a.x) * k, (dest.z - a.z) * k)
+      if (car.crossing && dist(b, outer) < 0.085) this.cabinDepth = 0.62
+    } else {
+      if (car.ready) this.cabinDepth = clamp(this.cabinDepth + (this.leaving ? -1 : 1) * dt * 1.85, 0, 3.12)
+      const flank = clamp((this.cabinDepth - 2.4) / 0.72, 0, 1)
+      b = car.position(floor, this.cabinDepth, -0.64 - flank * 0.39)
+    }
+    const length = dist(a, b)
+    this.travel += length
+    this.speed = dt ? length / dt : 0
+    const face =
+      length > 0.001 ? heading(a, b) : this.cabinDepth > 2.7 ? inward + Math.PI : heading(b, s.eyes)
+    this.yaw += clamp(wrap(face - this.yaw), -dt * 3.4, dt * 3.4)
+    this.look = this.yaw + clamp(wrap(heading(b, s.eyes) - this.yaw), -0.66, 0.66)
+    this.pointAt = this.yaw
+    this.pose = b
+    if (this.leaving && !this.cabinDepth) {
+      this.completedCar = car
+      this.riding = undefined
+      this.lastCue = ''
+      this.timeToPlan = 0
+      this.waypoint = undefined
+    }
+  }
   step(s: Simulator, dt: number, realDt = dt) {
     if (!this.active) return
+    const car = s.lift
+    if (
+      car &&
+      (car.crossing ||
+        (this.riding === car && this.cabinDepth > 0) ||
+        (this.completedCar !== car &&
+          !car.arrived &&
+          !car.closing &&
+          !this.leaving &&
+          dist(s.truth, car.port) < 3.2 &&
+          !s.transfer))
+    ) {
+      this.accompany(s, car, dt, realDt)
+      return
+    }
+    this.riding = undefined
+    this.leaving = false
     if (s.transfer) {
       this.pose = undefined
       this.role = 'ride'

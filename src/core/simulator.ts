@@ -1,5 +1,7 @@
+import { LiftPassenger } from './passengers'
 import { LiftVisit } from './lift'
 import {
+  portalsAt,
   closestPortal,
   byId,
   destination,
@@ -83,6 +85,7 @@ export class Simulator {
   legs: Route = []
   transfer: Transfer | null = null
   lift?: LiftVisit
+  readonly passengers: LiftPassenger[]
   seat?: RestStop
   escort = new Escort()
   journey = new Journey()
@@ -113,6 +116,9 @@ export class Simulator {
   constructor(mode: Mode = 'demo', start?: Pose, now = Date.now()) {
     this.mode = mode
     this.truth = point(start ?? (mode === 'aquarium' ? seaStart : mode === 'demo' ? DEMO_START : START))
+    this.passengers = portalsAt(this.truth.floor)
+      .filter((p) => p.kind === 'lift')
+      .map((p) => new LiftPassenger(p, this.truth.floor))
     this.tracker = new Tracker(this.truth)
     this.lastStep = point(this.truth)
     this.trail = [point(this.truth)]
@@ -354,6 +360,8 @@ export class Simulator {
       return false
     if (this.lift?.port.key === p.key && !this.lift.closing) return false
     this.lift = new LiftVisit(p, direction)
+    if (this.settings.crowd)
+      this.passengers.find((r) => r.port.key === p.key)?.join(this.lift, this.truth.floor)
     this.onChange()
     return true
   }
@@ -382,6 +390,16 @@ export class Simulator {
   }
   private ride(dt: number) {
     const trip = this.transfer!
+    if (
+      this.lift?.crossing &&
+      this.lift.open === 1 &&
+      ((this.escort.active && this.escort.boarding) ||
+        (this.settings.crowd &&
+          this.passengers.some(
+            (p) => p.port.key === this.lift?.port.key && !p.aboard && p.state !== 'leave',
+          )))
+    )
+      return
     trip.left -= dt
     if (this.lift?.crossing) this.lift.open = Math.max(0, this.lift.open - dt / 1.25)
     if (trip.left > 0) return
@@ -469,7 +487,13 @@ export class Simulator {
   }
   tick(dt: number, dir?: Vec, realDt = dt, pace = 1) {
     if (this.reached) this.secondsAtStop += realDt
+    if (this.lift && this.escort.active && this.escort.exiting) this.lift.hold = Math.max(2, this.lift.hold)
     if (this.lift && !this.transfer && this.lift.update(realDt, this.truth)) this.lift = undefined
+    if (this.settings.crowd)
+      for (const person of this.passengers) {
+        const shared = this.lift?.port.key === person.port.key ? this.lift : undefined
+        person.step(dt, shared, shared ? this.truth.floor : person.floor)
+      }
     this.advance(dt, dir, pace)
     if (!this.round) this.escort.step(this, dt, realDt)
   }
@@ -496,11 +520,33 @@ export class Simulator {
         return
       }
     }
+    // A visitor can step into an already open car without calling it again.
+    if (!this.lift && manual && this.settings.crowd) {
+      const guest = this.passengers.find(
+        (p) => p.floor === this.truth.floor && p.open === 1 && dist(this.truth, p.port) < 2.4,
+      )
+      if (guest) {
+        const car = new LiftVisit(guest.port, guest.nextDirection)
+        const scale = (SPEED * dt * pace) / Math.max(1, Math.hypot(dir.x, dir.z))
+        car.wait = 0
+        car.open = 1
+        if (car.step(this.truth, dir.x * scale, dir.z * scale)) {
+          car.crossing = false
+          guest.join(car, this.truth.floor)
+          this.lift = car
+        }
+      }
+    }
     const car = this.lift
     if (car && (car.crossing || manual)) {
       const scale = manual ? (SPEED * dt * pace) / Math.max(1, Math.hypot(dir.x, dir.z)) : 0
       const before = this.eyes
       if (car.step(this.truth, (dir?.x ?? 0) * scale, (dir?.z ?? 0) * scale) || car.crossing) {
+        // Keep the centre aisle clear between the two reserved standing places.
+        if (car.depth > 2.43) {
+          if (this.escort.active) car.side = Math.max(-0.43, car.side)
+          if (this.settings.crowd) car.side = Math.min(0.48, car.side)
+        }
         const at = car.position(this.truth.floor)
         const distance = dist(before, at)
         this.wasMoving = distance > 0.0001

@@ -261,6 +261,7 @@ export class SceneView {
         this.activeGame?.machine.space,
         Math.abs(ride?.pitch ?? pitch) < 0.55 && this.eyes.aspect <= 2.2,
         sim.escort.active && !trip && !this.activeGame ? sim.escort.pose : undefined,
+        sim.passengers,
       )
       this.dirty = true
     }

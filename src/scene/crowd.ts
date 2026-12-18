@@ -8,7 +8,8 @@ import { peopleOnFloor, walkerCounts, Pedestrians, type Shopper, type Density } 
 import { paint } from './build'
 import { COSTUMES, Person, shopperTemplate } from './person'
 import { strideFor, type Stride } from './gait'
-import { rise } from './ride'
+import type { LiftPassenger } from '../core/passengers'
+import { rise, riderPose } from './ride'
 import { atria, levelsAbove, lowerCourt, crossing } from './galleries'
 
 const shadowMatrix = new T.Matrix4(),
@@ -109,6 +110,8 @@ export class Crowd {
   private forward?: Vec
   private cone = -0.19
   private models: Person[] = []
+  private transit: Person[] = []
+  private perFlight = 0
   private staff: { actor: Person; pos: Pose; offset: number }[] = []
   private galleries: {
     actor: Person
@@ -137,7 +140,7 @@ export class Crowd {
       opacity: 0.6,
       depthWrite: false,
     }),
-    walkerCounts.peak * 3 + 3 * 2 * 2 * 6,
+    walkerCounts.peak * 3 + 3 * 2 * 2 * 6 + 30,
   )
   constructor(
     readonly floor: number,
@@ -170,6 +173,16 @@ export class Crowd {
           actor.root.visible = false
           return actor
         })
+        this.perFlight = isSea(floor) ? 0 : density === 'quiet' ? 6 : density === 'peak' ? 14 : 10
+        const cars = isSea(floor) ? 1 : 2
+        for (let i = 0; i < cars + 2 * this.perFlight; i++) {
+          const seed = 9211 + 53 * i
+          const id = seed % COSTUMES
+          const actor = new Person(assets[id], id, seed % 24, seed, 0.94 + 0.013 * (seed % 8), 0.98)
+          actor.root.visible = false
+          this.group.add(actor.root)
+          this.transit.push(actor)
+        }
         for (const shop of floors[floor]) {
           if (!shop.room || (shop.kind !== 'coffee' && shop.kind !== 'food')) continue
           const n = this.staff.length
@@ -283,6 +296,7 @@ export class Crowd {
     if (!this.group.visible) return
     for (const actor of this.models) actor.reflection(active)
     for (const { actor } of this.staff) actor.reflection(active)
+    for (const actor of this.transit) actor.reflection(active)
   }
   private inFrame(eye: Vec, p: Vec, d: number, range = 48) {
     return (
@@ -292,7 +306,15 @@ export class Crowd {
         (p.x - eye.x) * this.forward.x + (p.z - eye.z) * this.forward.z > this.cone * d)
     )
   }
-  update(time: number, eye: Vec, yaw?: number, playing?: Vec, narrow = false, guide?: Vec) {
+  update(
+    time: number,
+    eye: Vec,
+    yaw?: number,
+    playing?: Vec,
+    narrow = false,
+    guide?: Vec,
+    passengers: readonly LiftPassenger[] = [],
+  ) {
     this.cone = narrow ? 0.298 : -0.19
     this.walkers.playing = playing
     this.walkers.guide = guide
@@ -404,12 +426,53 @@ export class Crowd {
         stride,
       )
     }
+    const cars = isSea(this.floor) ? 1 : 2
+    for (let i = 0; i < this.transit.length; i++) {
+      const actor = this.transit[i]
+      const guest = passengers[i]
+      if (i < cars && (!guest || guest.floor !== this.floor || guest.state === 'ride')) {
+        actor.root.visible = false
+        continue
+      }
+      const j = i - cars
+      const body =
+        i < cars
+          ? {
+              ...guest.position,
+              y: guest.depth > 1.75 ? 0.054 : 0.026,
+              yaw: guest.yaw,
+              walk: guest.pace,
+              travel: guest.walked,
+            }
+          : riderPose(j < this.perFlight, this.floor, time, j % this.perFlight, this.perFlight)
+      const d = dist(eye, body)
+      actor.root.visible = d > 0.68 && this.inFrame(eye, body, d, 37)
+      if (!actor.root.visible) continue
+      actor.root.position.set(body.x, body.y, body.z)
+      actor.root.rotation.y = Math.PI - body.yaw
+      const stride = strideFor(1.15, actor.root.scale.y, 9211 + 53 * i)
+      actor.animate(
+        d,
+        time + i * 0.79,
+        body.travel / (stride * actor.root.scale.y),
+        body.walk,
+        0.17 * Math.sin(time + i),
+        stride,
+      )
+      actor.social(time + i, 0, 0, 0, 0, d < 12)
+      if (i < cars || body.walk > 0.1) {
+        shadowMatrix.makeRotationY(body.yaw).scale(scale.set(0.81, 1, 0.91))
+        shadowMatrix.setPosition(body.x, body.y + 0.012, body.z)
+        this.shade.setMatrixAt(n++, shadowMatrix)
+      }
+    }
     this.shade.count = n
     this.shade.instanceMatrix.needsUpdate = true
   }
   dispose() {
     this.closed = true
     for (const a of this.models) a.dispose()
+    for (const actor of this.transit) actor.dispose()
     for (const { actor } of this.staff) actor.dispose()
     for (const { actor } of this.galleries) actor.dispose()
     this.shade.dispose()
