@@ -6,7 +6,7 @@ test('水族馆镜片与主题隔离，横竖屏常用操作均可点击', async
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.addInitScript(() => {
-    localStorage.setItem('indoor-memory-navigation.eyewalk.v2.mode', 'aquarium')
+    sessionStorage.setItem('indoor-memory-navigation.eyewalk.v2.mode', 'aquarium')
   })
   await page.goto('/', { waitUntil: 'networkidle' })
   const press = (k: string) => page.keyboard.press(k)

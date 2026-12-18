@@ -12,7 +12,7 @@ export function filmInput({ page, shot, skip, width, height, fps }) {
     page.evaluate(() => {
       window.dispatchEvent(new Event('blur'))
       const name = 'indoor-memory-navigation.eyewalk.v2.'
-      return JSON.parse(localStorage.getItem(name + (localStorage.getItem(name + 'mode') || 'demo')))
+      return JSON.parse(sessionStorage.getItem(name + (sessionStorage.getItem(name + 'mode') || 'demo')))
     })
   const flat = 0.002
   let pitch = flat

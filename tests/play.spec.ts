@@ -13,7 +13,7 @@ const arrived = async (page: Page, name: string) => {
 }
 async function progress(page: Page) {
   return page.evaluate(
-    () => JSON.parse(localStorage.getItem('indoor-memory-navigation.eyewalk.v2.demo')!).book,
+    () => JSON.parse(sessionStorage.getItem('indoor-memory-navigation.eyewalk.v2.demo')!).book,
   )
 }
 test.beforeEach(async ({ page }) => {

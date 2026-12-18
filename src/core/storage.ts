@@ -141,10 +141,10 @@ export function decode(data: string, mode: Mode): Simulator {
 export function restore(mode?: Mode) {
   try {
     if (!mode) {
-      const id = localStorage.getItem(KEY + 'mode')
+      const id = sessionStorage.getItem(KEY + 'mode')
       mode = id === 'aquarium' || id === 'personal' ? id : 'demo'
     }
-    const data = localStorage.getItem(KEY + mode)
+    const data = sessionStorage.getItem(KEY + mode)
     if (data) return decode(data, mode)
   } catch {
     /* A bad file cannot prevent a new session. */
@@ -153,9 +153,9 @@ export function restore(mode?: Mode) {
 }
 export function persist(s: Simulator) {
   try {
-    localStorage.setItem(KEY + s.mode, encode(s))
-    localStorage.setItem(KEY + 'mode', s.mode)
-    if (!s.sea) localStorage.setItem(KEY + 'mall', s.mode)
+    sessionStorage.setItem(KEY + s.mode, encode(s))
+    sessionStorage.setItem(KEY + 'mode', s.mode)
+    if (!s.sea) sessionStorage.setItem(KEY + 'mall', s.mode)
     return true
   } catch {
     return false
@@ -163,7 +163,7 @@ export function persist(s: Simulator) {
 }
 export function lastMall(): Mode {
   try {
-    return localStorage.getItem(KEY + 'mall') === 'personal' ? 'personal' : 'demo'
+    return sessionStorage.getItem(KEY + 'mall') === 'personal' ? 'personal' : 'demo'
   } catch {
     return 'demo'
   }

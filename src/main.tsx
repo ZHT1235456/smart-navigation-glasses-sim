@@ -170,7 +170,7 @@ function App() {
   }
   const switchVenue = () => {
     if (sim.transfer) return
-    if (!persist(sim) && !window.confirm('本机没有保存当前进度，仍然切换场馆？')) return
+    if (!persist(sim) && !window.confirm('无法暂存当前进度，仍然切换场馆？')) return
     const next = restore(sim.sea ? lastMall() : 'aquarium')
     // Keep the scene-specific route and simulation settings. Audio choices follow the wearer.
     next.settings.audio = sim.settings.audio

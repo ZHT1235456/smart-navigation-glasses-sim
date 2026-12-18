@@ -45,8 +45,8 @@ export async function prepareInputs(page: Page) {
 export async function saved(page: Page): Promise<Saved> {
   return page.evaluate((prefix) => {
     window.dispatchEvent(new Event('blur'))
-    const mode = localStorage.getItem(prefix + 'mode') || 'demo'
-    return JSON.parse(localStorage.getItem(prefix + mode) ?? 'null')
+    const mode = sessionStorage.getItem(prefix + 'mode') || 'demo'
+    return JSON.parse(sessionStorage.getItem(prefix + mode) ?? 'null')
   }, key)
 }
 export async function enter(page: Page) {
@@ -125,8 +125,8 @@ export async function legs(page: Page, path: Pose[]) {
       const frame = () => new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
       const data = () => {
         window.dispatchEvent(new Event('blur'))
-        const mode = localStorage.getItem(prefix + 'mode') || 'demo'
-        return JSON.parse(localStorage.getItem(prefix + mode)!) as Saved
+        const mode = sessionStorage.getItem(prefix + 'mode') || 'demo'
+        return JSON.parse(sessionStorage.getItem(prefix + mode)!) as Saved
       }
       const aim = (dx: number, dy: number) => {
         const pointer = (type: string, x: number, y: number) =>

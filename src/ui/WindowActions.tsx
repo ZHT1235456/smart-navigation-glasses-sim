@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { invoke, isTauri } from '@tauri-apps/api/core'
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { Maximize, Minimize, X } from 'lucide-react'
-import { persist } from '../core/storage'
 import type { Simulator } from '../core/simulator'
 
 /** A native window can close itself. A browser tab only controls its fullscreen session. */
@@ -34,7 +33,6 @@ export default function WindowActions({ sim }: { sim: Simulator }) {
 
   async function exit() {
     if (closing) return
-    if (!persist(sim) && !window.confirm('无法保存这次进度，仍然退出？')) return
     setClosing(true)
     try {
       await invoke('cancel_listening').catch(() => {})
@@ -59,7 +57,7 @@ export default function WindowActions({ sim }: { sim: Simulator }) {
     return (
       <button
         className="glass window-action window-exit"
-        title="保存并退出 · Alt + F4"
+        title="退出，下次从头开始 · Alt + F4"
         aria-label="退出程序"
         onClick={exit}
         disabled={closing}

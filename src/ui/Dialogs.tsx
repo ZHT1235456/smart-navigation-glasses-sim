@@ -298,7 +298,7 @@ export default function Dialogs(props: Props) {
             )
           })}
         </div>
-        <p className="visit-note">各场馆分别保存上次的位置、路线与地点记忆。按 B 可请机器人带路。</p>
+        <p className="visit-note">本次运行中，切换场馆会保留位置、路线与记忆。按 B 可请机器人带路。</p>
         {nav('体验对照与反馈', 'feedback', <MessagesSquare size={17} />)}
       </Modal>
     )
@@ -450,7 +450,7 @@ export default function Dialogs(props: Props) {
             <kbd>Enter</kbd>输入自然语言，支持接着说“第二个”
             <kbd>V</kbd>说话，停顿后自动处理。再按一次可提前结束收音
             <kbd>Esc</kbd>暂停或继续仿真
-            <kbd>F11</kbd>桌面版切换全屏，右上角退出并保存进度
+            <kbd>F11</kbd>桌面版切换全屏，右上角退出，下次从西庭重新开始
           </div>
           <h3>让导游领路</h3>
           <p>

@@ -6,7 +6,7 @@ export async function record({ page, shot, skip, width, height, travel, remember
   const key = (k) => page.keyboard.press(k)
   const click = (name) => page.getByRole('button', { name, exact: true }).click({ timeout: 4500 })
   const progress = () =>
-    page.evaluate(() => JSON.parse(localStorage.getItem('indoor-memory-navigation.eyewalk.v2.demo')).book)
+    page.evaluate(() => JSON.parse(sessionStorage.getItem('indoor-memory-navigation.eyewalk.v2.demo')).book)
   const arrive = async (name, opts = {}) => {
     const p = await travel({ lead: 1.2, end: 1.5, ...opts })
     if (p.name !== name) throw Error('Unexpected attraction ' + p.name)

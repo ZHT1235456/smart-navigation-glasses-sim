@@ -23,7 +23,7 @@ test.beforeEach(async ({ page }) => {
   await expect(page.getByText(/空间视角|俯视图|侧栏/)).toHaveCount(0)
 })
 test.afterEach(() => expect(errors).toEqual([]))
-test('桌面全屏切换，暂停时右上角仍能退出并保留进度', async ({ page }) => {
+test('桌面全屏切换，暂停时右上角仍能退出且不写入长期存档', async ({ page }) => {
   await page.addInitScript(() => {
     let fullscreen = true
     const calls: string[] = []
@@ -68,7 +68,7 @@ test('桌面全屏切换，暂停时右上角仍能退出并保留进度', async
     'cancel_npc',
     'plugin:window|close',
   ])
-  expect(JSON.parse(result.slot!).pos.floor).toBe(1)
+  expect(result.slot).toBeNull()
 })
 test('浏览器预览通过用户点击进入和退出全屏', async ({ page }) => {
   await page.getByLabel('进入全屏').click()
@@ -256,4 +256,30 @@ test('路线详情、口语偏好与存档中的换层方式一致', async ({ pa
   await ask(page, '用时最快')
   await openMenu(page, '仿真设置')
   await expect(dialog.getByText('用时最短')).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('关闭窗口后重新启动回到西庭，忽略旧版存档并保留反馈', async ({ page, context }) => {
+  await page.waitForLoadState('networkidle')
+  const initial = await saved(page)
+  await ask(page, '去二楼书店，不走扶梯')
+  await expect(page.locator('.route-summary')).toContainText('折鲸书局')
+  await page.keyboard.press('m')
+  await page.getByRole('button', { name: '进入澜汀水族馆' }).click()
+  await expect(page.getByLabel('第一人称水族馆')).toBeVisible()
+  await page.evaluate(() => {
+    localStorage.setItem('indoor-memory-navigation.eyewalk.v2.mode', 'aquarium')
+    localStorage.setItem('indoor-memory-navigation.feedback.v1', '[]')
+  })
+  await page.close()
+  const next = await context.newPage()
+  await next.goto('/', { waitUntil: 'networkidle' })
+  await expect(next.getByLabel('第一人称商场')).toBeVisible()
+  await expect(next.locator('.route-summary')).toHaveCount(0)
+  const fresh = await saved(next)
+  expect(fresh.truth).toEqual(initial.truth)
+  expect(fresh.walked).toBe(0)
+  expect(fresh.settings).toEqual(initial.settings)
+  expect(fresh.memory.map((m) => m.id)).toEqual(initial.memory.map((m) => m.id))
+  expect(await next.evaluate(() => localStorage.getItem('indoor-memory-navigation.feedback.v1'))).toBe('[]')
+  await next.close()
 })
