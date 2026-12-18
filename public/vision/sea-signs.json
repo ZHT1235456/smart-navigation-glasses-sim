@@ -1,0 +1,32 @@
+{
+  "model": "exhibit-linear-v1",
+  "references": 5,
+  "minGlyph": 0.53,
+  "minShape": 0.72,
+  "epochs": 24,
+  "dimensions": 200,
+  "labels": [
+    "未知",
+    "PELAGIC",
+    "SHARK PASSAGE",
+    "CORAL GARDEN",
+    "SILVER TIDE",
+    "RAY LAGOON",
+    "BLUE MOON",
+    "ROSE MOON",
+    "KELP FOREST",
+    "TURTLE BAY",
+    "GLASS REEF",
+    "SILVER VORTEX",
+    "STARRY JELLIES"
+  ],
+  "threshold": 0.56,
+  "train": 1008,
+  "test": 252,
+  "known": 144,
+  "correct": 144,
+  "recognized": 144,
+  "wrong": 0,
+  "unknown": 108,
+  "falseAccepts": 0
+}
