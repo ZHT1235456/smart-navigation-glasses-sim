@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: file:; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="data:," />
+    <title>画面对照 · 商场、发型与导游</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: light;
+        --paper: #faf8f3;
+        --ink: #392f28;
+        --accent: #9c461d;
+        --line: #e1d7ca;
+        --range: 50%;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font:
+          15px/1.5 'Segoe UI',
+          'Microsoft YaHei UI',
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      button {
+        cursor: pointer;
+        font: inherit;
+        color: inherit;
+        border: 0;
+        background: transparent;
+        border-radius: 10px;
+        white-space: nowrap;
+      }
+      button:hover {
+        background: #eee4d8;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #b95219;
+        outline-offset: 2px;
+      }
+      header {
+        background: #fffcf7;
+        border-bottom: 1px solid var(--line);
+      }
+      header > div,
+      main {
+        max-width: 1180px;
+        padding: 0 30px;
+        margin: auto;
+      }
+      header > div,
+      .switch,
+      .brand,
+      .top,
+      .counter,
+      .bottom,
+      .align {
+        display: flex;
+        align-items: center;
+      }
+      header > div,
+      .top,
+      .bottom {
+        justify-content: space-between;
+        gap: 14px;
+      }
+      header > div {
+        height: 78px;
+      }
+      .brand {
+        gap: 10px;
+        font-size: 20px;
+        font-weight: 650;
+        letter-spacing: 0.06em;
+      }
+      .brand svg {
+        width: 38px;
+        height: 38px;
+      }
+      .brand span {
+        border-left: 1px solid #ded1c1;
+        margin-left: 8px;
+        padding-left: 18px;
+        color: #756256;
+        font-weight: 400;
+        font-size: 14px;
+      }
+      .switch {
+        gap: 4px;
+        background: #f1eae0;
+        border-radius: 13px;
+        padding: 4px;
+      }
+      .switch button {
+        padding: 8px 28px;
+        color: #715c4e;
+        font-weight: 600;
+      }
+      .switch button[aria-pressed='true'] {
+        background: #fffcf8;
+        box-shadow: 0 1px 5px #7b583f25;
+        color: var(--accent);
+      }
+      .top {
+        margin: 23px 0 15px;
+      }
+      h1 {
+        font-size: 24px;
+        line-height: 1.31;
+        letter-spacing: 0.035em;
+        margin: 0 0 4px;
+      }
+      p {
+        margin: 0;
+        color: #776456;
+        line-height: 1.55;
+        font-size: 14px;
+      }
+      .counter {
+        gap: 8px;
+      }
+      .counter span {
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: 0.075em;
+        color: #765f4d;
+        font-variant-numeric: tabular-nums;
+        margin-right: 9px;
+      }
+      .counter button {
+        background: #fffdf9;
+        border: 1px solid var(--line);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+      }
+      .counter button:hover {
+        border-color: #be886c;
+      }
+      .counter svg {
+        width: 21px;
+        height: 21px;
+        stroke: #774a30;
+        stroke-width: 1.6;
+        fill: none;
+      }
+      .display {
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        position: relative;
+        background: #e9e0d4;
+        border: 1px solid #d8cbbb;
+        border-radius: 16px;
+        box-shadow: 0 6px 22px #6d4e2a0c;
+      }
+      .display.people {
+        background: #e6ded3;
+      }
+      .stage {
+        --ratio: 1.6;
+        width: min(100%, calc(max(320px, 100svh - 345px) * var(--ratio)));
+        max-width: 1120px;
+        position: relative;
+        isolation: isolate;
+        aspect-ratio: var(--ratio);
+        cursor: ew-resize;
+      }
+      .display.people .stage {
+        --ratio: 1;
+        max-width: 622px;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        user-select: none;
+      }
+      #old {
+        clip-path: inset(0 calc(100% - var(--range)) 0 0);
+      }
+      input[type='range'] {
+        -webkit-appearance: none;
+        appearance: none;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        z-index: 4;
+        cursor: inherit;
+        touch-action: pan-y;
+      }
+      input[type='range']::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 1px;
+        height: 100%;
+        appearance: none;
+      }
+      input[type='range']::-moz-range-thumb {
+        width: 1px;
+        height: 100%;
+        background: transparent;
+        border: 0;
+      }
+      .stage:has(:focus-visible) {
+        box-shadow: 0 0 0 3px #bd6324;
+      }
+      .bar {
+        position: absolute;
+        height: 100%;
+        top: 0;
+        left: var(--range);
+        width: 2px;
+        transform: translateX(-50%);
+        background: #fffaf3;
+        box-shadow: 0 0 5px #4a2c205e;
+        pointer-events: none;
+      }
+      .knob {
+        width: 43px;
+        height: 43px;
+        position: absolute;
+        top: 76%;
+        left: 1px;
+        transform: translate(-50%, -50%);
+        display: grid;
+        place-items: center;
+        color: #673819;
+        background: #fff9f0;
+        border-radius: 50%;
+        box-shadow: 0 1px 9px #3a180543;
+      }
+      .label {
+        position: absolute;
+        top: 14px;
+        z-index: 3;
+        font-weight: 600;
+        font-size: 13px;
+        color: #fffaf1;
+        background: #352920d6;
+        border: 1px solid #ffffff30;
+        letter-spacing: 0.03em;
+        padding: 6px 12px;
+        border-radius: 8px;
+        pointer-events: none;
+      }
+      #before {
+        left: 14px;
+      }
+      #after {
+        right: 14px;
+        background: #8f4018e8;
+      }
+      .bottom {
+        margin: 12px 0 19px;
+        flex-wrap: wrap;
+      }
+      .bottom p {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .bottom p svg {
+        width: 20px;
+        height: 18px;
+        stroke: var(--accent);
+        stroke-width: 1.8;
+        fill: none;
+      }
+      .align {
+        gap: 6px;
+      }
+      .align button {
+        border: 1px solid var(--line);
+        padding: 6px 14px;
+        background: #fffcf7;
+        font-size: 14px;
+      }
+      .align button[aria-pressed='true'] {
+        border-color: #b5704c;
+        background: #fff0dd;
+        color: #843813;
+      }
+      .align button:hover {
+        border-color: #b5704c;
+      }
+      #list {
+        border-top: 1px solid var(--line);
+        padding: 14px 0 25px;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+      #list button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 8px 6px;
+        font-size: 14px;
+      }
+      #list button b {
+        color: #957968;
+        font-size: 12px;
+        font-weight: 400;
+        font-variant-numeric: tabular-nums;
+      }
+      #list button[aria-current] {
+        background: #82401f;
+        color: #fffdf8;
+      }
+      #list button[aria-current] b {
+        color: #eac4a5;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      noscript {
+        display: block;
+        padding: 24px;
+      }
+      @media (max-height: 800px) {
+        header > div {
+          height: 62px;
+        }
+        .top {
+          margin: 16px 0 12px;
+        }
+        h1 {
+          font-size: 22px;
+        }
+        .bottom {
+          margin: 10px 0;
+        }
+        .stage {
+          width: min(100%, calc(max(290px, 100svh - 284px) * var(--ratio)));
+        }
+        #list {
+          padding: 10px 0 12px;
+          gap: 5px;
+        }
+      }
+      @media (max-width: 850px) {
+        header > div,
+        main {
+          padding: 0 16px;
+        }
+        .brand span {
+          display: none;
+        }
+        #list {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 5px;
+        }
+        .counter {
+          gap: 5px;
+        }
+        .counter button {
+          width: 34px;
+          height: 34px;
+        }
+        .counter span {
+          font-size: 13px;
+          margin-right: 2px;
+        }
+        .switch button {
+          padding: 6px 16px;
+        }
+        .brand {
+          font-size: 18px;
+          gap: 6px;
+        }
+        .brand svg {
+          width: 30px;
+        }
+        .top {
+          align-items: flex-start;
+          margin: 18px 0 13px;
+        }
+        .top h1 {
+          font-size: 20px;
+        }
+        .label {
+          font-size: 11px;
+          top: 8px;
+          padding: 4px 8px;
+        }
+        #before {
+          left: 8px;
+        }
+        #after {
+          right: 8px;
+        }
+        .bottom {
+          margin-top: 13px;
+          gap: 9px;
+        }
+        .knob {
+          width: 33px;
+          height: 33px;
+        }
+        .bottom p {
+          font-size: 13px;
+        }
+        .align {
+          justify-content: center;
+        }
+        .display {
+          border-radius: 11px;
+        }
+      }
+      @media (max-width: 570px) {
+        .switch button {padding: 7px 9px}
+        .brand {font-size: 15px;letter-spacing:0.025em}
+        .brand svg {width: 22px;height:22px}
+        header > div {gap: 6px}
+        header > div {
+          height: 63px;
+        }
+        .counter span {
+          display: none;
+        }
+        .top p {
+          min-height: 42px;
+        }
+        .bottom {
+          flex-direction: column;
+          gap: 12px;
+          margin-bottom: 14px;
+        }
+        .align {
+          width: 100%;
+        }
+        .align button {
+          flex: 1;
+          padding: 7px 8px;
+        }
+        #list button {
+          font-size: 13px;
+          gap: 5px;
+        }
+        #list button b {
+          display: none;
+        }
+        .stage {
+          width: 100%;
+        }
+        .display.people .stage {
+          max-width: 100%;
+        }
+        #list {
+          padding-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <div class="brand">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#914019" />
+            <ellipse
+              cx="20"
+              cy="19"
+              rx="14"
+              ry="7"
+              transform="rotate(-32 20 19)"
+              stroke="#fff4de"
+              stroke-width="2"
+            />
+            <ellipse
+              cx="20"
+              cy="21"
+              rx="14"
+              ry="7"
+              transform="rotate(33 20 21)"
+              stroke="#efbe86"
+              stroke-width="2"
+            />
+            <circle cx="20" cy="20" r="2.5" fill="#fff2dd" />
+          </svg>
+          画面对照<span>室内记忆导航 · 1.4.0</span>
+        </div>
+        <nav class="switch" aria-label="对照类别">
+          <button id="mall" aria-pressed="true">商场</button
+          ><button id="people" aria-pressed="false">发型</button><button id="guide" aria-pressed="false">导游</button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="top">
+        <div aria-live="polite">
+          <h1 id="title">西庭喷泉</h1>
+          <p id="caption">正在读取本地画面</p>
+        </div>
+        <div class="counter">
+          <span id="count"></span>
+          <button id="prev" aria-label="上一组">
+            <svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" /></svg>
+          </button>
+          <button id="next" aria-label="下一组">
+            <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="display">
+        <div class="stage">
+          <canvas id="now" role="img" aria-label="1.2.0 调整后"></canvas>
+          <canvas id="old" role="img" aria-label="1.1.1 调整前"></canvas>
+          <div class="bar">
+            <div class="knob">
+              <svg
+                width="28"
+                height="20"
+                viewBox="0 0 28 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 5-5 5 5 5m10-10 5 5-5 5" />
+              </svg>
+            </div>
+          </div>
+          <input
+            id="split"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            step="1"
+            aria-label="调整左侧旧版画面的占比"
+            aria-describedby="help"
+          />
+        </div>
+        <span class="label" id="before">1.1.1　调整前</span
+        ><span class="label" id="after">1.2.0　调整后</span>
+      </div>
+      <div class="bottom">
+        <p id="help">
+          <svg viewBox="0 0 24 20" aria-hidden="true"><path d="m7 5-5 5 5 5m10-10 5 5-5 5M12 1v18" /></svg
+          >左右拖动分界线，比较相同机位的细节
+        </p>
+        <div class="align">
+          <button data-cut="100">只看旧版</button><button data-cut="50">分屏对照</button
+          ><button data-cut="0">只看新版</button>
+        </div>
+      </div>
+      <nav id="list" aria-label="选择对照画面"></nav>
+      <noscript>请在支持 JavaScript 的浏览器中打开本地文件。</noscript>
+      <div hidden>
+        <img src="商场环境对照.png" alt="" /><img src="直梯与连桥对照.png" alt="" /><img
+          src="展台与南门对照.png"
+          alt=""
+        />
+        <img src="桥面与导向对照.png" alt="" /><img src="回廊与地铁对照.png" alt="" />
+        <img src="地下光瀑与扶梯对照.png" alt="" />
+        <img src="发型调整对照.png" alt="" /><img src="发型侧面对照.png" alt="" /><img
+          src="发型细节对照.png"
+          alt=""
+        />
+        <img src="导游仿生铠甲对照.png" alt="" />
+        <img src="导游手势对照.png" alt="" />
+        <img src="导游动作对照.png" alt="" />
+      </div>
+    </main>
+    <script>
+      const sets = [
+        [
+          ['西庭喷泉', '透过玻璃看水束、落水点和池壁。'],
+          ['五楼扶梯', '从顶层看往下层的梯级、扶手和采光顶。'],
+          ['西翼直梯', '观察拉丝门板、呼梯按钮和两边的楼层显示。'],
+          ['玻璃连桥', '看连桥两侧的店面和栏板，再看斜上方的扶梯侧板。'],
+          ['周末展台', '礼盒、模型、吊灯和分层货架都在原展台范围内。'],
+          ['南门入口', '留意滑门、入口地垫和左侧的插画灯箱。'],
+          ['桥面俯看', '从二楼低头看玻璃下方的钢梁、金色装置和喷泉。'],
+          ['中段导向', '比较一楼吊牌上扶梯和卫生间的方向与步行距离。'],
+          ['三楼回廊', '越过扶手往下看，二楼连桥和一楼水池分处不同高度。'],
+          ['地下门厅', '从地下一层看地铁连廊的闸机、门框和沙发后的灯箱画。'],
+          ['地下光瀑', '水面上方可以看到山水灯柱、折纸飞鸟和木格栅吊顶。'],
+          ['地下扶梯', '从一楼下行，观察扶梯井两侧和正前方的楼层牌。'],
+        ],
+        [
+          ['短发中分', '看额头附近的分缝，以及两边的发束如何收向太阳穴。'],
+          ['高盘发', '对照发髻大小、发根方向和耳廓旁的碎发。'],
+          ['高马尾', '看发圈、马尾起弧的位置以及束尾的收尖。'],
+          ['披肩直发', '观察外侧发束如何沿着肩膀落下。'],
+          ['侧分短发', '发顶向一侧梳理，耳边和后颈逐渐变短。'],
+          ['齐耳短发', '留意刘海间隙与下巴附近的弧度。'],
+          ['低马尾', '发束向后收拢，低扎的马尾在颈后弯曲。'],
+          ['花白低髻', '从侧面观察发丝的梳理方向和颈后的发髻。'],
+          ['中分直发', '对照眼镜边缘、发际线和眉梢旁的发束。'],
+          ['短发斜刘海', '留意斜向的刘海、两颊和耳边的弧度。'],
+          ['露额短发', '比较额头两侧的发际线与向后梳起的发顶。'],
+          ['花白短发', '比较灰白发丝、鬓角以及发顶的明暗变化。'],
+        ],
+        [
+          ['赤隼短喙', '金色短喙贴合下颌，赤金羽片贴着头盔和肩头向后收拢。'],
+          ['澜鳐翼鳍', '沿着灯带看两侧卷起的宽鳍，弧形肩甲上的光斑呼应蝠鲼的背纹。'],
+          ['银翼面盘', '雪鸮的面盘围住整条发光面罩。短喙两侧的羽片逐层搭接。'],
+          ['银翼覆羽', '跟在身后观察银白色翼甲、深浅相间的覆羽和披风上的雪鸮纹。'],
+          ['挥手迎接', '手腕转向来访者，拇指张开，四指分别弯曲和展开。'],
+          ['转弯指路', '从背后看右手与橙色箭头。导游伸出食指，收起其余手指。'],
+          ['回头等候', '双脚朝向路线，导游从肩侧回看并举掌示意，背部显示双竖线。'],
+          ['到站介绍', '指路时伸出的食指在到站时放松，导游把掌心向上翻，示意展品方位。'],
+          ['赤隼站姿', '同一机位下看肩宽与腰线。大腿和小腿总长由 81.7 厘米增至 96.5 厘米。'],
+          ['澜鳐迈步', '从侧面看膝盖弯曲、迈步幅度和后脚抬起的位置。'],
+          ['等候姿势', '停下时，双竖线提示等待。对照披风末端与靴底的距离。'],
+          ['披风摆动', '转到斜后方，看向后扬起的披风和交替迈步的双腿。'],
+        ],
+      ]
+      const get = (id) => document.getElementById(id)
+      const split = get('split')
+      const positions = [0, 0, 0]
+      const pictures = [...document.images]
+      let tab = 0,
+        ready = false
+      const format = (n) => String(n).padStart(2, '0')
+      function divide() {
+        const v = Number(split.value)
+        document.documentElement.style.setProperty('--range', v + '%')
+        split.setAttribute('aria-valuetext', '旧版 ' + v + '%，新版 ' + (100 - v) + '%')
+        get('before').hidden = v < 21
+        get('after').hidden = v > 79
+        document.querySelector('.bar').hidden = v === 0 || v === 100
+        document.querySelectorAll('[data-cut]').forEach((button) => {
+          button.setAttribute('aria-pressed', String(Number(button.dataset.cut) === v))
+        })
+      }
+      function display(i) {
+        if (!ready) return
+        const entries = sets[tab]
+        const n = (positions[tab] = (i + entries.length) % entries.length)
+        const [title, caption] = entries[n]
+        get('title').textContent = title
+        get('caption').textContent = caption
+        get('count').textContent = format(n + 1) + ' / ' + format(entries.length)
+        const sheet = tab ? sets[0].length / 2 + (tab === 2 ? sets[1].length / 4 : 0) : 0
+        const image = pictures[sheet + Math.floor(n / (tab ? 4 : 2))]
+        const changes = tab === 2
+          ? n < 8 ? ['1.2.0', '1.3.0'] : ['81.7 cm', '96.5 cm']
+          : ['1.1.1', tab ? '1.1.2' : '1.2.0']
+        const labels=[changes[0]+'　调整前',changes[1]+'　调整后']
+        get('before').textContent=labels[0]
+        get('after').textContent=labels[1]
+        for (const [version, el] of [get('old'), get('now')].entries()) {
+          const x = tab ? (tab === 2 ? 0 : 208) + (n % 4) * 624 : version * 918
+          const y = tab===2?version*624:tab ? version * 632 : 62 + (n % 2) * 576
+          el.width = tab ? 624 : 912
+          el.height = tab ? 624 : 570
+          el.setAttribute('aria-label', title + '，'+labels[version])
+          el.getContext('2d').drawImage(image, x, y, el.width, el.height, 0, 0, el.width, el.height)
+        }
+        Array.from(get('list').children).forEach((btn, j) => {
+          if (n === j) btn.setAttribute('aria-current', 'true')
+          else btn.removeAttribute('aria-current')
+        })
+      }
+      function choose(category) {
+        if (!ready) return
+        tab = category
+        document.querySelector('.display').classList.toggle('people', tab !== 0)
+        get('guide').setAttribute('aria-pressed',String(tab===2))
+        get('mall').setAttribute('aria-pressed', String(tab === 0))
+        get('people').setAttribute('aria-pressed', String(tab === 1))
+        get('list').replaceChildren(
+          ...sets[tab].map(([label], i) => {
+            const button = document.createElement('button')
+            const number = document.createElement('b')
+            number.textContent = format(i + 1)
+            button.append(number, document.createTextNode(label))
+            button.onclick = () => display(i)
+            return button
+          }),
+        )
+        display(positions[tab])
+      }
+      split.oninput = divide
+      get('mall').onclick = () => choose(0)
+      get('people').onclick = () => choose(1)
+      get('guide').onclick = () => choose(2)
+      get('prev').onclick = () => display(positions[tab] - 1)
+      get('next').onclick = () => display(positions[tab] + 1)
+      for (const b of document.querySelectorAll('[data-cut]'))
+        b.onclick = () => {
+          split.value = b.dataset.cut
+          divide()
+        }
+      Promise.all(pictures.map((im) => im.decode()))
+        .then(() => {
+          ready = true
+          choose(location.hash==='#guide'?2:location.hash==='#people'?1:0)
+          divide()
+        })
+        .catch(() => {
+          get('caption').textContent = '画面文件不完整，请重新解压源码包或使用独立对照页。'
+        })
+    </script>
+  </body>
+</html>

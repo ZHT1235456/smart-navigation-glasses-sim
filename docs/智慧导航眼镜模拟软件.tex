@@ -1,0 +1,494 @@
+\documentclass[a4paper,10pt]{ctexart}
+
+% 页面边距与版式（紧凑学术报告风格，严格控制 6 页以内）
+\usepackage[top=1.70cm, bottom=1.65cm, left=1.75cm, right=1.75cm, headheight=20pt]{geometry}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath, amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, calc, shadows}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[colorlinks=true, linkcolor=primaryblue, urlcolor=accentteal, citecolor=primaryblue]{hyperref}
+
+% 自定义配色体系（科技蓝 + 海洋青 + 琥珀暖金 + 紫罗兰）
+\definecolor{primaryblue}{HTML}{1D4ED8}
+\definecolor{deepnavy}{HTML}{0F2952}
+\definecolor{accentteal}{HTML}{0D9488}
+\definecolor{warmamber}{HTML}{C2410C}
+\definecolor{softpurple}{HTML}{6D28D9}
+\definecolor{rosered}{HTML}{BE123C}
+\definecolor{forestgrn}{HTML}{15803D}
+\definecolor{slatebg}{HTML}{F8FAFC}
+\definecolor{slateborder}{HTML}{CBD5E1}
+
+% 章节标题样式
+\titleformat{\section}{\large\bfseries\color{deepnavy}}{\thesection}{0.55em}{}[\vspace{-0.45em}\color{slateborder}\rule{\linewidth}{0.6pt}]
+\titleformat{\subsection}{\normalsize\bfseries\color{accentteal}}{\thesubsection}{0.45em}{}
+\titlespacing*{\section}{0pt}{7pt}{3.5pt}
+\titlespacing*{\subsection}{0pt}{4.5pt}{2pt}
+
+% 页眉页脚
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{gray}智慧导航眼镜模拟软件（v1.4.0 技术文档）}
+\fancyhead[R]{\footnotesize\color{gray}朱华天，GPT-6.3 Astra Persistent \textbar{} 2026年12月18日}
+\fancyfoot[C]{\footnotesize\color{gray}第 \thepage 页}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{slateborder}\leaders\hrule height \headrulewidth\hfill}}
+
+% 列表与浮动体紧凑间距
+\setlist[itemize]{itemsep=1pt, topsep=2pt, parsep=0pt, leftmargin=1.4em}
+\setlist[enumerate]{itemsep=1pt, topsep=2pt, parsep=0pt, leftmargin=1.5em}
+\captionsetup{font=footnotesize, labelfont=bf, skip=3pt}
+\captionsetup[sub]{font=scriptsize, skip=2pt}
+\setlength{\textfloatsep}{5pt plus 1.5pt minus 1.5pt}
+\setlength{\intextsep}{4.5pt plus 1.5pt minus 1.5pt}
+
+% 摘要框样式（纯 TikZ 实现，无需额外宏包）
+\newsavebox{\summarycontent}
+\newenvironment{summarybox}[1][摘要]{%
+  \def\summarytitle{#1}%
+  \begin{lrbox}{\summarycontent}%
+  \begin{minipage}{\dimexpr\linewidth-16pt\relax}%
+  \small
+}{%
+  \end{minipage}%
+  \end{lrbox}%
+  \noindent\begin{tikzpicture}
+    \node[rectangle, rounded corners=3pt, draw=deepnavy!80!black, fill=slatebg, line width=0.7pt, inner sep=7pt, align=left] (box) {\usebox{\summarycontent}};
+    \node[rectangle, rounded corners=2.5pt, fill=deepnavy, text=white, font=\bfseries\footnotesize, anchor=west, inner xsep=6pt, inner ysep=2pt] at ([xshift=10pt]box.north west) {\summarytitle};
+  \end{tikzpicture}\par\vspace{2pt}%
+}
+
+\begin{document}
+
+% ==================== 标题区 ====================
+\begin{center}
+  {\LARGE\bfseries\color{deepnavy} 智慧导航眼镜模拟软件}\\[0.45em]
+  {\normalsize\bfseries 朱华天，GPT-6.3 Astra Persistent}\\[0.2em]
+  {\small\color{darkgray} 2026年12月18日}\\[0.25em]
+  {\small\textbf{GitHub 仓库：}\href{https://github.com/ZHT1235456/smart-navigation-glasses-sim}{\texttt{https://github.com/ZHT1235456/smart-navigation-glasses-sim}}}
+\end{center}
+\vspace{0.15em}
+
+\begin{summarybox}[摘要]
+\small
+针对无卫星信号（GPS-Denied）复杂室内公共空间中「定位易漂移、忘名难检索、同名展区易混淆」三大核心痛点，本文介绍全离线三维桌面平台\textbf{智慧导航眼镜模拟软件}（智能眼镜室内记忆导航仿真系统，v1.4.0）。平台基于 Three.js（WebGL 2）、React、TypeScript、Blender 5.1 与 Tauri 2（Rust + WebView2）构建，涵盖六层商业综合体「云屿环廊」（216 个可导航地点、94 套原创商标）与双层海洋馆「澜汀水族馆」（24 个目的地、12 处动态生物展缸）。系统融合四状态扩展卡尔曼滤波（EKF）步行推算与透视店招视觉测距、基于梯度与色彩的无文字景物匹配、自动驻留记忆与同名分层找回、跨楼层时间代价可见图 A* 规划、本地 Paraformer INT8 普通话听写、Qwen3-1.7B 约束式路人对话以及具备二连杆逆运动学零滑移步态与 33$\times$23 质点披风的仿生导游机器人。系统经 439.92\,m 固定路线消融实验、360 组双馆同名找回实验、FLEURS 公开普通话评估及 21 组 1080p 帧率基准验证，所有核心模块均实现本地离线闭环运行。
+\end{summarybox}
+
+% ==================== 第 1 节 ====================
+\section{项目概述与双场馆第一人称体验}
+
+在大型商业综合体、交通枢纽与主题场馆内，卫星定位信号完全受阻，用户经常面临两类典型认知困境：其一是\textbf{「记得视觉线索但忘了地名」}（例如记得咖啡店门牌上的铃铛图案或一楼的金色圆环喷泉）；其二是\textbf{「跨层同名地点混淆」}（例如 B1 与 1F 均名为「西庭光瀑」，或水族馆 1F 蓝光与 2F 粉光均名为「海月展厅」）。智慧导航眼镜模拟软件以纯第一人称佩戴者视角出发，通过「边走边记、凭景问路、自然交互、仿生陪同」的范式，为下一代室内增强现实（AR）导航眼镜提供可复现、可量化的算法验证与交互评测环境。
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{商场第一人称.png}
+    \caption{云屿环廊商场 1F 西庭第一人称镜片视野与平面反射}
+  \end{subfigure}\hspace{0.025\textwidth}
+  \begin{subfigure}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-entry.png}
+    \caption{澜汀水族馆远洋巨幕、冷蓝镜片与澜鳐导游迎宾}
+  \end{subfigure}
+  \\[2.5pt]
+  \begin{subfigure}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{guide-lead.png}
+    \caption{赤隼导游领航与第一人称地面 AR 转向箭头引导}
+  \end{subfigure}\hspace{0.025\textwidth}
+  \begin{subfigure}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{景物问路.png}
+    \caption{1F 西庭金环喷泉前凭景物查询 B1 同名光瀑距离}
+  \end{subfigure}
+  \caption{双场馆第一人称智能眼镜渲染视野、仿生导游领航与景物记忆问路实机画面}
+  \label{fig:overview_scenes}
+\end{figure}
+
+如图~\ref{fig:overview_scenes} 所示，软件界面模拟真实 AR 眼镜的半透明镜框与鼻托轮廓，中央视野完全留给三维环境，按 \texttt{I} 键可一键收起辅助 HUD 进入沉浸观展模式。商场采用暖灰与琥珀金视觉语言，水族馆自动切换为深海蓝青色系；两个场馆共享同一套定位估计、通行几何、自动记忆、离线听写与导游控制内核，便于开展跨场景算法迁移对比实验。
+
+% ==================== 第 2 节 ====================
+\clearpage
+\section{系统总体架构与背后学术论文支撑}
+
+\subsection{端到端离线闭环架构（彩色流程图）}
+
+软件采用\textbf{「真值物理仿真与估计导航解耦」}设计：三维渲染、碰撞检测与噪声传感器生成读取虚拟身体真值，而路线规划、AR 引导与自动地点记忆仅消费滤波器估计位姿与实时 WebGL 画布视觉识别结果，避免信息泄露。图~\ref{fig:arch_flow} 展示了系统四层离线闭环架构与完整的多模态信号流。
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+    box/.style={rectangle, rounded corners=3.5pt, draw=#1!80!black, fill=#1!16, line width=0.8pt, align=center, font=\scriptsize, minimum height=0.92cm, inner sep=3.5pt, drop shadow={shadow xshift=0.6pt, shadow yshift=-0.8pt, opacity=0.14}},
+    stage/.style={rectangle, rounded corners=3pt, draw=#1!80!black, fill=#1!85!black, text=white, font=\scriptsize\bfseries, align=center, minimum width=0.52cm, minimum height=1.10cm, inner sep=2pt},
+    arr/.style={-{Stealth[length=2.1mm, width=1.4mm]}, line width=0.85pt, draw=#1!85!black},
+    darr/.style={-{Stealth[length=2.0mm, width=1.3mm]}, line width=0.75pt, dashed, draw=#1!80!black},
+    lbl/.style={font=\tiny, fill=white, inner sep=1pt, rounded corners=1pt}
+  ]
+    % Layer 1: 感知层
+    \node[stage=primaryblue] (s1) {感\\知\\层};
+    \node[box=primaryblue, right=0.28cm of s1, text width=3.95cm] (n_render) {\textbf{双场馆 3D 实时渲染}\\Three.js / WebGL 2 / Blender 16人\\纯画面帧缓冲读取（无 UI 遮挡）};
+    \node[box=primaryblue, right=1.15cm of n_render, text width=3.85cm] (n_sensor) {\textbf{惯性与换层传感器仿真}\\步长 $L$、航向 $\theta$（含漂移噪声）\\可选合成地标与电梯出口事件};
+    \node[box=primaryblue, right=1.15cm of n_sensor, text width=3.95cm] (n_audio) {\textbf{离线普通话语音采集}\\16\,kHz 单声道 + Silero VAD\\前景能量回落端点检测};
+
+    % Layer 2: 定位与识别层
+    \node[stage=accentteal, below=0.72cm of s1] (s2) {定\\位\\识\\别};
+    \node[box=accentteal, right=0.28cm of s2, text width=3.95cm] (n_vision) {\textbf{双路径纯画面视觉识别}\\店招/展牌：96$\times$18 200维 Softmax\\无文字景物：12$\times$10 CoHOG+RGB};
+    \node[box=accentteal, right=1.15cm of n_vision, text width=3.85cm] (n_ekf) {\textbf{四状态 EKF 融合定位}\\状态 $[x,z,b_\theta,b_s]^\top$ + Joseph 更新\\射线交面测距与 $\chi^2 \le 9.21$ 拒识};
+    \node[box=accentteal, right=1.15cm of n_ekf, text width=3.95cm] (n_asr) {\textbf{Paraformer INT8 本地转写}\\sherpa-onnx (Rust) / WASM\\场馆词表纠偏 + 整句预览确认};
+
+    % Layer 3: 记忆与规划层
+    \node[stage=warmamber, below=0.72cm of s2] (s3) {记\\忆\\规\\划};
+    \node[box=warmamber, right=0.28cm of s3, text width=3.95cm] (n_mem) {\textbf{自动驻留记忆库}\\速度/距离/通视/停留时长判定\\独立 ID 区分同名层 + 到访小图};
+    \node[box=warmamber, right=1.15cm of n_mem, text width=3.85cm] (n_nlu) {\textbf{中文意图解析与消歧}\\多轮上下文、图形/景物别名\\「刚才/上次」限定历史检索};
+    \node[box=warmamber, right=1.15cm of n_nlu, text width=3.95cm] (n_astar) {\textbf{MuNES 跨楼层可见图 A*}\\身体半径收缩 + 步行/直梯/扶梯\\时间代价寻路与轨迹原路返回};
+
+    % Layer 4: 交互呈现层
+    \node[stage=softpurple, below=0.72cm of s3] (s4) {交\\互\\呈\\现};
+    \node[box=softpurple, right=0.28cm of s4, text width=3.95cm] (n_hud) {\textbf{NavMarkAR 镜片引导}\\第一人称地面箭头 + 拐点地标\\零强制转向防晕动 + 极简隐藏};
+    \node[box=softpurple, right=1.15cm of n_hud, text width=3.85cm] (n_guide) {\textbf{仿生导游协同陪同}\\赤隼/澜鳐/银翼 + 二连杆 IK 步态\\33$\times$23 披风 + 路人避让手势};
+    \node[box=softpurple, right=1.15cm of n_guide, text width=3.95cm] (n_npc) {\textbf{约束式 NPC 与双馆评测}\\Qwen3-1.7B (llama.cpp) 闲聊\\同名找回实验 + CSV 轨迹导出};
+
+    % Layer background groups
+    \begin{scope}[on background layer]
+      \node[fit=(s1)(n_render)(n_audio), draw=primaryblue!35, fill=primaryblue!4, rounded corners=4pt, inner sep=3.5pt] {};
+      \node[fit=(s2)(n_vision)(n_asr), draw=accentteal!35, fill=accentteal!4, rounded corners=4pt, inner sep=3.5pt] {};
+      \node[fit=(s3)(n_mem)(n_astar), draw=warmamber!35, fill=warmamber!4, rounded corners=4pt, inner sep=3.5pt] {};
+      \node[fit=(s4)(n_hud)(n_npc), draw=softpurple!35, fill=softpurple!4, rounded corners=4pt, inner sep=3.5pt] {};
+    \end{scope}
+
+    % Layer 1 -> Layer 2
+    \draw[arr=primaryblue] (n_render.south) -- (n_vision.north);
+    \draw[arr=primaryblue] (n_sensor.south) -- (n_ekf.north);
+    \draw[arr=primaryblue] (n_audio.south) -- (n_asr.north);
+
+    % Layer 2 internal & Layer 2 -> Layer 3
+    \draw[arr=accentteal] (n_vision.east) -- node[lbl, above=1pt]{店招测距} (n_ekf.west);
+    \draw[arr=accentteal] (n_vision.south) -- node[lbl, left=2pt]{景物/小图} (n_mem.north);
+    \draw[arr=accentteal] ([xshift=-0.8cm]n_ekf.south) -- ++(0,-0.28) -| node[lbl, pos=0.25, above=-1pt]{估计位姿} ([xshift=1.1cm]n_mem.north);
+    \draw[darr=deepnavy] ([xshift=0.8cm]n_ekf.south) -- ++(0,-0.28) -| node[lbl, pos=0.25, above=-1pt, text=deepnavy]{当前坐标} ([xshift=-1.0cm]n_astar.north);
+    \draw[arr=accentteal] (n_asr.south) -- ++(0,-0.18) -| node[lbl, pos=0.25, above=-1pt]{确认文本} ([xshift=0.6cm]n_nlu.north);
+
+    % Layer 3 internal & Layer 3 -> Layer 4
+    \draw[arr=warmamber] (n_mem.east) -- node[lbl, above=1pt]{历史索引} (n_nlu.west);
+    \draw[arr=warmamber] (n_nlu.east) -- node[lbl, above=1pt]{目标/偏好} (n_astar.west);
+
+    \draw[darr=rosered] (n_mem.south) -- node[lbl, left=2pt, text=rosered]{回访反馈} (n_hud.north);
+    \draw[arr=softpurple] ([xshift=-0.9cm]n_astar.south) -- ++(0,-0.28) -| node[lbl, pos=0.18, above=-1pt]{路径折线} ([xshift=0.9cm]n_hud.north);
+    \draw[arr=softpurple] ([xshift=-0.3cm]n_astar.south) -- ++(0,-0.28) -| ([xshift=0.4cm]n_guide.north);
+    \draw[arr=softpurple] ([xshift=0.7cm]n_astar.south) -- ([xshift=0.7cm]n_npc.north);
+  \end{tikzpicture}
+  \caption{智慧导航眼镜模拟软件四层离线闭环架构与多模态信号流图}
+  \label{fig:arch_flow}
+\end{figure}
+
+\subsection{项目背后的核心学术论文与工程转化}
+
+本系统在立项与迭代阶段系统调研了室内视觉惯性导航、视觉地点识别、跨层寻路、语音端点检测、人机协同导览与约束式生成 NPC 等方向的代表性论文，并将前沿算法思想轻量化重构为可在集成显卡上稳定 60\,FPS 运行的工程实现。表~\ref{tab:papers} 总结了各子系统对应的理论文献与本项目具体落地方案。
+
+\begin{table}[H]
+  \centering
+  \scriptsize
+  \caption{项目核心子系统背后的学术论文依据与工程化实现对照}
+  \label{tab:papers}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{p{2.35cm} p{5.55cm} p{7.75cm}}
+    \toprule
+    \textbf{研究问题} & \textbf{代表性学术论文} & \textbf{本项目的轻量化工程实现} \\
+    \midrule
+    无 GPS 漂移抑制 & V-PDR（Qian 等, 2020）；视觉特征约束 PDR（Chen 等, 2023） & 四状态 EKF 传播步长与航向偏差，利用店招射线交面测距与 Joseph 协方差更新抑制漂移，免去重型后端图优化 \\
+    场景文字与虚拟视点识别 & 商场场景文字视觉定位（Tang 等, 2022）；RenderNet 虚拟视点扩充（Zhang 等, 2022） & 程序合成多视角 96$\times$18 图块训练 200 维特征 Softmax 分类器，辅以网格形状与笔画偏移复核实现 0 误接收 \\
+    无文字景物地点识别 & CoHOG 轻量梯度方向直方图（Zaffar 等, 2020）；序列过滤（Tomită 等, 2022）；VPR-Bench（Zaffar 等, 2021） & 提取 12$\times$10 网格 8 方向梯度与 RGB 描述子，支持 9 偏移对齐、几何通视复核及跨时间两次一致确认 \\
+    室内驻留与地标记忆 & 室内驻留漂移提取（Yu 等, 2019）；语义轨迹标注（de Graaff 等, 2016）；地标寻路综述（Yeşiltepe 等, 2021；Albrecht 等, 2021） & 综合速度（$\le 0.26$\,m/s）、通视距离与停留时长自动记录到访，分配独立地点 ID 区分同名楼层并附带 192$\times$112 缩略图 \\
+    跨楼层路径与 AR 引导 & 复杂公共设施导航（Czogalla \& Naumann, 2016）；MuNES 跨层规划（Jung 等, 2024）；NavMarkAR（Qiu 等, 2023） & 构建收缩通道可见图，对步行、直梯、扶梯统一按秒估算通行代价执行 A* 寻路；第一人称脚下箭头与地标语义提示 \\
+    离线普通话听写与解析 & Paraformer 非自回归并行解码（Gao 等, 2022）；能量+统计 VAD（Wu \& Zhang, 2011）；防过早截断（Zhao 等）；导航语义解析（Zheng 等, 2017） & 本地 INT8 权重（Rust sherpa-onnx / WASM）+ Silero VAD + 前景能量回落判尾 + 整句确认；规则意图与多轮上下文消歧 \\
+    仿生导游、人流与 NPC & 社交步速跟随（Hansen \& Clement, 2023）；协作等候（Malviya \& Kala, 2023）；展馆言行协调（Yamazaki 等, 2010）；并排行走（Page \& Warren）；约束式 NPC（Zhao） & 路线折线预瞄与动态侧让、到站转身摊掌介绍、二连杆 IK 零滑移步态；同伴速度协同；Qwen3-1.7B 受游戏状态约束防剧透 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ==================== 第 3 节 ====================
+\clearpage
+\section{无 GPS 视觉-PDR 融合定位与自动驻留记忆}
+
+\subsection{四状态扩展卡尔曼滤波（EKF）与店招射线测距}
+
+在没有 GPS 信号的室内环境中，行人航位推算（PDR）虽能连续给出步态位移，但固定步长比例误差与时变航向陀螺漂移会导致位置误差随行走距离发散。借鉴 V-PDR~\cite{qian2020} 与视觉约束 PDR~\cite{chen2023}，系统将佩戴者状态定义为四维向量 $\mathbf{x}_k = [x_k,\, z_k,\, b_{\theta,k},\, b_{s,k}]^\top$，其中 $(x_k, z_k)$ 为当前楼层水平坐标（东向为 $+x$、南向为 $+z$），$b_{\theta,k}$ 为航向偏差，$b_{s,k}$ 为步长相对比例偏差。每当检测到带噪声的测量步长 $L_k$ 与航向 $\theta_k$ 时，状态按如下运动学模型向前传播：
+\begin{equation}
+  d_k = \frac{L_k}{1 + b_{s,k-1}}, \qquad
+  \begin{bmatrix} x_k^- \\ z_k^- \end{bmatrix}
+  = \begin{bmatrix} x_{k-1} \\ z_{k-1} \end{bmatrix}
+  + d_k \begin{bmatrix} \sin(\theta_k - b_{\theta,k-1}) \\ -\cos(\theta_k - b_{\theta,k-1}) \end{bmatrix}, \qquad
+  \mathbf{P}_k^- = \mathbf{F}_k \mathbf{P}_{k-1} \mathbf{F}_k^\top + \mathbf{Q}_k.
+\end{equation}
+
+当佩戴者望向商铺招牌或水族馆展牌时，视觉前端直接从 WebGL 渲染画布读取无 UI 遮挡的候选区域，经透视校正裁切为 $96 \times 18$ 像素正面图块，提取 $32 \times 6$ 亮度网格与 8 维色彩/对比度特征拼成 200 维特征向量，送入本机 CPU 训练的 Softmax 线性分类器（商场 94 类 + 未知类，水族馆 12 类 + 未知类）。为防止同底色陌生文字引发误匹配，程序要求首选得分 $\ge 0.56$、与次选分差 $\ge 0.23$、网格形状相似度 $\ge 0.72$ 且容许 $\pm 1$ 像素偏移的笔画模板相似度 $\ge 0.53$。通过复核后，从标识中心像素发射相机射线与已知标识安装高度水平面（商场店招 $3.641$\,m，视点标称高度 $1.61$\,m）求交，得到相对位移 $\Delta \mathbf{p}_{\text{obs}}$ 并反推观测坐标 $\mathbf{z}_k = \mathbf{p}_{\text{sign}} - \Delta \mathbf{p}_{\text{obs}}$。滤波器验证楼层、通视性、距离（$<10.8$\,m）、偏角（$<0.81$\,rad）及二维归一化新息平方（NIS $\le 9.21$，对应 $\chi^2_{2,0.99}$）后，采用数值稳定的 Joseph 形式更新协方差，且通道几何投影仅作用于外部输出而不回写内部状态，避免贴墙行走时法向位移信息被反复抹除。
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{自动识别店招.png}
+    \caption{雾铃咖啡店招识别与自动记忆触发}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{同名地标记忆.png}
+    \caption{B1/1F 同名「西庭光瀑」分层记忆}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-lab.png}
+    \caption{定位实验误差曲线与校正源开关}
+  \end{subfigure}
+  \caption{纯画面店招自动视觉识别、同名地标分层记忆卡片与实时定位误差监测面板}
+  \label{fig:vision_memory_lab}
+\end{figure}
+
+\subsection{无文字景物匹配与自动驻留记忆机制}
+
+面对喷泉、连桥、海底隧道等不含可读店招的开放景物，受 CoHOG~\cite{zaffar2020} 与序列视觉过滤~\cite{tomita2022} 启发，系统离线构建覆盖两馆 32 处地标、34 个观察方向（共 170 视点、仅占 244.8\,KB）的轻量特征库。运行时将视野中央缩至 $96\times 80$ 像素，在 $12\times 10$ 单元格上计算 8 方向无符号梯度直方图与 RGB 均值，以 $0.58/0.42$ 权重在 $3\times 3$ 单元平移对齐下求取最小损失。当最高分 $\ge 0.73$、领先次选 $\ge 0.043$、通过 $5.65$\,m 通视与视向复核，且在 $0.27\text{--}1.4$\,s 内连续两次识别一致时，即确认景物到访（不改写定位坐标，确保安全解耦）。在 1184$\times$740 横屏与 408$\times$768 窄屏各 140 正例与 162 负例测试中，两组均达到 127/140 正确通过且\textbf{零误接收}。
+
+停留检测器借鉴室内驻留漂移提取~\cite{yu2019}，在步行速度 $\le 0.26$\,m/s 时累计停留时间：具备店招/展牌/景物视觉证据且距到达点 $<5.65$\,m 时仅需停留 $1.65$\,s 即自动写入记忆并截取 $192\times 112$ JPEG 到访小图；仅凭位置估计（$<2.62$\,m 且通视）需停留 $3.0$\,s；无明确地标处（距上次记录 $>3$\,m、半径 $0.85$\,m 内）停留 $6.0$\,s 则记为「某地附近」驻足点。离开后再次到访才累加访问次数。
+
+\begin{table}[H]
+  \centering
+  \scriptsize
+  \caption{439.92\,m 跨五层固定轨迹（30 随机种子，共 20,130 样本，标准噪声）定位消融对照}
+  \label{tab:loc_ablation}
+  \renewcommand{\arraystretch}{1.1}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    \textbf{定位融合配置（标准传感器噪声）} & \textbf{水平 RMSE (m)} & \textbf{水平 P95 (m)} & \textbf{最大误差 (m)} & \textbf{店招校正数} & \textbf{合成地标数} \\
+    \midrule
+    纯步行推算（Raw PDR） & 1.9323 & 3.4171 & 5.5652 & 0 & 0 \\
+    通道约束 + 已知换层出口 & 1.1398 & 2.1704 & 4.9939 & 0 & 0 \\
+    \textbf{通道 + 出口 + 纯画面店招视觉校正} & \textbf{0.4880} & \textbf{1.1632} & \textbf{2.6322} & \textbf{2,277} & \textbf{0} \\
+    通道 + 出口 + 合成地标 & 0.1689 & 0.3012 & 1.2253 & 0 & 4,250 \\
+    通道 + 出口 + 店招视觉 + 合成地标 & 0.1563 & 0.2823 & 1.1447 & 2,269 & 4,252 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+如表~\ref{tab:loc_ablation} 所示，仅在关闭合成地标的纯画面对照中，加入透视店招识别与 EKF 融合后，水平 RMSE 即从 $1.1398$\,m 骤降至 \textbf{$0.4880$\,m}（降幅 57.2\%），P95 误差由 $2.1704$\,m 降至 $1.1632$\,m；全部 96 家商户 4 视角共 384 次实机渲染识别 100\% 正确，遮挡与同底色陌生文字负例全部拒识。
+
+% ==================== 第 4 节 ====================
+\clearpage
+\section{跨楼层路径规划、同名地点找回与离线普通话听写}
+
+\subsection{MuNES 跨楼层可见图 A* 规划与双馆同名找回}
+
+针对多楼层商业体与海洋馆，参考 MuNES~\cite{jung2024}，程序以 $1$\,mm 精度离散楼层轮廓，按佩戴者身体半径 $0.36$\,m 收缩走廊与膨胀障碍（常规路径优先保持 $0.83$\,m 舒适余量），在每层墙角与垂直交通口构建可见图，并以统一的时间代价（秒）连接跨层边执行 A* 搜索：
+\begin{equation}
+  C_{\text{walk}}(u,v) = \frac{\|\mathbf{p}_u - \mathbf{p}_v\|_2}{1.35}, \qquad
+  C_{\text{lift}}(\Delta f) = 12 + 3\,|\Delta f|, \qquad
+  C_{\text{esc}}(\Delta f) = 10\,|\Delta f|,
+\end{equation}
+其中启发函数 $h(n) = \|\mathbf{p}_n - \mathbf{p}_g\|_2 / 1.35 + 3\,|f_n - f_g|$ 严格满足可采纳性。当用户说出「去五楼电影院，不走扶梯」时，规划器动态剪除扶梯跨层边；调用「原路返回」时则倒序回溯最多 6,000 点滤波轨迹。全量验证覆盖商场 216 目的地共 139,968 次有序点对及水族馆 552 条有向路线，结果与 Dijkstra 最短时间 100\% 一致。
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.375\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-blue.png}
+    \caption{水族馆 1F「海月展厅」蓝光水母自动记忆与导游解说}
+  \end{subfigure}\hspace{0.05\textwidth}
+  \begin{subfigure}[b]{0.375\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-pink.png}
+    \caption{水族馆 2F 同名「海月展厅」粉光水母分层区分}
+  \end{subfigure}
+  \\[2pt]
+  \begin{subfigure}[b]{0.375\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{地下光瀑.png}
+    \caption{商场 B1「西庭光瀑」山水灯柱与折纸飞鸟景物地标}
+  \end{subfigure}\hspace{0.05\textwidth}
+  \begin{subfigure}[b]{0.375\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{听写换层.png}
+    \caption{离线普通话听写预览「带我去五楼电影院不走扶梯」}
+  \end{subfigure}
+  \caption{双馆跨层同名展厅/地标视觉区分与离线普通话换层偏好语音预览}
+  \label{fig:samename_speech}
+\end{figure}
+
+在高噪声且关闭合成地标的「同名找回」对照实验中（商场：1F 金环喷泉 vs B1 飞鸟光瀑；水族馆：1F 蓝光水母 vs 2F 粉光水母），无视觉辅助基线在商场因惯性漂移导致首站仅记住 17/30 次；开启 $880\times 550$ 实时画面 CoHOG 景物匹配后，商场与水族馆均以 \textbf{30/30（100\%）} 准确找回首站且零错选、坐标误差变化 $0.000$\,m。
+
+\subsection{离线普通话听写链路与抗噪端点检测}
+
+为保障隐私与完全离线可用，软件集成非自回归并行解码模型 \textbf{Paraformer 中文 INT8}~\cite{gao2022}（约 232\,MiB，桌面端通过 Rust 调用 \texttt{sherpa-onnx 2.0.4}，浏览器端无缝回退 WebAssembly），相比流式 Zipformer INT8，单句推理中位数由 $390.5$\,ms 降至 \textbf{$104.5$\,ms}（P95 仅 $142$\,ms），且在 74 条导航指令上原始整句完全相符率更高（66/74 对比 62/74）。在多人嘈杂背景中，仅靠 Silero VAD 5.1.2 往往因持续人声而无法判尾（0/74 自动结束）；参考 Wu 与 Zhang~\cite{wu2011} 的能量-统计组合思路，系统在关闭浏览器自动增益与降噪以保留近场声压差的前提下，设计了前景音量回落端点检测与防过早截断机制（图~\ref{fig:speech_flow}）。
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+    node distance=0.32cm,
+    sbox/.style={rectangle, rounded corners=3pt, draw=#1!80!black, fill=#1!16, line width=0.75pt, align=center, font=\scriptsize, minimum height=0.82cm, inner sep=3.2pt},
+    sarr/.style={-{Stealth[length=2mm, width=1.3mm]}, line width=0.8pt, draw=#1!85!black}
+  ]
+    \node[sbox=primaryblue, text width=2.45cm] (a1) {\textbf{16\,kHz 单声道}\\关闭 AGC / 降噪\\保留近场声压差};
+    \node[sbox=accentteal, right=of a1, text width=2.75cm] (a2) {\textbf{双模端点检测}\\Silero VAD (512点)\\+ 前景能量 1.28\,s 回落};
+    \node[sbox=warmamber, right=of a2, text width=2.85cm] (a3) {\textbf{Paraformer INT8}\\前缀稳定临时字幕\\整句重识别 (104.5\,ms)};
+    \node[sbox=softpurple, right=of a3, text width=2.95cm] (a4) {\textbf{场馆词表与消歧}\\同音纠偏(海归$\to$海龟)\\否定词强制人工确认};
+    \node[sbox=forestgrn, right=of a4, text width=2.45cm] (a5) {\textbf{意图路由执行}\\历史记忆/目录查址\\触发 A* 或导游带路};
+    \draw[sarr=primaryblue] (a1) -- (a2);
+    \draw[sarr=accentteal] (a2) -- (a3);
+    \draw[sarr=warmamber] (a3) -- (a4);
+    \draw[sarr=softpurple] (a4) -- (a5);
+  \end{tikzpicture}
+  \caption{离线普通话语音听写、前景音量判尾与防反转意图确认彩色流程图}
+  \label{fig:speech_flow}
+\end{figure}
+
+在公开真人普通话测试集 \textbf{FLEURS}（945 段，约 3 小时 4 分钟）上，本机 Paraformer 整体字错率（CER）为 \textbf{9.81\%}，纯汉字子集（654 段）CER 低至 \textbf{2.99\%}；在叠加六路真人朗读（10\,dB SNR）的持续背景人声实验中，加入前景音量判断后，两组 74 条指令的自动判尾数由 0/74 跃升至 \textbf{65/74} 与 \textbf{69/74}；同时针对「只坐直梯 / 别坐直梯」等首字易反转短句，界面拒绝盲目预选，强制展示预览供用户核对回车后才触发导航。
+
+% ==================== 第 5 节 ====================
+\clearpage
+\section{仿生导游协同引导、约束式 NPC 与人群仿真}
+
+\subsection{三款原创仿生导游、零滑移 IK 步态与安全手势}
+
+软件将三维导游机器人深度融入导航闭环：先由 ImageGen 确立「赤隼（猎隼赤金飞羽）」「澜鳐（蝠鲼弧形翼鳍）」「银翼（雪鸮圆形面盘）」三款圆角仿生铠甲概念，再以程序化椭圆截面曲面与 128 方向球面离线环境光遮蔽（AO）在 Three.js 中重建可活动网格（图~\ref{fig:guide_showcase}）。导游遵循人机社交距离研究~\cite{hansen2023,malviya2023,yamazaki2010}，沿路线折线预瞄 $2.69$\,m、优先侧偏 $0.84$\,m 行走以让出地面箭头视线；距离拉大超过 $3.35$\,m 或用户暂停时回看举手并点亮背部双竖线，转弯前 $0.395$\,rad 提前伸出食指与背部橙色箭头，到站后站至侧边摊掌解说。
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.47\textwidth}
+    \centering
+    \includegraphics[height=4.45cm]{导游圆角概念设计.png}
+    \caption{ImageGen 三款仿生铠甲概念设计}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.51\textwidth}
+    \centering
+    \includegraphics[height=4.45cm]{导游手势与回看.png}
+    \caption{Three.js 实机三款导游与五类第一人称社交手势}
+  \end{subfigure}
+  \caption{仿生导游机器人从圆角概念设计到实机五态协同引导手势（迎宾、示意、转弯、回看等候、摊掌介绍）}
+  \label{fig:guide_showcase}
+\end{figure}
+
+在底层运动学方面，腿部总长优化至 $96.5$\,cm（静立髋高 $105.8$\,cm），采用世界坐标锁定支撑脚 + 二连杆解析逆运动学反算髋膝角度；机械手采用「上臂定肘轴、前臂控旋前旋后、手腕仅弯偏」的解耦结构，并提前 $0.21$\,s 与 $0.42$\,s 预测周边路人轨迹，有行人侵入时单侧食指横向伸出量由 $0.97$\,m 自动收至 $0.29$\,m；背部 $33\times 23$ 双片开衩披风以 $90$\,Hz 固定子步求解重力与风压弹簧约束，既显动态飘逸又清晰展露迈步姿态。在覆盖两馆 240 终点、480 条路线的 15/20/30/60\,Hz 多频率压力测试中，导游 100\% 准时抵达，行进间 97.4\% 样本保持同层通视与最佳视场角，全场景支撑脚滑移第 95 百分位均 $\le 0.085$\,mm（最大仅 $0.146$\,mm，表~\ref{tab:guide_stride}）。
+
+\begin{table}[H]
+  \centering
+  \scriptsize
+  \caption{仿生导游支撑脚零滑移测试（鞋底采样点 $<4$\,mm 支撑区间水平位移）与多帧率跟随验证}
+  \label{tab:guide_stride}
+  \renewcommand{\arraystretch}{1.08}
+  \begin{tabular}{lrrrr|lrrr}
+    \toprule
+    \textbf{步态场景} & \textbf{帧率} & \textbf{支撑区间} & \textbf{P95 (mm)} & \textbf{最大滑移 (mm)} & \textbf{陪同仿真频率} & \textbf{到达路线} & \textbf{行进最小距} & \textbf{到站最小距} \\
+    \midrule
+    平路直行 / 连续弯道 & 60 & 28 / 29 & 0.000 / 0.085 & 0.077 / 0.085 & 15\,Hz 重放 & 480 / 480 & 0.988\,m & 2.223\,m \\
+    起步刹停 / 原地转身 & 60 & 24 / 52 & 0.065 / 0.079 & 0.065 / 0.098 & 20\,Hz（默认） & 480 / 480 & 0.975\,m & 2.223\,m \\
+    商场五站连续导览 & 30 & 389 & 0.054 & 0.146 & 30\,Hz 重放 & 480 / 480 & 0.946\,m & 2.222\,m \\
+    水族馆六站连续导览 & 30 & 244 & 0.053 & 0.146 & 60\,Hz 重放 & 480 / 480 & 0.928\,m & 2.221\,m \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{约束式本地大模型 NPC 与高密度人群模拟}
+
+商城与水族馆内配置 16 款基于 Blender 5.1 脚本生成的原创东亚成年人模型（22--23 根骨骼、24 组服饰、316,561 个分层发丝顶点与发梢防穿插动力学），最高峰期支持全商场 1,140 人、单层 190 人同时漫步、结伴并排行走与入座休憩。在默认「热闹」客流下，结伴顾客 92.9\%（商场）与 90.0\%（水族馆）的时间维持在 $1.5$\,m 同伴间距内。走近任意顾客按 \texttt{C} 即可自然交谈：自由闲聊由桌面端本地 \texttt{llama.cpp} 驱动 \textbf{Qwen3-1.7B（Q4\_K\_M）} 在 CPU 上离线生成短回复（限 96 token，标有「AI 生成」）；而依据约束式 NPC 原则~\cite{zhao_npc}，任务线索、楼层距离与导航动作按钮严格绑定真实场馆目录与寻宝章节，杜绝大模型编造方位或提前剧透。
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{路人对话.png}
+    \caption{本地 Qwen3-1.7B 路人约束式对话}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-lens.png}
+    \caption{水族馆展缸变焦取景与观测玩法}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.325\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{商场对话人脸对照.png}
+    \caption{Blender 东亚顾客面部与发丝近景迭代}
+  \end{subfigure}
+  \caption{离线大模型路人对话、水下观测取景与多角色 Blender 骨骼人群资产}
+  \label{fig:npc_crowd}
+\end{figure}
+
+% ==================== 第 6 节 ====================
+\clearpage
+\section{实时渲染性能、沉浸式交互与真实世界迁移边界}
+
+为在普通集显笔记本上提供流畅体验，场景采用多级细节（LOD，9.3\,m/10.3\,m 滞回切换）、6 帧分摊双立方体环境贴图采样、512$\times$288 平面地砖/水面共享反射、80 店面烘焙远景橱窗图集与展台实心遮挡剔除。在集显设备 1920$\times$1080 开启实时地面反射的 21 组场景压力测试中（每组预热 42 帧、采样 180 帧），包含 190 人高峰中庭、玻璃连桥俯看、导游全关节跟随与鲨影隧道在内的 19 组机位均稳跑 \textbf{60\,FPS}（P95 帧耗时 $16.8\text{--}16.9$\,ms），2232$\times$1395 高分辨率高峰入口亦达 $59.3$\,FPS。表~\ref{tab:perf_summary} 汇总了系统代表性实测指标，图~\ref{fig:gallery_end} 展示了多层空间透视与沉浸式交互设施。
+
+\begin{table}[H]
+  \centering
+  \scriptsize
+  \caption{智慧导航眼镜模拟软件代表性子系统自动化测试与性能基准汇总}
+  \label{tab:perf_summary}
+  \renewcommand{\arraystretch}{1.03}
+  \begin{tabular}{p{2.25cm} p{6.85cm} p{6.85cm}}
+    \toprule
+    \textbf{验证维度} & \textbf{测试规模与条件} & \textbf{核心量化指标} \\
+    \midrule
+    实时渲染帧率 & 集显 1080p 开地面反射，21 场景（含 190 人高峰与导游） & 19 组稳跑 \textbf{60.0\,FPS}（P95 16.8\,ms）；2232$\times$1395 达 59.3\,FPS \\
+    店招与展牌识别 & 商场 96 店$\times$4 视角 + 水族馆 12 展牌$\times$5 视角 + 负例 & 384/384 与 60/60 全部正确，\textbf{0 误接收} \\
+    双馆同名找回 & 高噪声关合成地标，每馆 30 种子（开启 CoHOG 景物） & 商场 17/30 $\to$ \textbf{30/30}，水族馆 \textbf{30/30}，零错选 \\
+    离线普通话听写 & FLEURS 公开 945 段 + 74 条导航指令 10\,dB 混音 & 总体 CER \textbf{9.81\%}（纯汉字 \textbf{2.99\%}）；单句中位 \textbf{104.5\,ms} \\
+    跨层路径与几何 & 商场 139,968 点对 + 水族馆 552 点对 + 30 吊牌 120 指向 & 与 Dijkstra \textbf{100\% 一致}，26,112 次面部蒙皮误差 $<3\times 10^{-5}$\,mm \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.305\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{桥面俯看.png}
+    \caption{2F 玻璃连桥俯看 1F 金环喷泉水景}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.305\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{sea-tunnel.png}
+    \caption{鲨影隧道透明拱顶与礁鲨群游}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.305\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{抓娃娃.png}
+    \caption{商场星团抓娃娃机与寻宝收藏互动}
+  \end{subfigure}
+  \caption{多层挑空空间透视、海底拱廊渲染与商场沉浸式互动设施}
+  \label{fig:gallery_end}
+\end{figure}
+
+\textbf{能力边界与向实体 AR 眼镜迁移路径：}本软件定位为受控离线仿真与算法验证平台，目前已知楼层几何、相机内参、换层事件及无类别标识候选框，尚未模拟真实佩戴中的剧烈头部抖动、强逆光运动模糊、动态遮挡招牌检测及跨店铺翻新变化。向实体智慧导航眼镜迁移时，需依次完成四项工程衔接：（1）接入经授权的实拍多商场数据集与轻量端侧文字/招牌目标检测器替代仿真候选框；（2）集成真实 IMU 零速更新（ZUPT）与气压计/Wi-Fi 换层检测替代已知换层事件；（3）在真实多楼层动线上联合评测定位 RMSE、错层率与视觉拒识率；（4）结合用户隐私授权开展端侧记忆精确率、召回率与无障碍安全性实测。
+
+% ==================== 参考文献 ====================
+\vspace{-0.5em}
+\renewcommand{\refname}{\normalsize\bfseries\color{deepnavy}参考文献}
+\begin{thebibliography}{14}
+\scriptsize
+\setlength{\itemsep}{0.1pt}
+\setlength{\parskip}{0pt}
+\bibitem{qian2020} Qian J, Ma J, Ying R, et al. A novel indoor localization method based on image retrieval and pedestrian dead reckoning (V-PDR). \emph{Applied Sciences}, 2020, 10(11): 3803.
+\bibitem{chen2023} Chen L, et al. A novel pedestrian dead reckoning method based on visual feature map constraints for indoor localization. \emph{IEEE Sensors Journal}, 2023.
+\bibitem{yu2019} Yu C, El-Sheimy N, Lan H, Liu Z. A drift of stay pattern extraction method for indoor positioning. \emph{ISPRS Int. J. Geo-Inf.}, 2019, 8(11): 468.
+\bibitem{jung2024} Jung S, et al. MuNES: Multifloor navigation including elevators and stairs for indoor wayfinding. \emph{arXiv:2402.04535}, 2024.
+\bibitem{qiu2023} Qiu Y, et al. NavMarkAR: A landmark-based augmented reality wayfinding system for smart glasses. \emph{arXiv:2311.12220}, 2023.
+\bibitem{zhang2022} Zhang Y, et al. RenderNet: Visual relocalization using virtual viewpoints in indoor environments. \emph{arXiv:2207.12579}, 2022.
+\bibitem{zaffar2020} Zaffar M, Ehsan S, Milford M, McDonald-Maier K. CoHOG: A light-weight, compute-efficient, and training-free visual place recognition technique. \emph{IEEE RA-L}, 2020, 5(2): 1835--1842.
+\bibitem{tomita2022} Tomită M A, Zaffar M, Milford M, et al. Sequence-based filtering for visual route-based navigation: Analysing the benefits, trade-offs and design choices. \emph{IEEE Access}, 2022, 10: 81974--81987.
+\bibitem{gao2022} Gao Z, Zhang S, McLoughlin I, Yan Z. Paraformer: Fast and accurate parallel transformer for non-autoregressive end-to-end speech recognition. \emph{INTERSPEECH}, 2022 (arXiv:2206.08317).
+\bibitem{wu2011} Wu J, Zhang X L. An efficient voice activity detection algorithm by combining statistical model and energy detection. \emph{EURASIP J. Adv. Signal Process.}, 2011, 2011: 18.
+\bibitem{hansen2023} Hansen S T, Clement J. Walk with me: Socially acceptable speed and distance control for mobile guide robots. \emph{Aalborg University}, 2023.
+\bibitem{malviya2023} Malviya V, Kala R. Navigation with a cooperative social robot for a museum tour guide. \emph{Robotica}, 2023.
+\bibitem{yamazaki2010} Yamazaki A, Yamazaki K, Burdelski M, et al. Coordination of verbal and non-verbal actions in human-robot interaction at museums. \emph{Journal of Pragmatics}, 2010, 42(9): 2398--2414.
+\bibitem{zhao_npc} Zhao Y. Designing constrained generative NPCs with dynamic world state and disclosure control. \emph{Game AI / Interactive Narrative}, 2024.
+\end{thebibliography}
+
+\end{document}
