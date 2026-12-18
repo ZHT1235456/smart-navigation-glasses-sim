@@ -1,0 +1,19 @@
+[package]
+name = "indoor-memory-navigation"
+version = "1.4.0"
+description = "智能眼镜室内记忆导航仿真系统"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[target.'cfg(windows)'.dependencies]
+sherpa-onnx = "=2.0.4"
+sha2 = "0.11"
+
+[profile.release]
+strip = true
+codegen-units = 8

@@ -1,0 +1,79 @@
+[
+  {
+    "ms": 11678,
+    "source": "model",
+    "prompt": "你好呀，你叫什么名字？",
+    "answer": "我叫远青，喜欢海藻，常坐在观澜长椅上看水。今天有什么想看的吗？"
+  },
+  {
+    "ms": 7972,
+    "source": "model",
+    "prompt": "你也喜欢拍鱼吗？",
+    "answer": "我喜欢拍鱼，但更爱看海藻随水流摆动。你呢？"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "海月展厅在哪里？",
+    "answer": "1F 蓝色水母，2F 粉色水母。你想看哪一个？"
+  },
+  {
+    "ms": 1,
+    "source": "guide",
+    "prompt": "粉色那个",
+    "answer": "可以去海月展厅。粉光下，水母的伞体一张一合。楼下同名展厅的水母在蓝光里。",
+    "destination": "7-moon"
+  },
+  {
+    "ms": 15591,
+    "source": "model",
+    "prompt": "你最喜欢在这里干什么？",
+    "answer": "我最喜欢在珊瑚长椅上看鱼群游动，观察它们一起转向的样子。"
+  },
+  {
+    "ms": 25895,
+    "source": "model",
+    "prompt": "这里有什么值得看的？",
+    "answer": "珊瑚礁边有发光的鱼，它们像星星一样闪烁。",
+    "destination": "6-ocean"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "海龟湾在几楼？",
+    "answer": "海龟湾在2F，走过去大约50米。",
+    "destination": "7-turtle"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "怎么拍照？",
+    "answer": "在展缸旁按 F 取景，用滚轮或 Z 变焦。对准它按空格拍照，按 J 翻看观测手册。"
+  },
+  {
+    "ms": 19679,
+    "source": "model",
+    "prompt": "你是怎么观察鱼群的？",
+    "answer": "我靠远洋巨幕看鱼群，他们一起转向的样子很有趣。你看到过吗？"
+  },
+  {
+    "ms": 11244,
+    "source": "model",
+    "prompt": "你看鱼群转弯的时候会想到什么？",
+    "answer": "转弯时鱼群像在跳舞，我想起它们的默契和节奏。你呢？"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "哪里能看到蝠鲼壁画？",
+    "answer": "蝠鲼壁画在1F，走过去大约35米。",
+    "destination": "6-mural"
+  },
+  {
+    "ms": 12086,
+    "source": "model",
+    "prompt": "我想看鲸鲨",
+    "answer": "鲸鲨在远洋巨幕里游动，像海洋的呼吸。你来试试？",
+    "destination": "6-ocean"
+  }
+]

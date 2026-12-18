@@ -1,0 +1,405 @@
+{
+  "source": "zh-CN offline synthesis, development phrases",
+  "total": 36,
+  "exact": 35,
+  "sameIntent": 36,
+  "needsChoice": 0,
+  "wrongActionWithoutChoice": 0,
+  "unrelated": 13,
+  "unrelatedRoutes": 0,
+  "unrelatedChanges": 0,
+  "rows": [
+    {
+      "text": "带我去远洋巨幕",
+      "heard": "带我去远洋巨幕",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-ocean|fast|"
+    },
+    {
+      "text": "去看鲸鲨",
+      "heard": "去看鲸鲨",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-ocean|fast|"
+    },
+    {
+      "text": "导游换上红色披风",
+      "heard": "导游换上红色披风",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:falcon"
+    },
+    {
+      "text": "换成澜鳐",
+      "heard": "换成澜鳐",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:manta"
+    },
+    {
+      "text": "去看鲨鱼",
+      "heard": "去看鲨鱼",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-tunnel|fast|"
+    },
+    {
+      "text": "我想看鲸鲨",
+      "heard": "我想看鲸鲨",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-ocean|fast|"
+    },
+    {
+      "text": "带我去看鲸鲨",
+      "heard": "带我去看鲸鲨",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-ocean|fast|"
+    },
+    {
+      "text": "去鲨影隧道",
+      "heard": "去鲨影隧道",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-tunnel|fast|"
+    },
+    {
+      "text": "去海底隧道",
+      "heard": "去海底隧道",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-tunnel|fast|"
+    },
+    {
+      "text": "导游带我去看鲨鱼",
+      "heard": "导游带我去看鲨鱼",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-tunnel|fast||guide:join"
+    },
+    {
+      "text": "导游带我去看海龟",
+      "heard": "导游带我去看海龟",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-turtle|fast||guide:join"
+    },
+    {
+      "text": "带我去看小丑鱼",
+      "heard": "带我去看小丑鱼",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-reef|fast|"
+    },
+    {
+      "text": "去二楼海龟湾",
+      "heard": "去二楼海龟湾",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-turtle|fast|"
+    },
+    {
+      "text": "去二楼海藻森林",
+      "heard": "去二楼海藻森林",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-forest|fast|"
+    },
+    {
+      "text": "带我去鳐鱼浅滩",
+      "heard": "带我去鳐鱼浅滩",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-ray|fast|"
+    },
+    {
+      "text": "带我去蝠鲼壁画",
+      "heard": "带我去蝠鲼壁画",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-mural|fast|"
+    },
+    {
+      "text": "去银潮鱼群",
+      "heard": "去银潮鱼群",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-shoal|fast|"
+    },
+    {
+      "text": "去珊瑚花园",
+      "heard": "去珊瑚花园",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-coral|fast|"
+    },
+    {
+      "text": "去银鳞风暴",
+      "heard": "去银鳞风暴",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-swirl|fast|"
+    },
+    {
+      "text": "去玻璃隧道",
+      "heard": "去玻璃隧道",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-tunnel|fast|"
+    },
+    {
+      "text": "去看紫色水母",
+      "heard": "去看紫色水母",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-stars|fast|"
+    },
+    {
+      "text": "去看蓝色的水母",
+      "heard": "去看蓝色的水母",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-moon|fast|"
+    },
+    {
+      "text": "去二楼海月展厅",
+      "heard": "去二楼海月展厅",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-moon|fast|"
+    },
+    {
+      "text": "海月展厅在哪里",
+      "heard": "海月展厅在哪里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|6-moon,7-moon"
+    },
+    {
+      "text": "粉色那个",
+      "heard": "粉色那个",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|7-moon|fast|"
+    },
+    {
+      "text": "我刚才看的蓝色水母在哪一层",
+      "heard": "我刚才看的蓝色水母在哪一层",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|6-moon|fast|"
+    },
+    {
+      "text": "现在带我过去",
+      "heard": "现在带我过去",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-moon|fast|"
+    },
+    {
+      "text": "带我回刚才看蓝色水母的地方",
+      "heard": "带我回刚才看蓝色水母的地方",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-moon|fast|"
+    },
+    {
+      "text": "刚才看的蓝色水母在哪一层",
+      "heard": "刚才看的蓝色水母在哪一层",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|6-moon|fast|"
+    },
+    {
+      "text": "带我回刚才的蓝色水母缸",
+      "heard": "带我回刚才的蓝色水母缸",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-moon|fast|"
+    },
+    {
+      "text": "去潮汐直梯",
+      "heard": "去潮汐直梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|6-lift,7-lift"
+    },
+    {
+      "text": "带我参观",
+      "heard": "带我参观",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:begin"
+    },
+    {
+      "text": "下一站",
+      "heard": "下一站",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:next"
+    },
+    {
+      "text": "结束导览",
+      "heard": "结束导览",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:dismiss"
+    },
+    {
+      "text": "介绍一下这里",
+      "heard": "介绍一下这里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:explain"
+    },
+    {
+      "text": "去出口",
+      "heard": "以出口",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|6-gate|fast|"
+    },
+    {
+      "text": "你是谁",
+      "heard": "你说谁",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "你听得到吗",
+      "heard": "你听得到吗",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "我喜欢这里的水母",
+      "heard": "我喜欢这里的水母",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "这些鱼真漂亮",
+      "heard": "鉴于真漂亮",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "水族馆里人好多",
+      "heard": "最初管理员好多",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "海龟好可爱",
+      "heard": "海龟好可爱",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "海龟停下了",
+      "heard": "海龟停下了",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "一旦停下",
+      "heard": "一旦停下",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "今天吃什么",
+      "heard": "今天去什么",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "海月展厅好美",
+      "heard": "凯说展厅好美",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "我刚才拍照了",
+      "heard": "到刚才海藻吗",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "这个机器人真好看",
+      "heard": "这个机器人真好看",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "导游的披风真好看",
+      "heard": "导游的披风真好看",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    }
+  ]
+}

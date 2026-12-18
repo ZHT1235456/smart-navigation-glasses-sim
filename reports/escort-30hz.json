@@ -1,0 +1,168 @@
+{
+  "hz": 30,
+  "routes": 480,
+  "minViewerGapM": 0.946,
+  "minStopGapM": 2.222,
+  "rows": [
+    {
+      "floor": 0,
+      "welcome": false,
+      "routes": 35,
+      "minViewerGapM": 0.979,
+      "closest": "0-s6 → 0-bench",
+      "minStopGapM": 2.226,
+      "movingFrames": 32711,
+      "inView": 32110
+    },
+    {
+      "floor": 0,
+      "welcome": true,
+      "routes": 35,
+      "minViewerGapM": 1.121,
+      "closest": "0-s4 → 0-escalatorWest",
+      "minStopGapM": 2.227,
+      "movingFrames": 32710,
+      "inView": 31914
+    },
+    {
+      "floor": 1,
+      "welcome": false,
+      "routes": 37,
+      "minViewerGapM": 1.151,
+      "closest": "1-s4 → 1-bench",
+      "minStopGapM": 2.223,
+      "movingFrames": 36269,
+      "inView": 35606
+    },
+    {
+      "floor": 1,
+      "welcome": true,
+      "routes": 37,
+      "minViewerGapM": 0.946,
+      "closest": "1-s13 → 1-benchGarden",
+      "minStopGapM": 2.23,
+      "movingFrames": 36268,
+      "inView": 35602
+    },
+    {
+      "floor": 2,
+      "welcome": false,
+      "routes": 36,
+      "minViewerGapM": 1.092,
+      "closest": "2-s5 → 2-bench",
+      "minStopGapM": 2.222,
+      "movingFrames": 35460,
+      "inView": 34690
+    },
+    {
+      "floor": 2,
+      "welcome": true,
+      "routes": 36,
+      "minViewerGapM": 1.1,
+      "closest": "2-s7 → 2-west",
+      "minStopGapM": 2.224,
+      "movingFrames": 35458,
+      "inView": 34455
+    },
+    {
+      "floor": 3,
+      "welcome": false,
+      "routes": 36,
+      "minViewerGapM": 1.093,
+      "closest": "3-s5 → 3-bench",
+      "minStopGapM": 2.227,
+      "movingFrames": 35912,
+      "inView": 35424
+    },
+    {
+      "floor": 3,
+      "welcome": true,
+      "routes": 36,
+      "minViewerGapM": 0.998,
+      "closest": "3-s13 → 3-benchGarden",
+      "minStopGapM": 2.228,
+      "movingFrames": 35914,
+      "inView": 34945
+    },
+    {
+      "floor": 4,
+      "welcome": false,
+      "routes": 35,
+      "minViewerGapM": 1.375,
+      "closest": "4-escalatorWest → 4-s4",
+      "minStopGapM": 2.225,
+      "movingFrames": 34186,
+      "inView": 33522
+    },
+    {
+      "floor": 4,
+      "welcome": true,
+      "routes": 35,
+      "minViewerGapM": 1.101,
+      "closest": "4-s8 → 4-east",
+      "minStopGapM": 2.231,
+      "movingFrames": 34186,
+      "inView": 33304
+    },
+    {
+      "floor": 5,
+      "welcome": false,
+      "routes": 37,
+      "minViewerGapM": 1.092,
+      "closest": "5-s4 → 5-bench",
+      "minStopGapM": 2.23,
+      "movingFrames": 37271,
+      "inView": 36551
+    },
+    {
+      "floor": 5,
+      "welcome": true,
+      "routes": 37,
+      "minViewerGapM": 1.047,
+      "closest": "5-s7 → 5-west",
+      "minStopGapM": 2.225,
+      "movingFrames": 37270,
+      "inView": 36290
+    },
+    {
+      "floor": 6,
+      "welcome": false,
+      "routes": 13,
+      "minViewerGapM": 1.49,
+      "closest": "6-seat5 → 6-moon",
+      "minStopGapM": 2.234,
+      "movingFrames": 8093,
+      "inView": 7808
+    },
+    {
+      "floor": 6,
+      "welcome": true,
+      "routes": 13,
+      "minViewerGapM": 1.049,
+      "closest": "6-wc → 6-tunnel",
+      "minStopGapM": 2.255,
+      "movingFrames": 8093,
+      "inView": 7648
+    },
+    {
+      "floor": 7,
+      "welcome": false,
+      "routes": 11,
+      "minViewerGapM": 1.322,
+      "closest": "7-seat8 → 7-swirl",
+      "minStopGapM": 2.257,
+      "movingFrames": 4757,
+      "inView": 4534
+    },
+    {
+      "floor": 7,
+      "welcome": true,
+      "routes": 11,
+      "minViewerGapM": 1.143,
+      "closest": "7-wc → 7-moon",
+      "minStopGapM": 2.233,
+      "movingFrames": 4757,
+      "inView": 4490
+    }
+  ]
+}

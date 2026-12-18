@@ -1,0 +1,1706 @@
+{
+  "kind": "paired-rendered-sign-replay",
+  "noise": "normal",
+  "itinerary": [
+    "1-gate",
+    "1-s3",
+    "1-s10",
+    "1-display12",
+    "2-s6",
+    "4-s2",
+    "5-s2",
+    "0-s0",
+    "1-gate"
+  ],
+  "seeds": [
+    20261216,
+    20365945,
+    20470674,
+    20575403,
+    20680132,
+    20784861,
+    20889590,
+    20994319,
+    21099048,
+    21203777,
+    21308506,
+    21413235,
+    21517964,
+    21622693,
+    21727422,
+    21832151,
+    21936880,
+    22041609,
+    22146338,
+    22251067,
+    22355796,
+    22460525,
+    22565254,
+    22669983,
+    22774712,
+    22879441,
+    22984170,
+    23088899,
+    23193628,
+    23298357
+  ],
+  "meters": 439.92,
+  "transfers": 5,
+  "exposures": 666,
+  "plannedGlances": 6,
+  "recognized": 267,
+  "results": [
+    {
+      "synthetic": false,
+      "image": false,
+      "samples": 20130,
+      "rmse": 1.1398,
+      "p95": 2.1704,
+      "max": 4.9939,
+      "syntheticFixes": 0,
+      "visualFixes": 0,
+      "geometryRejected": 0,
+      "filterRejected": 0
+    },
+    {
+      "synthetic": false,
+      "image": true,
+      "samples": 20130,
+      "rmse": 0.488,
+      "p95": 1.1632,
+      "max": 2.6322,
+      "syntheticFixes": 0,
+      "visualFixes": 2277,
+      "geometryRejected": 5733,
+      "filterRejected": 0
+    },
+    {
+      "synthetic": true,
+      "image": false,
+      "samples": 20130,
+      "rmse": 0.1689,
+      "p95": 0.3012,
+      "max": 1.2253,
+      "syntheticFixes": 4250,
+      "visualFixes": 0,
+      "geometryRejected": 0,
+      "filterRejected": 14
+    },
+    {
+      "synthetic": true,
+      "image": true,
+      "samples": 20130,
+      "rmse": 0.1563,
+      "p95": 0.2823,
+      "max": 1.1447,
+      "syntheticFixes": 4252,
+      "visualFixes": 2269,
+      "geometryRejected": 5741,
+      "filterRejected": 12
+    }
+  ],
+  "images": [
+    {
+      "step": 23,
+      "place": "棱舟数码",
+      "plannedGlance": false,
+      "error": 0.174
+    },
+    {
+      "step": 25,
+      "place": "棱舟数码",
+      "plannedGlance": false,
+      "error": 0.2013
+    },
+    {
+      "step": 26,
+      "place": "棱舟数码",
+      "plannedGlance": false,
+      "error": 0.9087
+    },
+    {
+      "step": 27,
+      "place": "棱舟数码",
+      "plannedGlance": false,
+      "error": 0.9756
+    },
+    {
+      "step": 64,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0338
+    },
+    {
+      "step": 65,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.061
+    },
+    {
+      "step": 66,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.1587
+    },
+    {
+      "step": 67,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0396
+    },
+    {
+      "step": 68,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.1715
+    },
+    {
+      "step": 69,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0226
+    },
+    {
+      "step": 70,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0845
+    },
+    {
+      "step": 71,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0347
+    },
+    {
+      "step": 72,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0954
+    },
+    {
+      "step": 73,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0498
+    },
+    {
+      "step": 74,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.1274
+    },
+    {
+      "step": 75,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0201
+    },
+    {
+      "step": 76,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.1253
+    },
+    {
+      "step": 77,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0144
+    },
+    {
+      "step": 78,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0986
+    },
+    {
+      "step": 79,
+      "place": "雾铃咖啡",
+      "plannedGlance": false,
+      "error": 0.0148
+    },
+    {
+      "step": 84,
+      "place": "雾铃咖啡",
+      "plannedGlance": true,
+      "error": 0.0715
+    },
+    {
+      "step": 98,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.4641
+    },
+    {
+      "step": 99,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.2366
+    },
+    {
+      "step": 101,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.5257
+    },
+    {
+      "step": 102,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1388
+    },
+    {
+      "step": 103,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.5381
+    },
+    {
+      "step": 104,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0538
+    },
+    {
+      "step": 105,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.6311
+    },
+    {
+      "step": 107,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.8068
+    },
+    {
+      "step": 108,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.6819
+    },
+    {
+      "step": 109,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0397
+    },
+    {
+      "step": 110,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.3241
+    },
+    {
+      "step": 111,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.3617
+    },
+    {
+      "step": 112,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0982
+    },
+    {
+      "step": 113,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1195
+    },
+    {
+      "step": 114,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.2924
+    },
+    {
+      "step": 115,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.392
+    },
+    {
+      "step": 116,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.5066
+    },
+    {
+      "step": 117,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1779
+    },
+    {
+      "step": 118,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1276
+    },
+    {
+      "step": 119,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1102
+    },
+    {
+      "step": 120,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1236
+    },
+    {
+      "step": 123,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.5265
+    },
+    {
+      "step": 125,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.352
+    },
+    {
+      "step": 126,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.3163
+    },
+    {
+      "step": 127,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.1231
+    },
+    {
+      "step": 128,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.483
+    },
+    {
+      "step": 129,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.1844
+    },
+    {
+      "step": 130,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.1411
+    },
+    {
+      "step": 131,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.3893
+    },
+    {
+      "step": 132,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2825
+    },
+    {
+      "step": 133,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.0782
+    },
+    {
+      "step": 134,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.0997
+    },
+    {
+      "step": 135,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2209
+    },
+    {
+      "step": 136,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.3066
+    },
+    {
+      "step": 137,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2332
+    },
+    {
+      "step": 138,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2795
+    },
+    {
+      "step": 139,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2966
+    },
+    {
+      "step": 140,
+      "place": "攀云社",
+      "plannedGlance": false,
+      "error": 0.2857
+    },
+    {
+      "step": 146,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2933
+    },
+    {
+      "step": 147,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.263
+    },
+    {
+      "step": 148,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2662
+    },
+    {
+      "step": 149,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.293
+    },
+    {
+      "step": 150,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.4112
+    },
+    {
+      "step": 151,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2609
+    },
+    {
+      "step": 152,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.3751
+    },
+    {
+      "step": 153,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2971
+    },
+    {
+      "step": 154,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2105
+    },
+    {
+      "step": 155,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1119
+    },
+    {
+      "step": 156,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2526
+    },
+    {
+      "step": 157,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1079
+    },
+    {
+      "step": 158,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1275
+    },
+    {
+      "step": 159,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.2675
+    },
+    {
+      "step": 160,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1196
+    },
+    {
+      "step": 161,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.0836
+    },
+    {
+      "step": 162,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1474
+    },
+    {
+      "step": 163,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1226
+    },
+    {
+      "step": 164,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1589
+    },
+    {
+      "step": 165,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1773
+    },
+    {
+      "step": 166,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1089
+    },
+    {
+      "step": 167,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1412
+    },
+    {
+      "step": 168,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1049
+    },
+    {
+      "step": 169,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.0908
+    },
+    {
+      "step": 170,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1911
+    },
+    {
+      "step": 171,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.102
+    },
+    {
+      "step": 172,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.1489
+    },
+    {
+      "step": 173,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.032
+    },
+    {
+      "step": 174,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.0849
+    },
+    {
+      "step": 175,
+      "place": "绒沫烘焙",
+      "plannedGlance": false,
+      "error": 0.0446
+    },
+    {
+      "step": 184,
+      "place": "绒沫烘焙",
+      "plannedGlance": true,
+      "error": 0.0715
+    },
+    {
+      "step": 230,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.4742
+    },
+    {
+      "step": 231,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.5519
+    },
+    {
+      "step": 232,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.2127
+    },
+    {
+      "step": 233,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.1078
+    },
+    {
+      "step": 234,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.1497
+    },
+    {
+      "step": 235,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.0654
+    },
+    {
+      "step": 236,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.2679
+    },
+    {
+      "step": 237,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.2781
+    },
+    {
+      "step": 238,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.1095
+    },
+    {
+      "step": 239,
+      "place": "绯芒美妆",
+      "plannedGlance": false,
+      "error": 0.275
+    },
+    {
+      "step": 255,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.18
+    },
+    {
+      "step": 256,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0211
+    },
+    {
+      "step": 257,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.2362
+    },
+    {
+      "step": 258,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0507
+    },
+    {
+      "step": 259,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0742
+    },
+    {
+      "step": 260,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1458
+    },
+    {
+      "step": 261,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1721
+    },
+    {
+      "step": 262,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1521
+    },
+    {
+      "step": 263,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0937
+    },
+    {
+      "step": 264,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0096
+    },
+    {
+      "step": 265,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1241
+    },
+    {
+      "step": 266,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0549
+    },
+    {
+      "step": 267,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0275
+    },
+    {
+      "step": 268,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0509
+    },
+    {
+      "step": 269,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0638
+    },
+    {
+      "step": 270,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1026
+    },
+    {
+      "step": 271,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0802
+    },
+    {
+      "step": 272,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0157
+    },
+    {
+      "step": 273,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.1344
+    },
+    {
+      "step": 274,
+      "place": "三屿鞋履",
+      "plannedGlance": false,
+      "error": 0.0614
+    },
+    {
+      "step": 275,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0447
+    },
+    {
+      "step": 276,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0646
+    },
+    {
+      "step": 277,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1112
+    },
+    {
+      "step": 278,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.2207
+    },
+    {
+      "step": 279,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0687
+    },
+    {
+      "step": 280,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0179
+    },
+    {
+      "step": 281,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1411
+    },
+    {
+      "step": 282,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0291
+    },
+    {
+      "step": 283,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.2475
+    },
+    {
+      "step": 284,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0227
+    },
+    {
+      "step": 285,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1424
+    },
+    {
+      "step": 286,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1549
+    },
+    {
+      "step": 287,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1188
+    },
+    {
+      "step": 288,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0971
+    },
+    {
+      "step": 289,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.2013
+    },
+    {
+      "step": 290,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1009
+    },
+    {
+      "step": 291,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1287
+    },
+    {
+      "step": 292,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0531
+    },
+    {
+      "step": 293,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1541
+    },
+    {
+      "step": 294,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0607
+    },
+    {
+      "step": 295,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1394
+    },
+    {
+      "step": 296,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0283
+    },
+    {
+      "step": 297,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1356
+    },
+    {
+      "step": 298,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.0182
+    },
+    {
+      "step": 299,
+      "place": "折鲸书局",
+      "plannedGlance": false,
+      "error": 0.1152
+    },
+    {
+      "step": 304,
+      "place": "折鲸书局",
+      "plannedGlance": true,
+      "error": 0.017
+    },
+    {
+      "step": 315,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.2735
+    },
+    {
+      "step": 316,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.4092
+    },
+    {
+      "step": 317,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.5418
+    },
+    {
+      "step": 318,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.1547
+    },
+    {
+      "step": 319,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.6393
+    },
+    {
+      "step": 320,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.0644
+    },
+    {
+      "step": 321,
+      "place": "青幕小物",
+      "plannedGlance": false,
+      "error": 0.0437
+    },
+    {
+      "step": 332,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.3785
+    },
+    {
+      "step": 333,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.3435
+    },
+    {
+      "step": 334,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.2671
+    },
+    {
+      "step": 335,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.3408
+    },
+    {
+      "step": 336,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.2716
+    },
+    {
+      "step": 337,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.2357
+    },
+    {
+      "step": 338,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.1499
+    },
+    {
+      "step": 339,
+      "place": "柔芦织造",
+      "plannedGlance": false,
+      "error": 0.0459
+    },
+    {
+      "step": 341,
+      "place": "麦荫小馆",
+      "plannedGlance": false,
+      "error": 0.1811
+    },
+    {
+      "step": 342,
+      "place": "麦荫小馆",
+      "plannedGlance": false,
+      "error": 0.1329
+    },
+    {
+      "step": 343,
+      "place": "麦荫小馆",
+      "plannedGlance": false,
+      "error": 0.0336
+    },
+    {
+      "step": 344,
+      "place": "麦荫小馆",
+      "plannedGlance": false,
+      "error": 0.0389
+    },
+    {
+      "step": 348,
+      "place": "麦荫小馆",
+      "plannedGlance": false,
+      "error": 0.2031
+    },
+    {
+      "step": 368,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.4854
+    },
+    {
+      "step": 370,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.2451
+    },
+    {
+      "step": 371,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.4361
+    },
+    {
+      "step": 372,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.4022
+    },
+    {
+      "step": 373,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.2783
+    },
+    {
+      "step": 374,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.3942
+    },
+    {
+      "step": 375,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.2875
+    },
+    {
+      "step": 376,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.2486
+    },
+    {
+      "step": 377,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.069
+    },
+    {
+      "step": 378,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.3168
+    },
+    {
+      "step": 379,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0552
+    },
+    {
+      "step": 380,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.2084
+    },
+    {
+      "step": 381,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1063
+    },
+    {
+      "step": 382,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0496
+    },
+    {
+      "step": 383,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0366
+    },
+    {
+      "step": 384,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0488
+    },
+    {
+      "step": 385,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0359
+    },
+    {
+      "step": 386,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0924
+    },
+    {
+      "step": 387,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1315
+    },
+    {
+      "step": 388,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0677
+    },
+    {
+      "step": 389,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1485
+    },
+    {
+      "step": 390,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0233
+    },
+    {
+      "step": 391,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1489
+    },
+    {
+      "step": 392,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0183
+    },
+    {
+      "step": 393,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1675
+    },
+    {
+      "step": 394,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0319
+    },
+    {
+      "step": 395,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0993
+    },
+    {
+      "step": 396,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0349
+    },
+    {
+      "step": 397,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.1028
+    },
+    {
+      "step": 398,
+      "place": "沸雪火锅",
+      "plannedGlance": false,
+      "error": 0.0492
+    },
+    {
+      "step": 405,
+      "place": "沸雪火锅",
+      "plannedGlance": true,
+      "error": 0.0715
+    },
+    {
+      "step": 424,
+      "place": "木苔茶屋",
+      "plannedGlance": false,
+      "error": 0.6015
+    },
+    {
+      "step": 425,
+      "place": "木苔茶屋",
+      "plannedGlance": false,
+      "error": 0.1239
+    },
+    {
+      "step": 426,
+      "place": "木苔茶屋",
+      "plannedGlance": false,
+      "error": 0.5646
+    },
+    {
+      "step": 436,
+      "place": "莓羽甜点",
+      "plannedGlance": false,
+      "error": 0.7142
+    },
+    {
+      "step": 446,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0692
+    },
+    {
+      "step": 447,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.4083
+    },
+    {
+      "step": 448,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2267
+    },
+    {
+      "step": 449,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.062
+    },
+    {
+      "step": 450,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1503
+    },
+    {
+      "step": 451,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.4218
+    },
+    {
+      "step": 452,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2138
+    },
+    {
+      "step": 453,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2391
+    },
+    {
+      "step": 454,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0596
+    },
+    {
+      "step": 455,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2593
+    },
+    {
+      "step": 456,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0859
+    },
+    {
+      "step": 457,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1292
+    },
+    {
+      "step": 458,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.102
+    },
+    {
+      "step": 459,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2086
+    },
+    {
+      "step": 460,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0342
+    },
+    {
+      "step": 461,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1539
+    },
+    {
+      "step": 462,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1324
+    },
+    {
+      "step": 463,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.2523
+    },
+    {
+      "step": 464,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0997
+    },
+    {
+      "step": 465,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1135
+    },
+    {
+      "step": 466,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0309
+    },
+    {
+      "step": 467,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.135
+    },
+    {
+      "step": 468,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1089
+    },
+    {
+      "step": 469,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1685
+    },
+    {
+      "step": 470,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0867
+    },
+    {
+      "step": 471,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1274
+    },
+    {
+      "step": 472,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.0464
+    },
+    {
+      "step": 473,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1063
+    },
+    {
+      "step": 474,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.028
+    },
+    {
+      "step": 475,
+      "place": "星栈影城",
+      "plannedGlance": false,
+      "error": 0.1128
+    },
+    {
+      "step": 481,
+      "place": "星栈影城",
+      "plannedGlance": true,
+      "error": 0.0823
+    },
+    {
+      "step": 545,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.2847
+    },
+    {
+      "step": 546,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0741
+    },
+    {
+      "step": 547,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.2791
+    },
+    {
+      "step": 548,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1153
+    },
+    {
+      "step": 549,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1135
+    },
+    {
+      "step": 550,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1122
+    },
+    {
+      "step": 551,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1741
+    },
+    {
+      "step": 552,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1139
+    },
+    {
+      "step": 553,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.2195
+    },
+    {
+      "step": 554,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0184
+    },
+    {
+      "step": 555,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0948
+    },
+    {
+      "step": 556,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0205
+    },
+    {
+      "step": 557,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1708
+    },
+    {
+      "step": 558,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0318
+    },
+    {
+      "step": 559,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.1153
+    },
+    {
+      "step": 560,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0479
+    },
+    {
+      "step": 561,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0894
+    },
+    {
+      "step": 562,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0064
+    },
+    {
+      "step": 563,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0936
+    },
+    {
+      "step": 564,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0186
+    },
+    {
+      "step": 565,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.0745
+    },
+    {
+      "step": 566,
+      "place": "麦羽面包",
+      "plannedGlance": false,
+      "error": 0.012
+    },
+    {
+      "step": 569,
+      "place": "麦羽面包",
+      "plannedGlance": true,
+      "error": 0.0715
+    },
+    {
+      "step": 623,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.2557
+    },
+    {
+      "step": 624,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.3669
+    },
+    {
+      "step": 625,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.3846
+    },
+    {
+      "step": 626,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1083
+    },
+    {
+      "step": 627,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.2611
+    },
+    {
+      "step": 628,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.085
+    },
+    {
+      "step": 629,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0299
+    },
+    {
+      "step": 630,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.1922
+    },
+    {
+      "step": 631,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0271
+    },
+    {
+      "step": 632,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0721
+    },
+    {
+      "step": 633,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.0628
+    },
+    {
+      "step": 634,
+      "place": "蓝枝饮所",
+      "plannedGlance": false,
+      "error": 0.2305
+    }
+  ]
+}

@@ -1,0 +1,1863 @@
+{
+  "dims": {
+    "width": 880,
+    "height": 550
+  },
+  "dt": 0.05,
+  "dwell": 3.25,
+  "maxWait": 5.5,
+  "anchors": false,
+  "visualCoordinates": false,
+  "byVenue": [
+    {
+      "summary": {
+        "venue": "mall",
+        "n": 30,
+        "controlReturn": 17,
+        "at325": 30,
+        "at550": 30,
+        "visual": 60,
+        "wrongHits": 0,
+        "wrongChoices": 0,
+        "returned": 30
+      },
+      "runs": [
+        {
+          "seed": 20261216,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.143,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.486,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20365945,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.191,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.424,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20470674,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.706,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.972,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20575403,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 0.922,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.377,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20680132,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.016,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.016,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20784861,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.879,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.645,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20889590,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.103,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.226,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20994319,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.462,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.655,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21099048,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.094,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.595,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21203777,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.311,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.404,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21308506,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.515,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.784,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21413235,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.995,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.295,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21517964,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.739,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 4.333,
+              "hits": [
+                "0-west",
+                "0-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21622693,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.313,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.533,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21727422,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.811,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.224,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21832151,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.272,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.776,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21936880,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.188,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.511,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22041609,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.482,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.563,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22146338,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.122,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.667,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22251067,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.419,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.828,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22355796,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.361,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.134,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22460525,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.459,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.489,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22565254,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.373,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.297,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22669983,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.472,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.097,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22774712,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 1.971,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 0.819,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22879441,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.182,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.212,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22984170,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 3.071,
+              "hits": [
+                "1-west",
+                "1-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.149,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23088899,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.296,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.509,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23193628,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 0.513,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 2.617,
+              "hits": [
+                "0-west",
+                "0-west"
+              ],
+              "photo": true,
+              "first": 3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23298357,
+          "records": [
+            {
+              "id": "1-west",
+              "errors": 2.508,
+              "hits": [
+                "1-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "0-west",
+              "errors": 1.455,
+              "hits": [
+                "0-west"
+              ],
+              "photo": true,
+              "first": 2.3,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "1-west",
+          "recalled": true,
+          "returned": true
+        }
+      ],
+      "maxErrorDelta": 0
+    },
+    {
+      "summary": {
+        "venue": "aquarium",
+        "n": 30,
+        "controlReturn": 30,
+        "at325": 30,
+        "at550": 30,
+        "visual": 60,
+        "wrongHits": 0,
+        "wrongChoices": 0,
+        "returned": 30
+      },
+      "runs": [
+        {
+          "seed": 20261216,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.808,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.783,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20365945,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.191,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.36,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20470674,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.823,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.863,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20575403,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.43,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.2,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20680132,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.613,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.807,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20784861,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.029,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.635,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20889590,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.6,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.44,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 20994319,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.787,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.926,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21099048,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.783,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.82,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21203777,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.541,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.851,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21308506,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.455,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.558,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21413235,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.509,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.508,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21517964,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 2.189,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 2.646,
+              "hits": [
+                "7-moon",
+                "7-moon",
+                "7-moon",
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 2.9,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21622693,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.629,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.551,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21727422,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.352,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.473,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21832151,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.737,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.843,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 21936880,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.988,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.65,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22041609,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.719,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.528,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22146338,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.239,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 2.413,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22251067,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.456,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.358,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22355796,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.441,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.187,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22460525,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.174,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.498,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22565254,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.362,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.211,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22669983,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.954,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.44,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22774712,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.854,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.029,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22879441,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.988,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.081,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 22984170,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.734,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.75,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23088899,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 1.069,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.712,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23193628,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.183,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 1.518,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        },
+        {
+          "seed": 23298357,
+          "records": [
+            {
+              "id": "6-moon",
+              "errors": 0.825,
+              "hits": [
+                "6-moon"
+              ],
+              "photo": true,
+              "first": 1.8,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            },
+            {
+              "id": "7-moon",
+              "errors": 0.674,
+              "hits": [
+                "7-moon"
+              ],
+              "photo": true,
+              "first": 1.65,
+              "atFixedDwell": true,
+              "evidence": "sight"
+            }
+          ],
+          "choice": "6-moon",
+          "recalled": true,
+          "returned": true
+        }
+      ],
+      "maxErrorDelta": 0
+    }
+  ]
+}

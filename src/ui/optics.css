@@ -1,0 +1,1089 @@
+/* A binocular field with a clear central axis. Only the perimeter diffuses the rendered scene. */
+.wearable {
+  --projection: #fffaf3;
+  --signal: #ffdda5;
+  --frost: #281d18aa;
+  --rim: #fff3db59;
+  --dimmer: #27191440;
+  --inset-x: clamp(26px, 5vw, 108px);
+  --inset-y: clamp(30px, 6.6vh, 78px);
+  --voice-y: calc(14.4vh + 40px);
+  --optic-shadow: 0 1px 3px #100a07a6, 0 1px 9px #14090550;
+}
+.wearable.aquatic {
+  --projection: #eafbff;
+  --signal: #82e7ff;
+  --frost: #04192dac;
+  --rim: #94edff58;
+  --dimmer: #01183253;
+  --optic-shadow: 0 1px 4px #041326dc, 0 1px 12px #082b5287;
+}
+.optics,
+.optic-hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.optics {
+  z-index: 3;
+  background: radial-gradient(
+    ellipse 68% 75% at 50% 48%,
+    transparent 54%,
+    #2626430a 70%,
+    #29213542 96%,
+    #11182d59
+  );
+}
+.optics > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.lens-shade {
+  filter: blur(13px);
+}
+.lens-rim {
+  filter: blur(1.3px);
+}
+.optic-hud {
+  z-index: 6;
+  color: var(--projection);
+}
+.optic-hud button,
+.optic-hud input,
+.optic-hud select,
+.optic-hud .soundcheck {
+  pointer-events: auto;
+}
+.optic-hud button,
+.wearable .optical-action,
+.wearable .window-action,
+.lens-menu button {
+  color: var(--projection);
+}
+.wearable .window-action,
+.menu-trigger,
+.lens-location,
+.mic-dock,
+.optical-action,
+.projection,
+.lens-intro,
+.optical-toast {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-shadow: var(--optic-shadow);
+}
+.wearable .window-action,
+.menu-trigger,
+.lens-location,
+.mic-dock,
+.wearable .optical-action,
+.projection,
+.optical-toast {
+  border: 1px solid var(--rim);
+  background: var(--dimmer);
+  border-radius: 30px;
+  backdrop-filter: blur(10px) brightness(0.77) saturate(0.94);
+  box-shadow:
+    inset 0 1px 0 #ffffff13,
+    0 2px 12px #22130c11;
+}
+.wearable button.window-action,
+.menu-trigger,
+.lens-location {
+  top: var(--inset-y);
+  height: 36px;
+}
+.wearable button.window-action {
+  right: var(--inset-x);
+  width: auto;
+  padding: 0 11px 0 8px;
+  gap: 4px;
+  font-size: 12px;
+  z-index: 90;
+}
+.menu-trigger {
+  right: calc(var(--inset-x) + 75px);
+  width: 36px;
+  z-index: 4;
+}
+.menu-trigger svg,
+.wearable .window-action svg,
+.lens-location svg,
+.mic-dock svg {
+  filter: drop-shadow(0 1px 2px #150e0c39);
+}
+.wearable .window-action:hover,
+.optic-hud button:hover,
+.wearable .optical-action:hover,
+.lens-menu button:hover {
+  background: var(--frost);
+  border-color: var(--projection);
+  color: var(--signal);
+}
+.wearable .window-exit:hover {
+  color: white;
+  background: #af4937d6;
+}
+.lens-location {
+  left: var(--inset-x);
+  padding: 0 14px 0 11px;
+  gap: 9px;
+  font-size: 13px;
+}
+.lens-location i {
+  width: 1px;
+  height: 12px;
+  background: currentColor;
+  opacity: 0.46;
+}
+.lens-location b {
+  letter-spacing: 0.03em;
+}
+.lens-location svg {
+  color: var(--signal);
+}
+.mic-dock {
+  right: calc(var(--inset-x) + 3.5vw);
+  bottom: 12vh;
+  width: 42px;
+  height: 42px;
+  color: var(--projection);
+  background: var(--frost);
+  gap: 0;
+}
+.mic-dock:before {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 1px solid var(--rim);
+  border-top-color: var(--signal);
+  border-bottom-color: var(--signal);
+  opacity: 0.72;
+}
+.mic-dock svg {
+  stroke-width: 1.8px;
+}
+.lens-intro {
+  left: 50%;
+  translate: -50% 0;
+  bottom: calc(var(--voice-y) + 41px);
+  min-height: 32px;
+  white-space: nowrap;
+  padding: 4px 14px;
+  border-radius: 16px;
+  font-size: 13px;
+  color: var(--projection);
+  background: #241d2070;
+  backdrop-filter: blur(12px);
+  animation: hint-fade 7.1s both;
+}
+@keyframes hint-fade {
+  0% {
+    opacity: 0;
+  }
+  5%,
+  84% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.projection {
+  left: 50%;
+  top: calc(var(--inset-y) + 4.5vh);
+  translate: -50% 0;
+  border-radius: 30px;
+  pointer-events: auto;
+  padding: 2px 8px 2px 3px;
+  background: var(--frost);
+  max-width: min(480px, 64vw);
+}
+.projection .route-summary {
+  gap: 10px;
+  border-radius: 26px;
+  justify-content: start;
+  min-width: 0;
+  flex-shrink: 1;
+  padding: 4px 9px 4px 4px;
+}
+.nav-vector {
+  display: grid;
+  place-items: center;
+  height: 42px;
+  width: 42px;
+  border: 1px solid var(--rim);
+  border-radius: 50%;
+  color: var(--signal);
+  background: #fffcf011;
+  flex-shrink: 0;
+}
+.route-info {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  min-width: 0;
+  text-align: left;
+  gap: 1px;
+}
+.route-info b {
+  font-size: 17px;
+  font-weight: 600;
+}
+.route-info span {
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  color: var(--projection);
+  opacity: 0.91;
+}
+.route-info em {
+  color: var(--signal);
+  font-variant-numeric: tabular-nums;
+}
+.dismiss-projection,
+.lens-caption button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.optical-toast,
+.wearable .optical-action {
+  top: auto;
+  left: 50%;
+  bottom: calc(var(--voice-y) + 44px);
+  translate: -50% 0;
+  transform: none;
+  max-width: 84%;
+  min-height: 36px;
+  width: max-content;
+  padding: 6px 14px;
+  gap: 8px;
+  font-size: 14px;
+  text-align: center;
+  white-space: normal;
+  background: var(--frost);
+  z-index: 5;
+}
+.optical-toast {
+  bottom: auto;
+  top: calc(var(--inset-y) + 5vh);
+  animation: toast 0.2s ease-out;
+}
+.projection ~ .optical-toast {
+  top: calc(var(--inset-y) + 5vh + 66px);
+}
+.optical-toast svg {
+  color: var(--signal);
+}
+.wearable .optical-action kbd,
+.tour-subtitle kbd {
+  color: var(--signal);
+  border: 1px solid var(--rim);
+  background: #ffffff0b;
+  text-shadow: none;
+  line-height: 1.2;
+  min-width: 20px;
+}
+.wearable .interact-person {
+  top: 56%;
+  bottom: auto;
+  transform: none;
+  white-space: nowrap;
+}
+.wearable:has(.optical-action:not(.interact-person)) .interact-person {
+  display: none;
+}
+.stick {
+  position: absolute;
+  z-index: 5;
+  border: 1.5px solid var(--rim);
+  background: #23171540;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  translate: -50% -50%;
+  pointer-events: none;
+}
+.stick i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 36px;
+  height: 36px;
+  translate: calc(var(--stick-x, 0px) - 50%) calc(var(--stick-y, 0px) - 50%);
+  border-radius: 50%;
+  background: var(--projection);
+  box-shadow: 0 3px 10px #0002;
+  opacity: 0.74;
+}
+.lens-menu-back {
+  position: absolute;
+  inset: 0;
+  z-index: 14;
+  background: #07060d48;
+  backdrop-filter: blur(5px);
+  display: grid;
+  place-items: center;
+  color: var(--projection);
+}
+.lens-menu {
+  width: min(514px, 88vw);
+  overflow: auto;
+  max-height: 82vh;
+  padding: 20px 23px 25px;
+  border: 1px solid var(--rim);
+  border-radius: 28px;
+  background: linear-gradient(130deg, #ffffff15, #ffffff00), var(--frost);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 24px 75px #130d102b;
+  outline: none;
+}
+.lens-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.lens-caption b {
+  font-size: 17px;
+  letter-spacing: 0.05em;
+}
+.lens-caption span {
+  font-size: 13px;
+  opacity: 0.82;
+}
+.lens-caption button {
+  margin-left: auto;
+}
+.menu-trip {
+  margin-bottom: 14px;
+  font-weight: 600;
+  padding: 8px;
+  background: #ffffff12;
+  border-radius: 12px;
+  width: 100%;
+}
+.lens-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.lens-items button {
+  position: relative;
+  min-height: 78px;
+  flex-direction: column;
+  display: flex;
+  border: 1px solid #ffffff17;
+  border-radius: 16px;
+  background: #ffffff0e;
+  padding: 10px 0;
+  line-height: 1.3;
+  font-size: 14px;
+  gap: 7px;
+}
+.lens-items button svg {
+  color: var(--signal);
+  stroke-width: 1.6;
+}
+.lens-items button small {
+  position: absolute;
+  top: 6px;
+  right: 9px;
+  opacity: 0.59;
+  font-size: 11px;
+}
+.wearable .tour-subtitle {
+  position: absolute;
+  left: var(--inset-x);
+  bottom: calc(var(--inset-y) + 32px);
+  width: min(29vw, 365px);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-shadow: var(--optic-shadow);
+  padding: 12px 14px 14px;
+  border-radius: 21px;
+  border: 1px solid var(--rim);
+  background: var(--frost);
+  backdrop-filter: blur(12px);
+  gap: 6px;
+}
+.wearable .tour-subtitle .escort-label {
+  display: flex;
+  text-align: left;
+  color: var(--projection);
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+.wearable .tour-subtitle .escort-label small {
+  color: var(--signal);
+  font-size: 12px;
+}
+.wearable .tour-subtitle p {
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+  white-space: normal;
+  color: var(--projection);
+  opacity: 0.92;
+}
+.wearable .tour-subtitle .escort-next {
+  font-size: 13px;
+  color: var(--signal);
+  padding: 5px 8px;
+  border-radius: 9px;
+  background: #ffffff10;
+}
+.wearable .tour-subtitle .escort-next:hover {
+  background: #ffffff24;
+}
+.wearable .tour-progress {
+  width: 100%;
+}
+.wearable .ride-screen {
+  z-index: 7;
+}
+.wearable .ride-status {
+  color: var(--projection);
+  background: var(--frost);
+  border-color: var(--rim);
+}
+.wearable .ride-status :is(small, b, span, svg) {
+  color: inherit;
+}
+.wearable .ride-status progress {
+  accent-color: var(--signal);
+}
+@media (max-width: 920px) {
+  .wearable .tour-subtitle {
+    width: 36vw;
+  }
+  .wearable button.window-action,
+  .menu-trigger {
+    height: 36px;
+    width: 36px;
+    padding: 0;
+  }
+  .wearable .window-action span {
+    display: none;
+  }
+  .menu-trigger {
+    right: calc(var(--inset-x) + 44px);
+  }
+  .projection {
+    max-width: 58vw;
+    top: calc(var(--inset-y) + 45px);
+  }
+  .projection ~ .optical-toast {
+    top: calc(var(--inset-y) + 116px);
+  }
+}
+@media (max-width: 650px) {
+  .wearable {
+    --inset-x: 7vw;
+    --inset-y: 6.5vh;
+    --voice-y: calc(14.4vh + 36px);
+  }
+  .lens-location {
+    font-size: 12px;
+    gap: 6px;
+    max-width: 51vw;
+    white-space: nowrap;
+  }
+  .lens-intro {
+    font-size: 12px;
+  }
+  .lens-menu {
+    padding: 17px 14px 16px;
+    width: 89vw;
+    border-radius: 23px;
+  }
+  .lens-items button small {
+    right: 5px;
+    top: 3px;
+    font-size: 10px;
+  }
+  .lens-items button {
+    font-size: 12px;
+    min-height: 74px;
+  }
+  .lens-items button svg {
+    width: 21px;
+  }
+  .lens-items {
+    gap: 6px;
+  }
+  .projection {
+    max-width: 86vw;
+  }
+  .wearable .tour-subtitle {
+    bottom: calc(var(--voice-y) + 42px);
+    left: 50%;
+    translate: -50% 0;
+    width: 86vw;
+    gap: 3px;
+  }
+  .wearable .tour-subtitle p {
+    font-size: 12px;
+  }
+  .wearable:has(.optical-action:not(.interact-person)) .tour-subtitle {
+    bottom: calc(var(--voice-y) + 94px);
+  }
+  .wearable .interact-person {
+    top: 54%;
+  }
+  .mic-dock {
+    right: 10vw;
+    bottom: 12vh;
+  }
+  .optical-toast {
+    top: calc(var(--inset-y) + 44px);
+  }
+}
+@media (max-height: 540px) {
+  .wearable {
+    --voice-y: calc(14vh + 32px);
+  }
+  .lens-items button {
+    min-height: 52px;
+    gap: 4px;
+    padding: 5px;
+  }
+  .lens-items button svg {
+    height: 18px;
+  }
+  .lens-menu {
+    padding: 11px 16px;
+  }
+  .lens-caption {
+    margin-bottom: 7px;
+  }
+  .projection {
+    top: calc(var(--inset-y) + 12px);
+    max-width: 42vw;
+  }
+  .wearable .tour-subtitle {
+    bottom: 12vh;
+  }
+}
+
+.lens-ask {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--projection);
+}
+.lens-ask .ask-box,
+.soundcheck,
+.assistant-caption,
+.wearable .subtitle-talk {
+  background: linear-gradient(135deg, #ffffff0b, #ffffff00), var(--frost);
+  border: 1px solid var(--rim);
+  color: var(--projection);
+  backdrop-filter: blur(20px) brightness(0.84);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px #ffffff0f,
+    0 9px 30px #180f0a14;
+  pointer-events: auto;
+}
+.lens-ask .ask-box,
+.lens-ask .soundcheck,
+.assistant-caption {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  bottom: calc(var(--voice-y) - 23px);
+  width: min(488px, 86vw);
+  max-height: 66vh;
+}
+.lens-ask .ask-box {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 28px;
+  padding: 7px 8px 7px 9px;
+}
+.lens-ask .ask-box button,
+.speech-state button,
+.caption-close {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  color: var(--projection);
+  border-radius: 50%;
+}
+.ask-box .ask-send {
+  background: #ffffff20;
+}
+.ask-box input,
+.wearable .subtitle-talk input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  font-size: 16px;
+  color: var(--projection);
+  padding: 5px;
+  background: transparent;
+  caret-color: var(--signal);
+}
+.wearable .ask-box input::placeholder,
+.wearable .subtitle-talk input::placeholder {
+  color: var(--projection);
+  opacity: 0.72;
+  font-size: 14px;
+}
+.assistant-caption {
+  bottom: calc(var(--voice-y) + 40px);
+  width: fit-content;
+  max-width: min(500px, 86vw);
+  padding: 11px 37px 11px 17px;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: left;
+  overflow: auto;
+  max-height: 48vh;
+  user-select: text;
+}
+.assistant-caption.editing {
+  max-height: 44vh;
+  padding-right: 17px;
+}
+.caption-close {
+  position: absolute;
+  right: 4px;
+  top: 5px;
+}
+.assistant-caption small,
+.speech-state svg,
+.soundcheck small {
+  color: var(--signal);
+}
+.assistant-caption small {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 4px;
+}
+.assistant-caption p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.assistant-caption .review-policies,
+.speech-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 12px;
+}
+.review-policies button,
+.speech-actions button,
+.assistant-caption .options button,
+.soundcheck select {
+  padding: 6px 11px;
+  border-radius: 18px;
+  background: #ffffff15;
+  border: 1px solid #fff2;
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.review-policies button[aria-pressed='true'] {
+  background: #ffffff27;
+  border-color: var(--signal);
+}
+.assistant-caption .options {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.assistant-caption .options button {
+  border-radius: 12px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+  font-size: 14px;
+}
+.assistant-caption .options em {
+  color: var(--signal);
+  min-width: 16px;
+}
+.assistant-caption .options span {
+  flex: 1;
+}
+.lens-ask .soundcheck {
+  width: min(372px, 86vw);
+  overflow: auto;
+}
+.soundcheck {
+  padding: 14px 19px 18px;
+}
+.speech-state {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.speech-state strong {
+  font-size: 16px;
+  font-weight: 550;
+}
+.speech-state strong[role='alert'] {
+  font-size: 14px;
+  line-height: 1.65;
+}
+.speech-state button {
+  margin-left: auto;
+  margin-right: -8px;
+  align-self: start;
+}
+.input-level {
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  height: 7px;
+  margin: 12px 0;
+}
+.input-level i {
+  background: #ffffff38;
+  flex: 1;
+  border-radius: 2px;
+  transition: background 80ms;
+}
+.input-level i.lit {
+  background: var(--signal);
+  box-shadow: 0 1px 8px #ffffec4a;
+}
+.soundcheck .partial {
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.soundcheck small {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+.soundcheck select {
+  min-width: 80px;
+  flex: 1;
+  max-width: 100%;
+  padding: 6px 4px 6px 9px;
+  outline: none;
+  text-overflow: ellipsis;
+}
+.soundcheck option {
+  background: #29272e;
+  color: white;
+}
+.speech-actions button {
+  line-height: 1.55;
+}
+.speech-actions button:first-of-type {
+  color: var(--signal);
+  background: #ffffff1a;
+}
+.speech-actions button:hover {
+  background: #ffffff26;
+}
+.speech-state .spinner {
+  animation: turning 1.2s linear infinite;
+}
+@keyframes turning {
+  to {
+    rotate: 360deg;
+  }
+}
+.wearable .subtitle-talk {
+  z-index: 9;
+  bottom: 14vh;
+  max-height: 67vh;
+  width: fit-content;
+  min-width: min(348px, 86vw);
+  max-width: min(510px, 86vw);
+  padding: 8px 14px 10px;
+  border-radius: 19px;
+  background: linear-gradient(118deg, #ffffff08, transparent), var(--frost);
+  text-shadow: var(--optic-shadow);
+}
+.wearable .subtitle-talk:has(form, .soundcheck),
+.wearable .subtitle-talk.show-history {
+  width: min(486px, 86vw);
+}
+.wearable .subtitle-talk .talk-tool {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  min-width: 30px;
+  height: 30px;
+  gap: 4px;
+  padding: 0 6px;
+  background: transparent;
+}
+.wearable .subtitle-talk .talk-tool[aria-expanded='true'] {
+  background: #ffffff2a;
+}
+.wearable .subtitle-talk .talk-tool kbd {
+  font: inherit;
+  font-size: 11px;
+  color: var(--signal);
+  border: none;
+  background: none;
+  padding: 0;
+}
+.wearable .subtitle-talk .talk-heading strong {
+  font-size: 15px;
+  white-space: nowrap;
+}
+.wearable .subtitle-talk .talk-heading > span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.wearable .subtitle-talk .talk-heading .icon {
+  background: none;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+.wearable .subtitle-talk:not(.show-history) .talk-line small {
+  display: none;
+}
+.wearable .subtitle-talk:not(.show-history) .talk-log {
+  max-height: 24vh;
+  padding: 3px 4px 2px;
+}
+.wearable .subtitle-talk .talk-log {
+  text-shadow: var(--optic-shadow);
+  padding: 5px;
+  min-height: 29px;
+}
+.wearable .subtitle-talk .talk-heading {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  border: 0;
+  padding: 0;
+  color: var(--signal);
+}
+.wearable
+  .subtitle-talk
+  :is(button, .talk-heading > span, .talk-heading small, .talk-heading svg, .thinking, .talk-log small) {
+  color: var(--projection);
+}
+.wearable .subtitle-talk :is(.talk-log small, .talk-heading > span, .talk-heading small) {
+  font-size: 11.5px;
+  opacity: 0.84;
+}
+.wearable .subtitle-talk .talk-line {
+  margin: 1px 0;
+  max-width: 100%;
+  line-height: 1.55;
+}
+.wearable .subtitle-talk .talk-line p {
+  color: var(--projection);
+  padding: 2px;
+  background: none;
+  font-size: 15px;
+  text-align: left;
+}
+.wearable .subtitle-talk .talk-line.me p {
+  color: var(--signal);
+  font-size: 13px;
+}
+.wearable .subtitle-talk:not(.show-history) .talk-line:has(~ .talk-line) {
+  display: none;
+}
+.wearable .subtitle-talk .talk-history {
+  font-size: 12px;
+}
+.wearable .subtitle-talk .talk-log {
+  max-height: 29vh;
+  flex: 1 1 auto;
+}
+.wearable .subtitle-talk .talk-quick {
+  gap: 5px;
+  margin: 4px 0 6px;
+  flex-wrap: wrap;
+}
+.wearable .subtitle-talk .talk-quick button,
+.wearable .subtitle-talk form button,
+.wearable .subtitle-talk .route-chip {
+  background: #ffffff14;
+  border-color: var(--rim);
+  font-size: 12px;
+  padding: 6px 9px;
+  box-shadow: none;
+}
+.wearable .subtitle-talk .route-chip svg {
+  color: var(--signal);
+}
+.wearable .subtitle-talk form {
+  display: flex;
+  gap: 6px;
+  margin: 2px 0 0;
+  padding: 4px 5px 4px 8px;
+  background: #0b101d40;
+  border: 1px solid var(--rim);
+}
+.wearable .subtitle-talk form:focus-within {
+  border-color: var(--signal);
+  box-shadow: 0 0 0 1px #fff1;
+}
+.wearable .subtitle-talk form input {
+  color: var(--projection);
+  background: transparent;
+}
+.wearable .subtitle-talk form button {
+  width: 34px;
+  height: 34px;
+  padding: 5px;
+  border-radius: 50%;
+  color: var(--signal);
+  flex-shrink: 0;
+}
+.wearable .subtitle-talk button:hover {
+  background: #ffffff28;
+}
+.wearable .subtitle-talk .soundcheck {
+  background: #00000017;
+  border-radius: 14px;
+  box-shadow: none;
+  max-height: 46vh;
+  overflow: auto;
+}
+.wearable:has(.lens-ask :is(.soundcheck, .ask-box, .assistant-caption))
+  :is(.lens-intro, .optical-action, .tour-subtitle, .optical-toast) {
+  display: none;
+}
+@media (max-width: 640px) {
+  .lens-ask .ask-box {
+    gap: 1px;
+    padding: 5px;
+  }
+  .lens-ask .ask-box button {
+    width: 30px;
+  }
+  .wearable .subtitle-talk {
+    padding: 9px 11px 12px;
+  }
+  .wearable .subtitle-talk .talk-heading > small,
+  .wearable .subtitle-talk kbd,
+  .wearable .subtitle-talk .talk-heading > svg {
+    display: none;
+  }
+  .wearable .subtitle-talk .talk-heading > span {
+    margin-right: auto;
+  }
+  .wearable .subtitle-talk .talk-heading {
+    gap: 2px;
+  }
+  .wearable .subtitle-talk .talk-line p {
+    font-size: 14px;
+  }
+  .wearable .subtitle-talk .talk-heading .icon {
+    margin-left: auto;
+  }
+  .wearable .subtitle-talk .talk-quick button {
+    font-size: 12px;
+  }
+  .wearable .subtitle-talk .talk-quick {
+    gap: 3px;
+    overflow: auto;
+    max-height: 14vh;
+  }
+  .wearable .ask-box input::placeholder {
+    font-size: 12px;
+  }
+  .soundcheck {
+    padding: 9px 12px 15px;
+  }
+}
+@media (max-height: 505px) {
+  .wearable .subtitle-talk {
+    bottom: 8vh;
+    max-height: 80vh;
+  }
+}
+
+.lens-intro {
+  bottom: calc(var(--voice-y) - 12px);
+}
+.wearable .interact-person {
+  left: 50%;
+}
+.wearable .optic-hud:has(.assistant-caption) .mic-dock {
+  opacity: 0.66;
+}
+.wearable:has(.projection) .lens-location {
+  display: none;
+}
+.wearable.quiet .mic-dock {
+  opacity: 0.62;
+}
+.wearable .mic-dock:hover {
+  opacity: 1;
+}
+@media (max-aspect-ratio: 3/4) {
+  .lens-rim {
+    filter: blur(1.85px);
+  }
+  .mic-dock {
+    bottom: 10vh;
+  }
+}
+
+/* In a clear view the exit stays reachable. Keep direct access to controls
+   for touch screens, which cannot discover an affordance by hovering. */
+@media (hover: hover) and (pointer: fine) {
+  .wearable.quiet .optic-hud :is(.menu-trigger, .mic-dock) {
+    opacity: 0;
+    transition: opacity 0.18s ease-out;
+  }
+  .wearable.quiet
+    .optic-hud
+    :is(.menu-trigger, .mic-dock):is(:hover, :focus-visible, [aria-expanded='true']) {
+    opacity: 1;
+  }
+}
+
+/* A close button belongs to the panel, while Exit belongs to the application.
+   When both fit on the same side of a small screen, give the latter a row
+   outside the panel. Keep the viewing position unchanged behind the overlay. */
+@media (max-width: 1000px) {
+  .wearable > :is(.scrim, .play-overlay, .lens-menu-back):has(~ .window-action) {
+    --top-room: calc(54px + env(safe-area-inset-top, 0px));
+    --bottom-room: calc(12px + env(safe-area-inset-bottom, 0px));
+    padding: var(--top-room) 0 var(--bottom-room);
+  }
+  .wearable
+    > :is(.scrim, .play-overlay, .lens-menu-back):has(~ .window-action)
+    > :is(.modal, .journal, .marine-print, .lens-menu) {
+    max-height: calc(100dvh - var(--top-room) - var(--bottom-room));
+  }
+  .wearable > :is(.scrim, .play-overlay, .lens-menu-back) ~ button.window-action {
+    top: calc(9px + env(safe-area-inset-top, 0px));
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    padding: 0 12px 0 9px;
+    width: auto;
+    background-color: var(--frost);
+  }
+  .wearable > :is(.scrim, .play-overlay, .lens-menu-back) ~ button.window-action span {
+    display: inline;
+  }
+}

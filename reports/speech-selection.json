@@ -1,0 +1,620 @@
+{
+  "task": "Local implementation selection, not a general model ranking",
+  "runtime": "sherpa-onnx 2.0.4, Windows x64, CPU, one inference thread, sequential clips after model initialization",
+  "inputs": "Same 74 single-speaker synthetic Mandarin WAV fixtures. Indices 0–41 development, 42–73 additional. Remove punctuation and whitespace before exact match. No venue spelling correction here.",
+  "candidateA": {
+    "model": "sherpa-onnx-streaming-zipformer-zh-int8-2025-06-30",
+    "decode": "Transducer, 1024-frame chunks, modified beam search with 4 paths; venue hotwords score 1.2, inputFinished after 620 ms padding.",
+    "exact": 62,
+    "development": 35,
+    "additional": 27,
+    "medianMs": 390.5,
+    "p95Ms": 557,
+    "meanMs": 412
+  },
+  "candidateB": {
+    "model": "sherpa-onnx-paraformer-zh-2023-09-14 (INT8)",
+    "decode": "Whole unmodified WAV, one offline pass, no hotwords.",
+    "exact": 66,
+    "development": 35,
+    "additional": 31,
+    "medianMs": 104.5,
+    "p95Ms": 142,
+    "meanMs": 106.7
+  },
+  "limitations": "Two alternative recognizer configurations. Input framing and computation differ. Timings exclude initialization, capture, voice detection, user confirmation and UI overhead. Results are not portable hardware benchmarks.",
+  "rows": [
+    {
+      "index": 0,
+      "reference": "去二楼书店",
+      "zipformer": "去二楼书店",
+      "zipformerMs": 278,
+      "paraformer": "去二楼书店",
+      "paraformerMs": 92
+    },
+    {
+      "index": 1,
+      "reference": "带我回刚才那家咖啡店",
+      "zipformer": "带我回刚才那家咖啡店",
+      "zipformerMs": 400,
+      "paraformer": "带我回刚才那家咖啡店",
+      "paraformerMs": 123
+    },
+    {
+      "index": 2,
+      "reference": "去最近的洗手间",
+      "zipformer": "去最近的洗手间",
+      "zipformerMs": 336,
+      "paraformer": "去最近的洗手间",
+      "paraformerMs": 108
+    },
+    {
+      "index": 3,
+      "reference": "带我去五楼电影院不走扶梯",
+      "zipformer": "带我去五楼电影院不走扶梯",
+      "zipformerMs": 522,
+      "paraformer": "带我去五楼电影院不走扶梯",
+      "paraformerMs": 153
+    },
+    {
+      "index": 4,
+      "reference": "我现在在哪里",
+      "zipformer": "我现在在哪里",
+      "zipformerMs": 362,
+      "paraformer": "我现在在哪里",
+      "paraformerMs": 96
+    },
+    {
+      "index": 5,
+      "reference": "去雾铃咖啡",
+      "zipformer": "去武林咖啡",
+      "zipformerMs": 337,
+      "paraformer": "去雾灵咖啡",
+      "paraformerMs": 89
+    },
+    {
+      "index": 6,
+      "reference": "带我回南门",
+      "zipformer": "带我回南门",
+      "zipformerMs": 332,
+      "paraformer": "带我回南门",
+      "paraformerMs": 91
+    },
+    {
+      "index": 7,
+      "reference": "请机器人带我去有铃铛标志的店",
+      "zipformer": "请机器人带我去有铃铛标志的店",
+      "zipformerMs": 557,
+      "paraformer": "请机器人带我去有零杠标志的店",
+      "paraformerMs": 149
+    },
+    {
+      "index": 8,
+      "reference": "带我去看海龟",
+      "zipformer": "带我去看海龟",
+      "zipformerMs": 384,
+      "paraformer": "带我去看海龟",
+      "paraformerMs": 101
+    },
+    {
+      "index": 9,
+      "reference": "我想看鲸鲨",
+      "zipformer": "我想看金沙",
+      "zipformerMs": 344,
+      "paraformer": "我想看金沙",
+      "paraformerMs": 90
+    },
+    {
+      "index": 10,
+      "reference": "去海月展厅",
+      "zipformer": "去海乐展厅",
+      "zipformerMs": 371,
+      "paraformer": "去海悦展厅",
+      "paraformerMs": 90
+    },
+    {
+      "index": 11,
+      "reference": "去看蓝色水母",
+      "zipformer": "去看蓝色水母",
+      "zipformerMs": 781,
+      "paraformer": "去看蓝色水母",
+      "paraformerMs": 99
+    },
+    {
+      "index": 12,
+      "reference": "我刚才看的蓝色水母在哪一层",
+      "zipformer": "我刚才看的蓝色水母在哪一层",
+      "zipformerMs": 892,
+      "paraformer": "我刚才看的蓝色水母在哪一层",
+      "paraformerMs": 144
+    },
+    {
+      "index": 13,
+      "reference": "下一站",
+      "zipformer": "下一站",
+      "zipformerMs": 428,
+      "paraformer": "下一站",
+      "paraformerMs": 77
+    },
+    {
+      "index": 14,
+      "reference": "结束导览",
+      "zipformer": "结束导览",
+      "zipformerMs": 352,
+      "paraformer": "结束导览",
+      "paraformerMs": 83
+    },
+    {
+      "index": 15,
+      "reference": "导游换上蓝色披风",
+      "zipformer": "导游换上蓝色披风",
+      "zipformerMs": 593,
+      "paraformer": "导游换上蓝色披风",
+      "paraformerMs": 120
+    },
+    {
+      "index": 16,
+      "reference": "带我参观",
+      "zipformer": "带我参观",
+      "zipformerMs": 347,
+      "paraformer": "带我参观",
+      "paraformerMs": 85
+    },
+    {
+      "index": 17,
+      "reference": "叫导游",
+      "zipformer": "教导游",
+      "zipformerMs": 329,
+      "paraformer": "教导游",
+      "paraformerMs": 80
+    },
+    {
+      "index": 18,
+      "reference": "原路返回",
+      "zipformer": "原路返回",
+      "zipformerMs": 368,
+      "paraformer": "原路返回",
+      "paraformerMs": 87
+    },
+    {
+      "index": 19,
+      "reference": "去有折纸飞鸟的水池",
+      "zipformer": "趣有折纸飞鸟的水池",
+      "zipformerMs": 509,
+      "paraformer": "去有折纸飞鸟的水池",
+      "paraformerMs": 120
+    },
+    {
+      "index": 20,
+      "reference": "我想找个地方坐一坐",
+      "zipformer": "我想找个地方坐一坐",
+      "zipformerMs": 547,
+      "paraformer": "我想找个地方坐一坐",
+      "paraformerMs": 115
+    },
+    {
+      "index": 21,
+      "reference": "我想坐直梯",
+      "zipformer": "我想坐直梯",
+      "zipformerMs": 430,
+      "paraformer": "我想坐直梯",
+      "paraformerMs": 91
+    },
+    {
+      "index": 22,
+      "reference": "去最近的卫生间",
+      "zipformer": "去最近的卫生间",
+      "zipformerMs": 463,
+      "paraformer": "去最近的卫生间",
+      "paraformerMs": 104
+    },
+    {
+      "index": 23,
+      "reference": "去四楼吃火锅",
+      "zipformer": "去四楼吃火锅",
+      "zipformerMs": 472,
+      "paraformer": "去四楼吃火锅",
+      "paraformerMs": 98
+    },
+    {
+      "index": 24,
+      "reference": "我想看电影",
+      "zipformer": "我想看电影",
+      "zipformerMs": 385,
+      "paraformer": "我想看电影",
+      "paraformerMs": 93
+    },
+    {
+      "index": 25,
+      "reference": "去二楼海藻森林",
+      "zipformer": "去二楼海藻森林",
+      "zipformerMs": 469,
+      "paraformer": "去二楼海藻森林",
+      "paraformerMs": 106
+    },
+    {
+      "index": 26,
+      "reference": "请带我去咖啡店",
+      "zipformer": "请带我去咖啡店",
+      "zipformerMs": 457,
+      "paraformer": "请带我去咖啡店",
+      "paraformerMs": 105
+    },
+    {
+      "index": 27,
+      "reference": "我想去喝咖啡",
+      "zipformer": "我想去喝咖啡",
+      "zipformerMs": 415,
+      "paraformer": "我想去喝咖啡",
+      "paraformerMs": 99
+    },
+    {
+      "index": 28,
+      "reference": "我去过哪些地方",
+      "zipformer": "我去过哪些地方",
+      "zipformerMs": 398,
+      "paraformer": "我去过哪些地方",
+      "paraformerMs": 103
+    },
+    {
+      "index": 29,
+      "reference": "我想抓娃娃",
+      "zipformer": "我想抓娃娃",
+      "zipformerMs": 357,
+      "paraformer": "我想抓娃娃",
+      "paraformerMs": 94
+    },
+    {
+      "index": 30,
+      "reference": "去鲨影隧道",
+      "zipformer": "取沙影隧道",
+      "zipformerMs": 361,
+      "paraformer": "取沙影隧道",
+      "paraformerMs": 91
+    },
+    {
+      "index": 31,
+      "reference": "你听得到吗",
+      "zipformer": "你听得到吗",
+      "zipformerMs": 350,
+      "paraformer": "你听得到吗",
+      "paraformerMs": 89
+    },
+    {
+      "index": 32,
+      "reference": "现在带我过去",
+      "zipformer": "现在带我过去",
+      "zipformerMs": 394,
+      "paraformer": "现在带我过去",
+      "paraformerMs": 99
+    },
+    {
+      "index": 33,
+      "reference": "坐下",
+      "zipformer": "坐下",
+      "zipformerMs": 298,
+      "paraformer": "坐下",
+      "paraformerMs": 72
+    },
+    {
+      "index": 34,
+      "reference": "我累了找个地方坐坐",
+      "zipformer": "我累了找个地方坐坐",
+      "zipformerMs": 436,
+      "paraformer": "我累了找个地方坐坐",
+      "paraformerMs": 119
+    },
+    {
+      "index": 35,
+      "reference": "二楼那家",
+      "zipformer": "二楼那家",
+      "zipformerMs": 315,
+      "paraformer": "二楼那家",
+      "paraformerMs": 83
+    },
+    {
+      "index": 36,
+      "reference": "换成银翼",
+      "zipformer": "换成银翼",
+      "zipformerMs": 313,
+      "paraformer": "换成银翼",
+      "paraformerMs": 84
+    },
+    {
+      "index": 37,
+      "reference": "附近有座位吗",
+      "zipformer": "附近有座位吗",
+      "zipformerMs": 391,
+      "paraformer": "附近有座位吗",
+      "paraformerMs": 99
+    },
+    {
+      "index": 38,
+      "reference": "我现在在几楼",
+      "zipformer": "我现在在几楼",
+      "zipformerMs": 390,
+      "paraformer": "我现在在几楼",
+      "paraformerMs": 100
+    },
+    {
+      "index": 39,
+      "reference": "我想去二楼看书",
+      "zipformer": "我想去二楼看书",
+      "zipformerMs": 438,
+      "paraformer": "我想去二楼看书",
+      "paraformerMs": 103
+    },
+    {
+      "index": 40,
+      "reference": "帮我找找我刚才买书的地方",
+      "zipformer": "帮我找找我刚才买书的地方",
+      "zipformerMs": 544,
+      "paraformer": "帮我找找我刚才买书的地方",
+      "paraformerMs": 136
+    },
+    {
+      "index": 41,
+      "reference": "去珊瑚花园",
+      "zipformer": "取珊瑚花园",
+      "zipformerMs": 395,
+      "paraformer": "曲珊瑚花园",
+      "paraformerMs": 94
+    },
+    {
+      "index": 42,
+      "reference": "去三楼的洗手间",
+      "zipformer": "取三楼的洗手间",
+      "zipformerMs": 428,
+      "paraformer": "去三楼的洗手间",
+      "paraformerMs": 110
+    },
+    {
+      "index": 43,
+      "reference": "扶梯不能坐我要直梯",
+      "zipformer": "扶梯不能坐我要直梯",
+      "zipformerMs": 498,
+      "paraformer": "扶梯不能坐我要直梯",
+      "paraformerMs": 127
+    },
+    {
+      "index": 44,
+      "reference": "你知道我上次去过哪里吗",
+      "zipformer": "你知道我上次去过哪里吗",
+      "zipformerMs": 518,
+      "paraformer": "你知道我上次去过哪里吗",
+      "paraformerMs": 128
+    },
+    {
+      "index": 45,
+      "reference": "带我去离这里最近的咖啡店",
+      "zipformer": "带我去离这里最近的咖啡店",
+      "zipformerMs": 544,
+      "paraformer": "带我去离这里最近的咖啡店",
+      "paraformerMs": 139
+    },
+    {
+      "index": 46,
+      "reference": "我想找本书",
+      "zipformer": "我想找本书",
+      "zipformerMs": 363,
+      "paraformer": "我想找本书",
+      "paraformerMs": 93
+    },
+    {
+      "index": 47,
+      "reference": "能带我去地下一层吗",
+      "zipformer": "能带我去地下一层吗",
+      "zipformerMs": 482,
+      "paraformer": "能带我去地下一层吗",
+      "paraformerMs": 113
+    },
+    {
+      "index": 48,
+      "reference": "一楼有没有卖衣服的地方",
+      "zipformer": "一楼有没有卖衣服的地方",
+      "zipformerMs": 499,
+      "paraformer": "一楼有没有卖衣服的地方",
+      "paraformerMs": 126
+    },
+    {
+      "index": 49,
+      "reference": "我想先坐着休息一下",
+      "zipformer": "我想先坐着休息一下",
+      "zipformerMs": 488,
+      "paraformer": "我想先坐着休息一下",
+      "paraformerMs": 125
+    },
+    {
+      "index": 50,
+      "reference": "先别带我走",
+      "zipformer": "先别带我走",
+      "zipformerMs": 348,
+      "paraformer": "先别带我走",
+      "paraformerMs": 92
+    },
+    {
+      "index": 51,
+      "reference": "我说的是二楼那个",
+      "zipformer": "我说的是二楼那个",
+      "zipformerMs": 348,
+      "paraformer": "我说的是二楼那个",
+      "paraformerMs": 104
+    },
+    {
+      "index": 52,
+      "reference": "请告诉我现在的位置",
+      "zipformer": "请告诉我现在的位置",
+      "zipformerMs": 392,
+      "paraformer": "请告诉我现在的位置",
+      "paraformerMs": 115
+    },
+    {
+      "index": 53,
+      "reference": "刚才有铃铛的那个标志",
+      "zipformer": "刚才有铃铛的那个标志",
+      "zipformerMs": 371,
+      "paraformer": "刚才有零杠的那个标志",
+      "paraformerMs": 125
+    },
+    {
+      "index": 54,
+      "reference": "给我看看我今天去过的地方",
+      "zipformer": "给我看看我今天去过的地方",
+      "zipformerMs": 419,
+      "paraformer": "给我看看我今天去过的地方",
+      "paraformerMs": 138
+    },
+    {
+      "index": 55,
+      "reference": "我想回到出发点",
+      "zipformer": "我想回到出发点",
+      "zipformerMs": 325,
+      "paraformer": "我想回到出发点",
+      "paraformerMs": 102
+    },
+    {
+      "index": 56,
+      "reference": "暂停导航",
+      "zipformer": "暂停导航",
+      "zipformerMs": 273,
+      "paraformer": "暂停导航",
+      "paraformerMs": 89
+    },
+    {
+      "index": 57,
+      "reference": "今天想吃点东西",
+      "zipformer": "今天想吃点东西",
+      "zipformerMs": 334,
+      "paraformer": "今天想吃点东西",
+      "paraformerMs": 109
+    },
+    {
+      "index": 58,
+      "reference": "请帮我找一下出口",
+      "zipformer": "请帮我找一下出口",
+      "zipformerMs": 340,
+      "paraformer": "请帮我找一下出口",
+      "paraformerMs": 114
+    },
+    {
+      "index": 59,
+      "reference": "请问怎么去电影院",
+      "zipformer": "请问怎么去电影院",
+      "zipformerMs": 339,
+      "paraformer": "请问怎么去电影院",
+      "paraformerMs": 108
+    },
+    {
+      "index": 60,
+      "reference": "我可以在这里玩什么",
+      "zipformer": "我可以在这里玩什么",
+      "zipformerMs": 378,
+      "paraformer": "我可以在这里玩什么",
+      "paraformerMs": 109
+    },
+    {
+      "index": 61,
+      "reference": "那边那个水池在哪里",
+      "zipformer": "那边那个水池在哪里",
+      "zipformerMs": 419,
+      "paraformer": "那边那个水池在哪里",
+      "paraformerMs": 118
+    },
+    {
+      "index": 62,
+      "reference": "带我看水母",
+      "zipformer": "带我看水母",
+      "zipformerMs": 304,
+      "paraformer": "带我看水母",
+      "paraformerMs": 95
+    },
+    {
+      "index": 63,
+      "reference": "我们先去看海龟再说",
+      "zipformer": "我们先去看海龟再说",
+      "zipformerMs": 399,
+      "paraformer": "我们先去看海龟再说",
+      "paraformerMs": 118
+    },
+    {
+      "index": 64,
+      "reference": "水族馆的出口在哪里",
+      "zipformer": "水族馆的出口在哪里",
+      "zipformerMs": 399,
+      "paraformer": "水族馆的出口在哪里",
+      "paraformerMs": 117
+    },
+    {
+      "index": 65,
+      "reference": "还有多远才能到",
+      "zipformer": "还有多远才能到",
+      "zipformerMs": 368,
+      "paraformer": "还有多远才能到",
+      "paraformerMs": 107
+    },
+    {
+      "index": 66,
+      "reference": "我要去二楼看蓝色的水母",
+      "zipformer": "我要去二楼看蓝色的水母",
+      "zipformerMs": 438,
+      "paraformer": "我要去二楼看蓝色的水母",
+      "paraformerMs": 130
+    },
+    {
+      "index": 67,
+      "reference": "你刚才说的是哪一层",
+      "zipformer": "你刚才说的是哪一层",
+      "zipformerMs": 387,
+      "paraformer": "你刚才说的是哪一层",
+      "paraformerMs": 116
+    },
+    {
+      "index": 68,
+      "reference": "麻烦帮我找一找观澜长椅",
+      "zipformer": "麻烦帮我找一找观澜长椅",
+      "zipformerMs": 443,
+      "paraformer": "麻烦帮我找一找观澜长椅",
+      "paraformerMs": 142
+    },
+    {
+      "index": 69,
+      "reference": "去鲨鱼那边",
+      "zipformer": "取鲨鱼那边",
+      "zipformerMs": 285,
+      "paraformer": "去鲨鱼那边",
+      "paraformerMs": 92
+    },
+    {
+      "index": 70,
+      "reference": "我想坐电梯上楼",
+      "zipformer": "我想坐电梯上楼下",
+      "zipformerMs": 337,
+      "paraformer": "我想坐电梯上楼",
+      "paraformerMs": 106
+    },
+    {
+      "index": 71,
+      "reference": "我不要去看鲨鱼",
+      "zipformer": "我不要去看鲨鱼",
+      "zipformerMs": 336,
+      "paraformer": "我不要去看鲨鱼",
+      "paraformerMs": 109
+    },
+    {
+      "index": 72,
+      "reference": "能带我去海龟湾吗",
+      "zipformer": "能带我去海归湾吗",
+      "zipformerMs": 341,
+      "paraformer": "能带我去海龟湾吗",
+      "paraformerMs": 114
+    },
+    {
+      "index": 73,
+      "reference": "请导游换一件铠甲",
+      "zipformer": "青岛游换一件铠甲",
+      "zipformerMs": 503,
+      "paraformer": "请导游换一件铠甲",
+      "paraformerMs": 112
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "environment": "Windows x64. Isolated WebView2 with a verified virtual audio input at 48 kHz. The application's 16 kHz AudioWorklet output was collected in 64 ms packets. All four configurations retained echo cancellation.",
+  "sequence": "18 synthetic Mandarin commands in 8 s slots, gain cycling through 0, -12 and -24 dB. Start each fixture at 0.5 s. For the first 12, the same six fixture tracks as the browser stress test were mixed at 10 dB until 7.5 s, with an extra per-slot offset of 12601 samples per zero-based slot. Substitute cn2 for any repeated foreground track. Last six with no added background.",
+  "scoring": "Use 0.375 to 7.5 s in each slot. Reset the application's command detector per slot. Decode automatically ended segments only, using the bundled Paraformer INT8 WebAssembly backend and the venue spelling rules. A missing endpoint counts as an error. Times are relative to nominal fixture start and include device latency, rounded to the nearest millisecond. No overlap between extracted windows.",
+  "limitations": "Single development run per configuration over continuous playback. Device gain can carry across adjacent slots. Fixtures, not people. Timings can vary. This does not test a physical headset, OS privacy settings, navigation accuracy or general microphone performance.",
+  "inputs": [
+    {
+      "fixture": "cn3.wav",
+      "reference": "带我去五楼电影院，不走扶梯",
+      "levelDb": 0,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn1.wav",
+      "reference": "带我回刚才那家咖啡店",
+      "levelDb": -12,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn0.wav",
+      "reference": "去二楼书店",
+      "levelDb": -24,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn5.wav",
+      "reference": "去雾铃咖啡",
+      "levelDb": 0,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn12.wav",
+      "reference": "我刚才看的蓝色水母在哪一层",
+      "levelDb": -12,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn11.wav",
+      "reference": "去看蓝色水母",
+      "levelDb": -24,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn43.wav",
+      "reference": "扶梯不能坐，我要直梯",
+      "levelDb": 0,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn13.wav",
+      "reference": "下一站",
+      "levelDb": -12,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn18.wav",
+      "reference": "原路返回",
+      "levelDb": -24,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn44.wav",
+      "reference": "你知道我上次去过哪里吗",
+      "levelDb": 0,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn25.wav",
+      "reference": "去二楼海藻森林",
+      "levelDb": -12,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn30.wav",
+      "reference": "去鲨影隧道",
+      "levelDb": -24,
+      "withVoices": true
+    },
+    {
+      "fixture": "cn8.wav",
+      "reference": "带我去看海龟",
+      "levelDb": 0,
+      "withVoices": false
+    },
+    {
+      "fixture": "cn7.wav",
+      "reference": "请机器人带我去有铃铛标志的店",
+      "levelDb": -12,
+      "withVoices": false
+    },
+    {
+      "fixture": "cn28.wav",
+      "reference": "我去过哪些地方",
+      "levelDb": -24,
+      "withVoices": false
+    },
+    {
+      "fixture": "cn41.wav",
+      "reference": "去珊瑚花园",
+      "levelDb": 0,
+      "withVoices": false
+    },
+    {
+      "fixture": "cn31.wav",
+      "reference": "你听得到吗",
+      "levelDb": -12,
+      "withVoices": false
+    },
+    {
+      "fixture": "cn19.wav",
+      "reference": "去有折纸飞鸟的水池",
+      "levelDb": -24,
+      "withVoices": false
+    }
+  ],
+  "configurations": [
+    {
+      "autoGainControl": true,
+      "noiseSuppression": true,
+      "withVoices": {
+        "total": 12,
+        "ended": 6,
+        "exact": 4
+      },
+      "quiet": {
+        "total": 6,
+        "ended": 6,
+        "exact": 6
+      },
+      "results": [
+        {
+          "fixture": "cn3.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn1.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn0.wav",
+          "endMs": 2947,
+          "endpoint": "foreground",
+          "draft": "去二楼书店",
+          "exact": true
+        },
+        {
+          "fixture": "cn5.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn12.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn11.wav",
+          "endMs": 3331,
+          "endpoint": "Silero",
+          "draft": "去看蓝色水母",
+          "exact": true
+        },
+        {
+          "fixture": "cn43.wav",
+          "endMs": 4227,
+          "endpoint": "foreground",
+          "draft": "扶梯不能坐我要直梯",
+          "exact": true
+        },
+        {
+          "fixture": "cn13.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn18.wav",
+          "endMs": 2819,
+          "endpoint": "Silero",
+          "draft": "原路返回",
+          "exact": true
+        },
+        {
+          "fixture": "cn44.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn25.wav",
+          "endMs": 3331,
+          "endpoint": "Silero",
+          "draft": "去二楼海藻森林我去我家",
+          "exact": false
+        },
+        {
+          "fixture": "cn30.wav",
+          "endMs": 2947,
+          "endpoint": "Silero",
+          "draft": "我我想去鲨影隧道",
+          "exact": false
+        },
+        {
+          "fixture": "cn8.wav",
+          "endMs": 3075,
+          "endpoint": "Silero",
+          "draft": "带我去看海龟",
+          "exact": true
+        },
+        {
+          "fixture": "cn7.wav",
+          "endMs": 4675,
+          "endpoint": "Silero",
+          "draft": "请机器人带我去有铃铛标志的店",
+          "exact": true
+        },
+        {
+          "fixture": "cn28.wav",
+          "endMs": 3075,
+          "endpoint": "Silero",
+          "draft": "我去过哪些地方",
+          "exact": true
+        },
+        {
+          "fixture": "cn41.wav",
+          "endMs": 2819,
+          "endpoint": "Silero",
+          "draft": "去珊瑚花园",
+          "exact": true
+        },
+        {
+          "fixture": "cn31.wav",
+          "endMs": 2627,
+          "endpoint": "Silero",
+          "draft": "你听得到吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn19.wav",
+          "endMs": 3523,
+          "endpoint": "Silero",
+          "draft": "去有折纸飞鸟的水池",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "autoGainControl": false,
+      "noiseSuppression": true,
+      "withVoices": {
+        "total": 12,
+        "ended": 8,
+        "exact": 4
+      },
+      "quiet": {
+        "total": 6,
+        "ended": 6,
+        "exact": 6
+      },
+      "results": [
+        {
+          "fixture": "cn3.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn1.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn0.wav",
+          "endMs": 3075,
+          "endpoint": "Silero",
+          "draft": "去二楼书店",
+          "exact": true
+        },
+        {
+          "fixture": "cn5.wav",
+          "endMs": 2883,
+          "endpoint": "foreground",
+          "draft": "巨姆灵咖啡",
+          "exact": false
+        },
+        {
+          "fixture": "cn12.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn11.wav",
+          "endMs": 3331,
+          "endpoint": "Silero",
+          "draft": "去看蓝色水母",
+          "exact": true
+        },
+        {
+          "fixture": "cn43.wav",
+          "endMs": 3939,
+          "endpoint": "foreground",
+          "draft": "扶梯不能坐我要直梯",
+          "exact": true
+        },
+        {
+          "fixture": "cn13.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn18.wav",
+          "endMs": 2819,
+          "endpoint": "Silero",
+          "draft": "原路返回请材下",
+          "exact": false
+        },
+        {
+          "fixture": "cn44.wav",
+          "endMs": 3779,
+          "endpoint": "foreground",
+          "draft": "你知道我上次去过哪里吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn25.wav",
+          "endMs": 3459,
+          "endpoint": "Silero",
+          "draft": "去二楼海藻森林我国的安排",
+          "exact": false
+        },
+        {
+          "fixture": "cn30.wav",
+          "endMs": 2947,
+          "endpoint": "Silero",
+          "draft": "来吧去鲨影隧道我爱台上",
+          "exact": false
+        },
+        {
+          "fixture": "cn8.wav",
+          "endMs": 3075,
+          "endpoint": "Silero",
+          "draft": "带我去看海龟",
+          "exact": true
+        },
+        {
+          "fixture": "cn7.wav",
+          "endMs": 4611,
+          "endpoint": "Silero",
+          "draft": "请机器人带我去有铃铛标志的店",
+          "exact": true
+        },
+        {
+          "fixture": "cn28.wav",
+          "endMs": 3139,
+          "endpoint": "Silero",
+          "draft": "我去过哪些地方",
+          "exact": true
+        },
+        {
+          "fixture": "cn41.wav",
+          "endMs": 2819,
+          "endpoint": "Silero",
+          "draft": "去珊瑚花园",
+          "exact": true
+        },
+        {
+          "fixture": "cn31.wav",
+          "endMs": 2691,
+          "endpoint": "Silero",
+          "draft": "你听得到吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn19.wav",
+          "endMs": 3587,
+          "endpoint": "Silero",
+          "draft": "去有折纸飞鸟的水池",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "autoGainControl": true,
+      "noiseSuppression": false,
+      "withVoices": {
+        "total": 12,
+        "ended": 7,
+        "exact": 4
+      },
+      "quiet": {
+        "total": 6,
+        "ended": 6,
+        "exact": 6
+      },
+      "results": [
+        {
+          "fixture": "cn3.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn1.wav",
+          "endMs": 4419,
+          "endpoint": "foreground",
+          "draft": "带我回刚才那家咖啡店",
+          "exact": true
+        },
+        {
+          "fixture": "cn0.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn5.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn12.wav",
+          "endMs": 4547,
+          "endpoint": "foreground",
+          "draft": "我刚才看的蓝色水母在每一层",
+          "exact": false
+        },
+        {
+          "fixture": "cn11.wav",
+          "endMs": 3267,
+          "endpoint": "foreground",
+          "draft": "去看蓝色水母",
+          "exact": true
+        },
+        {
+          "fixture": "cn43.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn13.wav",
+          "endMs": 3011,
+          "endpoint": "foreground",
+          "draft": "下一站我想去哪里",
+          "exact": false
+        },
+        {
+          "fixture": "cn18.wav",
+          "endMs": 2947,
+          "endpoint": "foreground",
+          "draft": "原路返回",
+          "exact": true
+        },
+        {
+          "fixture": "cn44.wav",
+          "endMs": null,
+          "endpoint": "none",
+          "draft": null,
+          "exact": false
+        },
+        {
+          "fixture": "cn25.wav",
+          "endMs": 3267,
+          "endpoint": "foreground",
+          "draft": "去二楼海藻森林我",
+          "exact": false
+        },
+        {
+          "fixture": "cn30.wav",
+          "endMs": 3107,
+          "endpoint": "foreground",
+          "draft": "去鲨影隧道",
+          "exact": true
+        },
+        {
+          "fixture": "cn8.wav",
+          "endMs": 3267,
+          "endpoint": "Silero",
+          "draft": "带我去看海龟",
+          "exact": true
+        },
+        {
+          "fixture": "cn7.wav",
+          "endMs": 4803,
+          "endpoint": "Silero",
+          "draft": "请机器人带我去有铃铛标志的店",
+          "exact": true
+        },
+        {
+          "fixture": "cn28.wav",
+          "endMs": 3331,
+          "endpoint": "Silero",
+          "draft": "我去过哪些地方",
+          "exact": true
+        },
+        {
+          "fixture": "cn41.wav",
+          "endMs": 3139,
+          "endpoint": "Silero",
+          "draft": "去珊瑚花园",
+          "exact": true
+        },
+        {
+          "fixture": "cn31.wav",
+          "endMs": 2883,
+          "endpoint": "Silero",
+          "draft": "你听得到吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn19.wav",
+          "endMs": 3779,
+          "endpoint": "Silero",
+          "draft": "去有折纸飞鸟的水池",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "autoGainControl": false,
+      "noiseSuppression": false,
+      "withVoices": {
+        "total": 12,
+        "ended": 12,
+        "exact": 10
+      },
+      "quiet": {
+        "total": 6,
+        "ended": 6,
+        "exact": 6
+      },
+      "results": [
+        {
+          "fixture": "cn3.wav",
+          "endMs": 4195,
+          "endpoint": "foreground",
+          "draft": "带我去五楼电影院不走扶梯",
+          "exact": true
+        },
+        {
+          "fixture": "cn1.wav",
+          "endMs": 3779,
+          "endpoint": "foreground",
+          "draft": "带我回刚才那家咖啡店",
+          "exact": true
+        },
+        {
+          "fixture": "cn0.wav",
+          "endMs": 2947,
+          "endpoint": "foreground",
+          "draft": "去二楼书店",
+          "exact": true
+        },
+        {
+          "fixture": "cn5.wav",
+          "endMs": 2947,
+          "endpoint": "foreground",
+          "draft": "巨姆灵咖啡",
+          "exact": false
+        },
+        {
+          "fixture": "cn12.wav",
+          "endMs": 4227,
+          "endpoint": "foreground",
+          "draft": "我刚才看的蓝色水母在每一层",
+          "exact": false
+        },
+        {
+          "fixture": "cn11.wav",
+          "endMs": 3075,
+          "endpoint": "foreground",
+          "draft": "去看蓝色水母",
+          "exact": true
+        },
+        {
+          "fixture": "cn43.wav",
+          "endMs": 4195,
+          "endpoint": "foreground",
+          "draft": "扶梯不能坐我要直梯",
+          "exact": true
+        },
+        {
+          "fixture": "cn13.wav",
+          "endMs": 2467,
+          "endpoint": "foreground",
+          "draft": "下一站",
+          "exact": true
+        },
+        {
+          "fixture": "cn18.wav",
+          "endMs": 2883,
+          "endpoint": "Silero",
+          "draft": "原路返回",
+          "exact": true
+        },
+        {
+          "fixture": "cn44.wav",
+          "endMs": 3811,
+          "endpoint": "foreground",
+          "draft": "你知道我上次去过哪里吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn25.wav",
+          "endMs": 3075,
+          "endpoint": "foreground",
+          "draft": "去二楼海藻森林",
+          "exact": true
+        },
+        {
+          "fixture": "cn30.wav",
+          "endMs": 2915,
+          "endpoint": "foreground",
+          "draft": "去鲨影隧道",
+          "exact": true
+        },
+        {
+          "fixture": "cn8.wav",
+          "endMs": 3075,
+          "endpoint": "Silero",
+          "draft": "带我去看海龟",
+          "exact": true
+        },
+        {
+          "fixture": "cn7.wav",
+          "endMs": 4611,
+          "endpoint": "Silero",
+          "draft": "请机器人带我去有铃铛标志的店",
+          "exact": true
+        },
+        {
+          "fixture": "cn28.wav",
+          "endMs": 3267,
+          "endpoint": "Silero",
+          "draft": "我去过哪些地方",
+          "exact": true
+        },
+        {
+          "fixture": "cn41.wav",
+          "endMs": 2883,
+          "endpoint": "Silero",
+          "draft": "去珊瑚花园",
+          "exact": true
+        },
+        {
+          "fixture": "cn31.wav",
+          "endMs": 2691,
+          "endpoint": "Silero",
+          "draft": "你听得到吗",
+          "exact": true
+        },
+        {
+          "fixture": "cn19.wav",
+          "endMs": 3651,
+          "endpoint": "Silero",
+          "draft": "去有折纸飞鸟的水池",
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

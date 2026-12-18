@@ -1,0 +1,81 @@
+[
+  {
+    "ms": 21132,
+    "source": "model",
+    "prompt": "你叫什么名字呀？",
+    "answer": "我叫远青，城市徒步客，喜欢找藏在拐角的小店。你看那家卖手工艺品的，在西庭沙发区旁边。"
+  },
+  {
+    "ms": 9912,
+    "source": "model",
+    "prompt": "今天在这里做什么？",
+    "answer": "今天在花园长椅上看书，顺便逛了柔汐运动，没想太多。"
+  },
+  {
+    "ms": 17914,
+    "source": "guide",
+    "prompt": "我想玩抓娃娃，有什么推荐？",
+    "answer": "我会去星团抓娃娃机。我帮你把地点标出来了。",
+    "destination": "1-claw"
+  },
+  {
+    "ms": 1,
+    "source": "guide",
+    "prompt": "要怎么抓才容易抓到？",
+    "answer": "等圆环亮起再下爪，前后和左右都要对齐。我常常忘记前后！",
+    "destination": "1-claw"
+  },
+  {
+    "ms": 10238,
+    "source": "model",
+    "prompt": "坐着好久了，你在等朋友吗？",
+    "answer": "我在等小雨，她今天下午要来玩。你有空一起吗？"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "能给我一条寻宝线索吗？",
+    "answer": "去一楼花园长椅坐下。",
+    "destination": "1-benchGarden"
+  },
+  {
+    "ms": 0,
+    "source": "guide",
+    "prompt": "能不能说详细一点，我在找星图。",
+    "answer": "去一楼花园长椅坐下。",
+    "destination": "1-benchGarden"
+  },
+  {
+    "ms": 9449,
+    "source": "guide",
+    "prompt": "我想喝杯咖啡，哪里有？",
+    "answer": "我会去蓝枝饮所。我帮你把地点标出来了。",
+    "destination": "1-s11"
+  },
+  {
+    "ms": 10851,
+    "source": "model",
+    "prompt": "这里能玩翻牌吗？",
+    "answer": "这里有翻牌机，我最喜欢玩月芽兔啦！",
+    "destination": "1-match"
+  },
+  {
+    "ms": 8759,
+    "source": "model",
+    "prompt": "这附近有坐的地方吗？",
+    "answer": "有长椅可以坐着，我正坐在那儿休息呢～",
+    "destination": "1-benchGarden"
+  },
+  {
+    "ms": 10285,
+    "source": "model",
+    "prompt": "你平时有什么爱好？",
+    "answer": "收集玩偶，研究抓娃娃手感，最爱月芽兔～"
+  },
+  {
+    "ms": 14592,
+    "source": "model",
+    "prompt": "可以给我讲个小笑话吗？",
+    "answer": "哈哈，这个嘛...以前有个小朋友想摸月亮，结果把月亮摸到了地球，现在他每天晚上都偷偷看星星～"
+  }
+]

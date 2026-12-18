@@ -1,0 +1,421 @@
+.aquatic .vision-hint {
+  bottom: auto;
+  top: clamp(112px, 14vh, 154px);
+  left: var(--edge);
+  transform: none;
+  box-shadow: none;
+  font-size: 12px;
+  gap: 5px;
+  padding: 6px 11px;
+}
+.aquatic .interact-person {
+  bottom: auto;
+  top: clamp(150px, 20vh, 212px);
+  left: var(--edge);
+  transform: none;
+  font-size: 12px;
+}
+.aquatic .ride-action.observe {
+  background: #f3fcffed;
+  color: #154164;
+  bottom: 22%;
+}
+.aquatic .ride-action.observe kbd {
+  background: #1d537b;
+  color: #fff;
+}
+.underwater-camera {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  color: white;
+  z-index: 30;
+  --aim: #fffaf5;
+  --glass-ink: #06192bcf;
+}
+.underwater-camera button {
+  pointer-events: auto;
+}
+.underwater-camera .camera-place,
+.end-observation,
+.camera-ctl span,
+.aim-ring span {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border-radius: 14px;
+  border: 1px solid #ffffff47;
+  backdrop-filter: blur(8px);
+  background: var(--glass-ink);
+}
+.camera-place {
+  position: absolute;
+  left: var(--edge);
+  top: 4%;
+  padding: 10px 16px 10px 12px;
+}
+.camera-place span {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+.camera-place small {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #e0e8fa;
+}
+.end-observation {
+  position: absolute;
+  bottom: 4%;
+  left: var(--edge);
+  padding: 12px 16px;
+}
+.camera-bounds,
+.aim-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #fff9;
+}
+.camera-bounds {
+  width: min(88vw, 132vh);
+  aspect-ratio: 1.5;
+  border-radius: 12px;
+  box-shadow: 0 0 0 160vmax #00091869;
+}
+.aim-ring {
+  width: 30vmin;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  display: grid;
+  place-items: center;
+  box-shadow:
+    0 0 7px #0002,
+    inset 0 0 6px #0003;
+  outline: 1px dashed #ffffff5e;
+  outline-offset: 6px;
+}
+.aim-ring svg {
+  filter: drop-shadow(0 1px 3px #003);
+}
+.aim-ring.focused {
+  --aim: #ffe4a3;
+  color: var(--aim);
+  border: 2px solid var(--aim);
+  outline-color: #fff2d4;
+  box-shadow: 0 0 0 3px #ffc44d3b;
+}
+.aim-ring span {
+  padding: 6px 14px;
+  white-space: nowrap;
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  font-weight: 600;
+}
+.camera-ctl {
+  display: grid;
+  justify-items: center;
+  gap: 13px;
+  position: absolute;
+  left: 50%;
+  bottom: 2.4%;
+  transform: translateX(-50%);
+}
+.camera-ctl button {
+  width: 64px;
+  height: 64px;
+  border-radius: 100%;
+  background: #fff;
+  color: #183653;
+  box-shadow:
+    0 0 0 2px #031524b3,
+    0 0 0 5px white;
+}
+.camera-ctl button:hover {
+  background: #ffdd99;
+}
+.camera-ctl span {
+  font-size: 12px;
+  white-space: nowrap;
+  padding: 5px 12px;
+}
+.marine-print {
+  width: min(calc(100vw - 32px), 506px);
+  padding: 14px 20px 20px;
+  border-radius: 21px;
+  max-height: 92dvh;
+  overflow: auto;
+  box-shadow: 0 18px 75px #00173277;
+  background: #fffdf6;
+}
+.marine-print .print-top,
+.marine-print footer,
+.marine-print h2,
+.marine-print button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.marine-print .print-top {
+  color: #244e78;
+  font-weight: 660;
+}
+.print-top span,
+.marine-print h2 span {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sub);
+}
+.marine-print h2 {
+  margin: 14px 0 4px;
+}
+.marine-print p {
+  margin: 4px 0 15px;
+  color: var(--sub);
+  font-size: 14px;
+}
+.marine-print img,
+.subject-detail img {
+  display: block;
+  width: 100%;
+  max-height: 47dvh;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-top: 10px;
+  background: #091e36;
+}
+.marine-print footer button {
+  font-weight: 600;
+  border-radius: 11px;
+  height: 40px;
+  background: var(--wash);
+  padding: 0 15px;
+}
+.marine-print footer button:last-child {
+  margin-left: auto;
+  color: white;
+  background: #1d4c76;
+}
+.modal.wide:has(.observations) {
+  width: min(690px, calc(100vw - 28px));
+}
+.collection-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.collection-text strong {
+  color: #24496b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.observations h3 {
+  margin: 14px 0 8px;
+}
+.observation-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.observation-cards button {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  display: grid;
+  grid-template-areas: 'i n' 'i p';
+  grid-template-columns: 47% 1fr;
+  gap: 0 9px;
+  align-items: center;
+  text-align: left;
+  background: #fffdf9;
+  overflow: hidden;
+}
+.observation-cards button:hover {
+  border-color: #a26939;
+  box-shadow: 0 2px 8px #886b481c;
+}
+.observation-cards button b {
+  grid-area: n;
+  align-self: end;
+  font-size: 14px;
+}
+.observation-cards button small {
+  align-self: start;
+  grid-area: p;
+  font-size: 12px;
+}
+.observation-cards button div,
+.subject-detail > div {
+  grid-area: i;
+  position: relative;
+  height: 82px;
+  background: linear-gradient(136deg, #154a72, #071734);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.observation-cards button div span {
+  position: absolute;
+  left: 7px;
+  top: 3px;
+  color: #fff9;
+  font-size: 10px;
+}
+.observation-cards button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.observation-cards button img + svg {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: white;
+  color: #183653;
+  border-radius: 100%;
+  padding: 2px;
+}
+.subject-detail {
+  margin: 16px auto 0;
+  max-width: 480px;
+}
+.subject-detail > div {
+  height: 150px;
+  border-radius: 12px;
+}
+.subject-detail > div svg {
+  width: 100px;
+  height: 100px;
+}
+@media (max-width: 680px) {
+  .observation-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .observation-cards button {
+    gap: 5px;
+    grid-template-columns: 42% 1fr;
+  }
+  .observation-cards button b {
+    font-size: 13px;
+  }
+  .observation-cards button small {
+    font-size: 11px;
+  }
+  .observation-cards button div {
+    height: 70px;
+  }
+  .modal:has(.observations) .modal-body {
+    padding: 2px 14px 16px;
+  }
+  .marine-print footer button {
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .end-observation {
+    bottom: 10%;
+    font-size: 12px;
+    gap: 4px;
+    padding: 9px;
+  }
+  .aquatic .ride-action.observe {
+    bottom: 30%;
+  }
+}
+@media (max-height: 570px) {
+  .camera-ctl span {
+    display: none;
+  }
+  .camera-ctl button {
+    width: 46px;
+    height: 46px;
+  }
+  .camera-ctl {
+    bottom: 5%;
+  }
+  .aim-ring span {
+    top: 50%;
+    left: calc(100% + 16px);
+    transform: translateY(-50%);
+  }
+  .aquatic .interact-person {
+    top: 43%;
+  }
+  .aquatic .ride-action.observe {
+    bottom: 31%;
+  }
+  .camera-place {
+    padding: 5px 11px;
+  }
+  .camera-place span {
+    font-size: 14px;
+  }
+  .camera-place svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+@media (max-width: 379px) {
+  .end-observation {
+    left: 8px;
+  }
+  .underwater-camera .camera-place {
+    left: 14px;
+  }
+  .observation-cards button div svg {
+    max-width: 90%;
+  }
+}
+
+.optic-power {
+  position: absolute;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 7px;
+  padding: 6px;
+  top: 50%;
+  right: var(--edge);
+  border-radius: 30px;
+  background: var(--glass-ink);
+  border: 1px solid #ffffff41;
+  transform: translateY(-50%);
+}
+.optic-power button {
+  font: 600 14px/1 system-ui;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  padding: 0;
+}
+.optic-power button:hover {
+  background: #fff3;
+}
+.optic-power button[aria-pressed='true'] {
+  background: #ffe5ab;
+  color: #12355a;
+}
+@media (max-width: 610px) {
+  .optic-power {
+    right: 12px;
+    gap: 4px;
+    padding: 4px;
+  }
+  .optic-power button {
+    height: 34px;
+    width: 34px;
+  }
+  .camera-ctl span {
+    font-size: 11px;
+    padding: 4px 7px;
+  }
+}

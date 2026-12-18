@@ -1,0 +1,6364 @@
+{
+  "conditions": {
+    "dt": 0.05,
+    "dwell": 3.25,
+    "visual": false,
+    "driver": "simulator",
+    "errorUnit": "m",
+    "errorInterval": "approach to both stops",
+    "seeds": [
+      20261216,
+      20365945,
+      20470674,
+      20575403,
+      20680132,
+      20784861,
+      20889590,
+      20994319,
+      21099048,
+      21203777,
+      21308506,
+      21413235,
+      21517964,
+      21622693,
+      21727422,
+      21832151,
+      21936880,
+      22041609,
+      22146338,
+      22251067,
+      22355796,
+      22460525,
+      22565254,
+      22669983,
+      22774712,
+      22879441,
+      22984170,
+      23088899,
+      23193628,
+      23298357
+    ]
+  },
+  "allPairs": {
+    "total": 552,
+    "matchingTimes": 552,
+    "clear": 552,
+    "arrivals": 552
+  },
+  "scores": [
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.276,
+      "p95": 0.5,
+      "max": 0.77
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.099,
+      "p95": 0.181,
+      "max": 0.406
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.613,
+      "p95": 1.114,
+      "max": 1.716
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.16,
+      "p95": 0.295,
+      "max": 0.692
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 17,
+      "secondRemembered": 28,
+      "rememberedBoth": 16,
+      "recalled": 17,
+      "wrong": 0,
+      "returned": 17,
+      "rmse": 1.531,
+      "p95": 2.804,
+      "max": 4.316
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.312,
+      "p95": 0.581,
+      "max": 1.083
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.225,
+      "p95": 0.449,
+      "max": 0.949
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.107,
+      "p95": 0.179,
+      "max": 0.644
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.498,
+      "p95": 0.984,
+      "max": 2.032
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.161,
+      "p95": 0.283,
+      "max": 0.864
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 29,
+      "rememberedBoth": 29,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 1.274,
+      "p95": 2.323,
+      "max": 7.727
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "n": 30,
+      "arrivedBoth": 30,
+      "firstRemembered": 30,
+      "secondRemembered": 30,
+      "rememberedBoth": 30,
+      "recalled": 30,
+      "wrong": 0,
+      "returned": 30,
+      "rmse": 0.304,
+      "p95": 0.539,
+      "max": 1.244
+    }
+  ],
+  "details": [
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.438,
+        0.313
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.497,
+        0.377
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.926,
+        0.582
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.431,
+        0.426
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.766,
+        0.532
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.64,
+        0.559
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.789,
+        0.366
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.291,
+        0.445
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.557,
+        0.405
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.493,
+        0.479
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.69,
+        0.272
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.747,
+        0.323
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.938,
+        0.934
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.703,
+        0.277
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.746,
+        0.562
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.864,
+        0.495
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.609,
+        0.326
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.68,
+        0.275
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.812,
+        0.713
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.673,
+        0.35
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.672,
+        0.345
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.809,
+        0.628
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.788,
+        0.462
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.462,
+        0.305
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.636,
+        0.398
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.771,
+        0.47
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.766,
+        0.548
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.665,
+        0.662
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.351,
+        0.617
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.658,
+        0.423
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.476,
+        0.5
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.521,
+        0.453
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.464,
+        0.484
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.374,
+        0.433
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.506,
+        0.443
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.374,
+        0.414
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.467,
+        0.373
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.45,
+        0.488
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.454,
+        0.518
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.557,
+        0.521
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.458,
+        0.446
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.343,
+        0.459
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.487,
+        0.432
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.341,
+        0.424
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.528,
+        0.45
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.48,
+        0.421
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.522,
+        0.488
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.505,
+        0.528
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.439,
+        0.48
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.529,
+        0.404
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.43,
+        0.431
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.459,
+        0.401
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.54,
+        0.434
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.532,
+        0.495
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.448,
+        0.524
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.403,
+        0.479
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.384,
+        0.478
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.533,
+        0.504
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.519,
+        0.449
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.442,
+        0.428
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.558,
+        0.488
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.64,
+        0.546
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.643,
+        0.901
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.493,
+        0.584
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.327,
+        0.858
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.945,
+        0.801
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.374,
+        0.264
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.468,
+        0.677
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.692,
+        0.618
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.656,
+        0.653
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.136,
+        0.195
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.305,
+        0.16
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.663,
+        1.807
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.35,
+        0.07
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.26,
+        0.941
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.484,
+        0.762
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.981,
+        0.215
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.122,
+        0.077
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.398,
+        1.197
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.097,
+        0.345
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.086,
+        0.419
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.473,
+        1.071
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.435,
+        0.609
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.661,
+        0.678
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.961,
+        0.42
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.374,
+        0.601
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.342,
+        0.909
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.06,
+        1.111
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.278,
+        1.09
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.106,
+        0.603
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.474,
+        0.525
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.494,
+        0.466
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.49,
+        0.486
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.326,
+        0.408
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.528,
+        0.418
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.342,
+        0.496
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.445,
+        0.32
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.443,
+        0.548
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.442,
+        0.56
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.596,
+        0.555
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.451,
+        0.452
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.295,
+        0.456
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.508,
+        0.404
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.266,
+        0.422
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.577,
+        0.443
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.484,
+        0.429
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.557,
+        0.503
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.574,
+        0.567
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.406,
+        0.476
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.589,
+        0.459
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.418,
+        0.412
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.437,
+        0.381
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.588,
+        0.422
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.556,
+        0.531
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.491,
+        0.571
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.421,
+        0.503
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.335,
+        0.483
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.62,
+        0.519
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.525,
+        0.42
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.459,
+        0.401
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.143,
+        1.486
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.191,
+        1.424
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.706,
+        1.972
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.922,
+        1.377
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.016,
+        2.016
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.879,
+        1.645
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.103,
+        0.226
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.462,
+        1.655
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.094,
+        1.595
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.311,
+        1.404
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.515,
+        0.784
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        2.995,
+        0.295
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        false,
+        false
+      ],
+      "errors": [
+        3.739,
+        4.333
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.313,
+        0.533
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        2.811,
+        2.224
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.272,
+        1.776
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.188,
+        0.511
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.482,
+        0.563
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.122,
+        2.667
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.419,
+        0.828
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.361,
+        1.134
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.459,
+        2.489
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.373,
+        1.297
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.472,
+        2.097
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.971,
+        0.819
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.182,
+        1.212
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        false,
+        true
+      ],
+      "errors": [
+        3.071,
+        2.149
+      ],
+      "choice": null,
+      "recalled": false,
+      "returned": false
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.296,
+        2.509
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        false
+      ],
+      "errors": [
+        0.513,
+        2.617
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        2.508,
+        1.455
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.458,
+        0.601
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.364,
+        0.583
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.577,
+        0.633
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.293,
+        0.35
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.532,
+        0.33
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.26,
+        0.627
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.4,
+        0.241
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.461,
+        0.628
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.505,
+        0.666
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.965,
+        0.624
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.43,
+        0.467
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.227,
+        0.461
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.526,
+        0.357
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.077,
+        0.428
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.674,
+        0.447
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.507,
+        0.497
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.471,
+        0.546
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.729,
+        0.593
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.315,
+        0.451
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.726,
+        0.444
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.378,
+        0.362
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.377,
+        0.347
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.675,
+        0.414
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.944,
+        0.608
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.597,
+        0.678
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.517,
+        0.519
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.3,
+        0.471
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.875,
+        0.536
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.5,
+        0.374
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "mall",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.531,
+        0.342
+      ],
+      "choice": "1-west",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.298,
+        0.349
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.356,
+        0.312
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.477,
+        0.405
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.345,
+        0.367
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.364,
+        0.385
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.402,
+        0.43
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.457,
+        0.38
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.263,
+        0.345
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.452,
+        0.425
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.37,
+        0.421
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.365,
+        0.333
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.398,
+        0.374
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.518,
+        0.61
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.245,
+        0.355
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.388,
+        0.459
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.481,
+        0.42
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.326,
+        0.387
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.417,
+        0.379
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.464,
+        0.583
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.385,
+        0.345
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.411,
+        0.341
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.404,
+        0.478
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.359,
+        0.473
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.276,
+        0.313
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.446,
+        0.432
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.354,
+        0.408
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.418,
+        0.473
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.404,
+        0.5
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.38,
+        0.486
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.365,
+        0.346
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.415,
+        0.47
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.48,
+        0.43
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.502,
+        0.494
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.394,
+        0.43
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.458,
+        0.48
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.509,
+        0.508
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.593,
+        0.427
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.479,
+        0.517
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.449,
+        0.475
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.488,
+        0.437
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.513,
+        0.487
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.467,
+        0.423
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.468,
+        0.434
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.553,
+        0.525
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.509,
+        0.443
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.516,
+        0.575
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.542,
+        0.456
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.571,
+        0.498
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.537,
+        0.414
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.49,
+        0.417
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.502,
+        0.51
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.512,
+        0.466
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.568,
+        0.537
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.415,
+        0.505
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.597,
+        0.401
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.607,
+        0.463
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.507,
+        0.456
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.516,
+        0.493
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.545,
+        0.603
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "low",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.604,
+        0.453
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.235,
+        0.338
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.444,
+        0.154
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.748,
+        0.43
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.226,
+        0.272
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.569,
+        0.387
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.464,
+        0.447
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.672,
+        0.33
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.136,
+        0.367
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.485,
+        0.466
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.302,
+        0.463
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.527,
+        0.217
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.578,
+        0.311
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.885,
+        1.101
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.468,
+        0.295
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.524,
+        0.652
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.731,
+        0.452
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.337,
+        0.374
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.657,
+        0.325
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.592,
+        0.998
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.547,
+        0.232
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.576,
+        0.208
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.499,
+        0.696
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.493,
+        0.615
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.244,
+        0.161
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.488,
+        0.533
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.381,
+        0.5
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.662,
+        0.735
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.473,
+        0.762
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.276,
+        0.692
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.358,
+        0.332
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.393,
+        0.498
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.469,
+        0.422
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.507,
+        0.515
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.372,
+        0.421
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.44,
+        0.502
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.545,
+        0.599
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.487,
+        0.427
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.486,
+        0.556
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.445,
+        0.497
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.492,
+        0.41
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.529,
+        0.556
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.475,
+        0.422
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.468,
+        0.456
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.57,
+        0.575
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.526,
+        0.411
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.535,
+        0.635
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.582,
+        0.449
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.641,
+        0.566
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.585,
+        0.44
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.503,
+        0.38
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.573,
+        0.564
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.535,
+        0.532
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.623,
+        0.572
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.405,
+        0.541
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.66,
+        0.36
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.662,
+        0.492
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.551,
+        0.487
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.527,
+        0.51
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.585,
+        0.697
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "normal",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.677,
+        0.437
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.808,
+        0.783
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.191,
+        0.36
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.823,
+        0.863
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.43,
+        0.2
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.613,
+        0.807
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.029,
+        0.635
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.6,
+        0.44
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.787,
+        0.926
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.783,
+        0.82
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.541,
+        0.851
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.455,
+        0.558
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.509,
+        0.508
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21517964,
+      "seen": [
+        true,
+        false
+      ],
+      "errors": [
+        2.189,
+        2.646
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.629,
+        0.551
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.352,
+        1.473
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.737,
+        0.843
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.988,
+        0.65
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.719,
+        0.528
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.239,
+        2.413
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.456,
+        0.358
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.441,
+        0.187
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.174,
+        1.498
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.362,
+        1.211
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.954,
+        0.44
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.854,
+        1.029
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.988,
+        1.081
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.734,
+        1.75
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        1.069,
+        1.712
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.183,
+        1.518
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": false,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.825,
+        0.674
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20261216,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.377,
+        0.558
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20365945,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.665,
+        0.457
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20470674,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.517,
+        0.561
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20575403,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.32,
+        0.417
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20680132,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.386,
+        0.546
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20784861,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.626,
+        0.778
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20889590,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.526,
+        0.896
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 20994319,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.5,
+        0.476
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21099048,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.466,
+        0.502
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21203777,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.497,
+        0.353
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21308506,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.558,
+        0.648
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21413235,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.491,
+        0.459
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21517964,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.479,
+        0.542
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21622693,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.591,
+        0.657
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21727422,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.595,
+        0.314
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21832151,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.579,
+        0.772
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 21936880,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.681,
+        0.554
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22041609,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.789,
+        0.659
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22146338,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.671,
+        0.516
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22251067,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.521,
+        0.389
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22355796,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.66,
+        0.654
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22460525,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.582,
+        0.607
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22565254,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.745,
+        0.417
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22669983,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.409,
+        0.583
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22774712,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.802,
+        0.281
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22879441,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.656,
+        0.541
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 22984170,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.675,
+        0.354
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23088899,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.593,
+        0.531
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23193628,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.683,
+        0.885
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    },
+    {
+      "venue": "aquarium",
+      "noise": "high",
+      "anchors": true,
+      "seed": 23298357,
+      "seen": [
+        true,
+        true
+      ],
+      "errors": [
+        0.814,
+        0.431
+      ],
+      "choice": "6-moon",
+      "recalled": true,
+      "returned": true
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+.escort-heading,
+.escort-label,
+.escort-next,
+.narrate,
+.escort-welcome,
+.escort-agenda li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.escort-heading svg,
+.escort-label svg:first-child,
+.narrate svg {
+  color: var(--bronze);
+}
+.escort-welcome {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 14px 14px 13px 0;
+  gap: 8px 9px;
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 95% -5%, #ffe8bf 0%, transparent 67%),
+    linear-gradient(120deg, #eaceaa, #fbf3df);
+}
+.armour-portrait {
+  grid-row: span 2;
+  height: 100%;
+  position: relative;
+  isolation: isolate;
+}
+.armour-portrait::before {
+  content: '';
+  position: absolute;
+  inset: -16px -8px -14px -4px;
+  background:
+    repeating-linear-gradient(119deg, transparent 0 9px, #fff1 9px 11px),
+    radial-gradient(circle at 38% 40%, #fff7 1%, transparent 72%);
+  mask-image: linear-gradient(90deg, #000 28%, transparent 99%);
+  z-index: -1;
+}
+.armour-portrait img {
+  position: absolute;
+  bottom: -14px;
+  left: -19%;
+  width: 135%;
+  max-height: calc(100% + 22px);
+  object-fit: contain;
+  object-position: center bottom;
+  mask-image: linear-gradient(95deg, #000 79%, transparent 99%);
+}
+.suit-picker {
+  display: flex;
+  align-self: start;
+  gap: 5px;
+}
+.suit-picker button {
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 550;
+  white-space: nowrap;
+  border-radius: 20px;
+  background: #fff5;
+  border: 1px solid #6d411d2b;
+  padding: 0 10px;
+  height: 30px;
+}
+.suit-picker button:hover {
+  background: #ffffffc2;
+}
+.suit-picker button[aria-pressed='true'] {
+  background: #fffaf0;
+  border-color: #9e521f;
+  color: #793d17;
+  box-shadow: 0 2px 6px #6d411d1a;
+}
+.suit-picker i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #eb3640 47%, #ffd97c 48% 62%, #911928 63%);
+  box-shadow: 0 0 0 1px #0001 inset;
+}
+.suit-picker [data-suit='manta'] i {
+  background: linear-gradient(145deg, #477bea 47%, #9effff 48% 62%, #183595 63%);
+}
+.suit-picker [data-suit='alloy'] i {
+  background: linear-gradient(145deg, #e5edf2 47%, #6c8396 48% 62%, #2f455e 63%);
+}
+@media (max-width: 500px) {
+  .escort-welcome {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 9px;
+    padding: 10px;
+  }
+  .armour-portrait {
+    grid-row: 1;
+    min-height: 79px;
+  }
+  .armour-portrait img {
+    width: 124%;
+    left: -15%;
+    bottom: -8px;
+    max-height: calc(100% + 16px);
+    mask-image: linear-gradient(0deg, transparent 0%, #000 15%);
+  }
+  .suit-picker {
+    grid-column: 1/-1;
+  }
+  .suit-picker button {
+    flex: 1 1 0;
+    padding: 0 4px;
+    min-width: 0;
+  }
+  .escort-welcome b {
+    font-size: 14px;
+  }
+}
+.escort-welcome b {
+  font-size: clamp(14px, 3.4vw, 16px);
+}
+.modal .escort-welcome p {
+  margin-top: 4px;
+  line-height: 1.6;
+}
+.escort-heading {
+  font-weight: 600;
+  margin: 20px 0 9px;
+}
+.escort-heading small,
+.escort-label small {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--sub);
+}
+.escort-agenda {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+.escort-agenda li {
+  line-height: 30px;
+  font-size: 13px;
+  font-weight: 580;
+}
+.escort-agenda li.current {
+  color: var(--bronze);
+}
+.escort-agenda li span {
+  font:
+    600 12px/1.25 'Segoe UI',
+    sans-serif;
+  color: var(--sub);
+  min-width: 29px;
+  margin-left: 4px;
+}
+.escort-agenda li em,
+.escort-agenda li svg {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  color: var(--bronze);
+}
+.escort-agenda li em {
+  font:
+    600 11px/1.1 'Segoe UI',
+    sans-serif;
+  background: var(--wash);
+  border-radius: 50%;
+}
+.escort-agenda li.current em {
+  background: var(--bronze);
+  color: #fff;
+}
+.escort-second {
+  margin: 8px 0 0;
+}
+.narrate {
+  font-size: 13px;
+  margin: 15px 0 7px;
+  gap: 6px;
+}
+.narrate button {
+  margin-left: auto;
+}
+.escort-label,
+.escort-next {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+}
+.escort-label b {
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.escort-next {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bronze);
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+.escort-next svg:last-child {
+  margin-left: auto;
+}
+.escort-next kbd {
+  padding: 1px 5px;
+  font-size: 11px;
+}

@@ -1,0 +1,797 @@
+{
+  "stats": {
+    "observations": 60,
+    "correct": 60,
+    "fixes": 60,
+    "wrong": 0,
+    "negatives": 36,
+    "falseAccepts": 0,
+    "photos": 12
+  },
+  "results": [
+    {
+      "test": "front",
+      "id": "6-ocean",
+      "matched": "6-ocean",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.969
+    },
+    {
+      "test": "far",
+      "id": "6-ocean",
+      "matched": "6-ocean",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.966
+    },
+    {
+      "test": "left",
+      "id": "6-ocean",
+      "matched": "6-ocean",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.969
+    },
+    {
+      "test": "right",
+      "id": "6-ocean",
+      "matched": "6-ocean",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.967
+    },
+    {
+      "test": "arrival",
+      "id": "6-ocean",
+      "matched": "6-ocean",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.972
+    },
+    {
+      "test": "front",
+      "id": "6-tunnel",
+      "matched": "6-tunnel",
+      "accepted": true,
+      "shape": 0.986,
+      "glyph": 0.947
+    },
+    {
+      "test": "far",
+      "id": "6-tunnel",
+      "matched": "6-tunnel",
+      "accepted": true,
+      "shape": 0.984,
+      "glyph": 0.932
+    },
+    {
+      "test": "left",
+      "id": "6-tunnel",
+      "matched": "6-tunnel",
+      "accepted": true,
+      "shape": 0.986,
+      "glyph": 0.949
+    },
+    {
+      "test": "right",
+      "id": "6-tunnel",
+      "matched": "6-tunnel",
+      "accepted": true,
+      "shape": 0.985,
+      "glyph": 0.946
+    },
+    {
+      "test": "arrival",
+      "id": "6-tunnel",
+      "matched": "6-tunnel",
+      "accepted": true,
+      "shape": 0.987,
+      "glyph": 0.95
+    },
+    {
+      "test": "front",
+      "id": "6-coral",
+      "matched": "6-coral",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.971
+    },
+    {
+      "test": "far",
+      "id": "6-coral",
+      "matched": "6-coral",
+      "accepted": true,
+      "shape": 0.989,
+      "glyph": 0.968
+    },
+    {
+      "test": "left",
+      "id": "6-coral",
+      "matched": "6-coral",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.968
+    },
+    {
+      "test": "right",
+      "id": "6-coral",
+      "matched": "6-coral",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.967
+    },
+    {
+      "test": "arrival",
+      "id": "6-coral",
+      "matched": "6-coral",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.97
+    },
+    {
+      "test": "front",
+      "id": "6-shoal",
+      "matched": "6-shoal",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.958
+    },
+    {
+      "test": "far",
+      "id": "6-shoal",
+      "matched": "6-shoal",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.955
+    },
+    {
+      "test": "left",
+      "id": "6-shoal",
+      "matched": "6-shoal",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.959
+    },
+    {
+      "test": "right",
+      "id": "6-shoal",
+      "matched": "6-shoal",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.96
+    },
+    {
+      "test": "arrival",
+      "id": "6-shoal",
+      "matched": "6-shoal",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.96
+    },
+    {
+      "test": "front",
+      "id": "6-ray",
+      "matched": "6-ray",
+      "accepted": true,
+      "shape": 0.994,
+      "glyph": 0.959
+    },
+    {
+      "test": "far",
+      "id": "6-ray",
+      "matched": "6-ray",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.956
+    },
+    {
+      "test": "left",
+      "id": "6-ray",
+      "matched": "6-ray",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.955
+    },
+    {
+      "test": "right",
+      "id": "6-ray",
+      "matched": "6-ray",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.955
+    },
+    {
+      "test": "arrival",
+      "id": "6-ray",
+      "matched": "6-ray",
+      "accepted": true,
+      "shape": 0.995,
+      "glyph": 0.959
+    },
+    {
+      "test": "front",
+      "id": "6-moon",
+      "matched": "6-moon",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.969
+    },
+    {
+      "test": "far",
+      "id": "6-moon",
+      "matched": "6-moon",
+      "accepted": true,
+      "shape": 0.989,
+      "glyph": 0.97
+    },
+    {
+      "test": "left",
+      "id": "6-moon",
+      "matched": "6-moon",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.97
+    },
+    {
+      "test": "right",
+      "id": "6-moon",
+      "matched": "6-moon",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.969
+    },
+    {
+      "test": "arrival",
+      "id": "6-moon",
+      "matched": "6-moon",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.969
+    },
+    {
+      "test": "front",
+      "id": "7-moon",
+      "matched": "7-moon",
+      "accepted": true,
+      "shape": 0.994,
+      "glyph": 0.971
+    },
+    {
+      "test": "far",
+      "id": "7-moon",
+      "matched": "7-moon",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.969
+    },
+    {
+      "test": "left",
+      "id": "7-moon",
+      "matched": "7-moon",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.97
+    },
+    {
+      "test": "right",
+      "id": "7-moon",
+      "matched": "7-moon",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.969
+    },
+    {
+      "test": "arrival",
+      "id": "7-moon",
+      "matched": "7-moon",
+      "accepted": true,
+      "shape": 0.995,
+      "glyph": 0.973
+    },
+    {
+      "test": "front",
+      "id": "7-forest",
+      "matched": "7-forest",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.963
+    },
+    {
+      "test": "far",
+      "id": "7-forest",
+      "matched": "7-forest",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.962
+    },
+    {
+      "test": "left",
+      "id": "7-forest",
+      "matched": "7-forest",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.961
+    },
+    {
+      "test": "right",
+      "id": "7-forest",
+      "matched": "7-forest",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.961
+    },
+    {
+      "test": "arrival",
+      "id": "7-forest",
+      "matched": "7-forest",
+      "accepted": true,
+      "shape": 0.994,
+      "glyph": 0.962
+    },
+    {
+      "test": "front",
+      "id": "7-turtle",
+      "matched": "7-turtle",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.954
+    },
+    {
+      "test": "far",
+      "id": "7-turtle",
+      "matched": "7-turtle",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.957
+    },
+    {
+      "test": "left",
+      "id": "7-turtle",
+      "matched": "7-turtle",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.954
+    },
+    {
+      "test": "right",
+      "id": "7-turtle",
+      "matched": "7-turtle",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.953
+    },
+    {
+      "test": "arrival",
+      "id": "7-turtle",
+      "matched": "7-turtle",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.956
+    },
+    {
+      "test": "front",
+      "id": "7-reef",
+      "matched": "7-reef",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.964
+    },
+    {
+      "test": "far",
+      "id": "7-reef",
+      "matched": "7-reef",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.962
+    },
+    {
+      "test": "left",
+      "id": "7-reef",
+      "matched": "7-reef",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.962
+    },
+    {
+      "test": "right",
+      "id": "7-reef",
+      "matched": "7-reef",
+      "accepted": true,
+      "shape": 0.99,
+      "glyph": 0.961
+    },
+    {
+      "test": "arrival",
+      "id": "7-reef",
+      "matched": "7-reef",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.962
+    },
+    {
+      "test": "front",
+      "id": "7-swirl",
+      "matched": "7-swirl",
+      "accepted": true,
+      "shape": 0.991,
+      "glyph": 0.947
+    },
+    {
+      "test": "far",
+      "id": "7-swirl",
+      "matched": "7-swirl",
+      "accepted": true,
+      "shape": 0.989,
+      "glyph": 0.941
+    },
+    {
+      "test": "left",
+      "id": "7-swirl",
+      "matched": "7-swirl",
+      "accepted": true,
+      "shape": 0.989,
+      "glyph": 0.943
+    },
+    {
+      "test": "right",
+      "id": "7-swirl",
+      "matched": "7-swirl",
+      "accepted": true,
+      "shape": 0.989,
+      "glyph": 0.945
+    },
+    {
+      "test": "arrival",
+      "id": "7-swirl",
+      "matched": "7-swirl",
+      "accepted": true,
+      "shape": 0.992,
+      "glyph": 0.945
+    },
+    {
+      "test": "front",
+      "id": "7-stars",
+      "matched": "7-stars",
+      "accepted": true,
+      "shape": 0.994,
+      "glyph": 0.967
+    },
+    {
+      "test": "far",
+      "id": "7-stars",
+      "matched": "7-stars",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.972
+    },
+    {
+      "test": "left",
+      "id": "7-stars",
+      "matched": "7-stars",
+      "accepted": true,
+      "shape": 0.993,
+      "glyph": 0.968
+    },
+    {
+      "test": "right",
+      "id": "7-stars",
+      "matched": "7-stars",
+      "accepted": true,
+      "shape": 0.994,
+      "glyph": 0.968
+    },
+    {
+      "test": "arrival",
+      "id": "7-stars",
+      "matched": "7-stars",
+      "accepted": true,
+      "shape": 0.996,
+      "glyph": 0.967
+    }
+  ],
+  "negative": [
+    {
+      "id": "6-ocean",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-ocean",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.56
+    },
+    {
+      "id": "6-ocean",
+      "kind": "unknown",
+      "matched": null,
+      "score": 0.99
+    },
+    {
+      "id": "6-tunnel",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-tunnel",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.52
+    },
+    {
+      "id": "6-tunnel",
+      "kind": "unknown",
+      "matched": null,
+      "score": 0.99
+    },
+    {
+      "id": "6-coral",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-coral",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.77
+    },
+    {
+      "id": "6-coral",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-shoal",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-shoal",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.29
+    },
+    {
+      "id": "6-shoal",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-ray",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-ray",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.29
+    },
+    {
+      "id": "6-ray",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-moon",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "6-moon",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.71
+    },
+    {
+      "id": "6-moon",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-moon",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-moon",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.91
+    },
+    {
+      "id": "7-moon",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-forest",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-forest",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.51
+    },
+    {
+      "id": "7-forest",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-turtle",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-turtle",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.78
+    },
+    {
+      "id": "7-turtle",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-reef",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-reef",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.37
+    },
+    {
+      "id": "7-reef",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-swirl",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-swirl",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.27
+    },
+    {
+      "id": "7-swirl",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-stars",
+      "kind": "blank",
+      "matched": null,
+      "score": 1
+    },
+    {
+      "id": "7-stars",
+      "kind": "occluded",
+      "matched": null,
+      "score": 0.36
+    },
+    {
+      "id": "7-stars",
+      "kind": "unknown",
+      "matched": null,
+      "score": 1
+    }
+  ],
+  "pictures": [
+    {
+      "id": "6-ocean",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "6-tunnel",
+      "ok": true,
+      "attempt": 1,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "6-coral",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "6-shoal",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "6-ray",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "6-moon",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-moon",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-forest",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-turtle",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-reef",
+      "ok": true,
+      "attempt": 1,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-swirl",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    },
+    {
+      "id": "7-stars",
+      "ok": true,
+      "attempt": 0,
+      "obstructed": 0,
+      "hint": "已对准"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+.modal.wide:has(.experience) {
+  width: min(550px, calc(100vw - 24px));
+}
+.experience .directory-tabs button {
+  gap: 0;
+  white-space: nowrap;
+  padding-inline: 5px;
+}
+.experience h3 {
+  margin: 14px 0 9px;
+  font-size: 15px;
+}
+.experience h3 small {
+  font-weight: 400;
+  font-size: 12px;
+  margin-left: 10px;
+}
+.experience p {
+  margin: 12px 0;
+}
+.experience .note-line {
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+}
+.experience-trip {
+  background: var(--wash);
+  border-radius: 14px;
+  padding: 14px;
+  margin: 12px 0 5px;
+}
+.experience-trip strong,
+.feedback-filter,
+.trial-stops li,
+.experience footer button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.experience-trip strong {
+  color: var(--bronze);
+}
+.experience-trip b {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  font-weight: 570;
+}
+.experience .experience-trip p {
+  margin: 6px 0 0;
+}
+.experience-rate,
+.experience-tags {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.experience-tags {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.experience-tags button,
+.experience-rate button {
+  padding: 8px 4px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+.experience-rate button {
+  font-size: 18px;
+  flex-direction: column;
+  font-weight: 640;
+  gap: 1px;
+}
+.experience-rate small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.experience-rate button[aria-pressed='true'],
+.experience-tags button[aria-pressed='true'] {
+  border-color: var(--bronze);
+  background: var(--wash);
+  color: var(--bronze);
+}
+.experience-table {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2px;
+  text-align: center;
+  align-items: center;
+  row-gap: 9px;
+  background: var(--wash);
+  border-radius: 12px;
+  padding: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.experience-table > div {
+  display: contents;
+}
+.experience-table b {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sub);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.experience-table > :nth-child(3n + 1),
+.experience-table > div > :first-child {
+  text-align: left;
+}
+.experience .shared,
+.experience .both span {
+  font-weight: 600;
+  color: var(--bronze);
+}
+.feedback-filter {
+  justify-content: space-between;
+  margin: 12px 0;
+}
+.trial-stops {
+  padding: 0;
+  margin-bottom: 12px;
+}
+.trial-stops li {
+  justify-content: space-between;
+  background: var(--wash);
+  padding: 13px 14px;
+  border-radius: 10px;
+  margin: 8px auto;
+  flex-wrap: wrap;
+}
+.experience footer {
+  justify-content: space-between;
+}
+@media (max-width: 450px) {
+  .modal:has(.experience) .modal-body {
+    padding: 2px 14px 16px;
+  }
+  .experience .directory-tabs {
+    gap: 0;
+  }
+  .experience .directory-tabs button {
+    font-size: 12px;
+  }
+  .experience-tags {
+    gap: 4px;
+  }
+  .experience-tags button {
+    font-size: 12px;
+    padding: 8px 0;
+  }
+  .experience-rate small {
+    font-size: 11px;
+  }
+  .experience-rate button {
+    padding-inline: 0;
+  }
+  .experience-table {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .feedback-filter {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,6572 @@
+{
+  "stats": {
+    "front": {
+      "total": 96,
+      "correct": 96,
+      "wrong": 0,
+      "acceptedByTracker": 96
+    },
+    "farther": {
+      "total": 96,
+      "correct": 96,
+      "wrong": 0,
+      "acceptedByTracker": 96
+    },
+    "obliqueLeft": {
+      "total": 96,
+      "correct": 96,
+      "wrong": 0,
+      "acceptedByTracker": 96
+    },
+    "obliqueRight": {
+      "total": 96,
+      "correct": 96,
+      "wrong": 0,
+      "acceptedByTracker": 96
+    },
+    "occluded": {
+      "total": 96,
+      "falseAccepts": 0
+    },
+    "unseen": {
+      "total": 96,
+      "falseAccepts": 0
+    },
+    "alternate": {
+      "total": 96,
+      "falseAccepts": 0
+    }
+  },
+  "results": [
+    {
+      "id": "0-s0",
+      "shop": "麦羽面包",
+      "test": "front",
+      "offset": 0,
+      "matched": "麦羽面包",
+      "score": 0.9794,
+      "shape": 0.9703,
+      "glyph": 0.8569,
+      "passed": true
+    },
+    {
+      "id": "0-s0",
+      "shop": "麦羽面包",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "麦羽面包",
+      "score": 0.9762,
+      "shape": 0.9672,
+      "glyph": 0.8573,
+      "passed": true
+    },
+    {
+      "id": "0-s0",
+      "shop": "麦羽面包",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "麦羽面包",
+      "score": 0.9788,
+      "shape": 0.9694,
+      "glyph": 0.858,
+      "passed": true
+    },
+    {
+      "id": "0-s0",
+      "shop": "麦羽面包",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "麦羽面包",
+      "score": 0.978,
+      "shape": 0.9701,
+      "glyph": 0.8563,
+      "passed": true
+    },
+    {
+      "id": "0-s1",
+      "shop": "果泡岛",
+      "test": "front",
+      "offset": 0,
+      "matched": "果泡岛",
+      "score": 0.9946,
+      "shape": 0.9681,
+      "glyph": 0.8199,
+      "passed": true
+    },
+    {
+      "id": "0-s1",
+      "shop": "果泡岛",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "果泡岛",
+      "score": 0.9949,
+      "shape": 0.9546,
+      "glyph": 0.956,
+      "passed": true
+    },
+    {
+      "id": "0-s1",
+      "shop": "果泡岛",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "果泡岛",
+      "score": 0.9947,
+      "shape": 0.9597,
+      "glyph": 0.9606,
+      "passed": true
+    },
+    {
+      "id": "0-s1",
+      "shop": "果泡岛",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "果泡岛",
+      "score": 0.9948,
+      "shape": 0.9608,
+      "glyph": 0.8141,
+      "passed": true
+    },
+    {
+      "id": "0-s2",
+      "shop": "绒沫烘焙",
+      "test": "front",
+      "offset": 0,
+      "matched": "绒沫烘焙",
+      "score": 0.9914,
+      "shape": 0.9602,
+      "glyph": 0.9181,
+      "passed": true
+    },
+    {
+      "id": "0-s2",
+      "shop": "绒沫烘焙",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "绒沫烘焙",
+      "score": 0.9915,
+      "shape": 0.9555,
+      "glyph": 0.9135,
+      "passed": true
+    },
+    {
+      "id": "0-s2",
+      "shop": "绒沫烘焙",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "绒沫烘焙",
+      "score": 0.9908,
+      "shape": 0.9581,
+      "glyph": 0.9172,
+      "passed": true
+    },
+    {
+      "id": "0-s2",
+      "shop": "绒沫烘焙",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "绒沫烘焙",
+      "score": 0.9919,
+      "shape": 0.9572,
+      "glyph": 0.9161,
+      "passed": true
+    },
+    {
+      "id": "0-s3",
+      "shop": "茶屿七号",
+      "test": "front",
+      "offset": 0,
+      "matched": "茶屿七号",
+      "score": 0.9779,
+      "shape": 0.9397,
+      "glyph": 0.9544,
+      "passed": true
+    },
+    {
+      "id": "0-s3",
+      "shop": "茶屿七号",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "茶屿七号",
+      "score": 0.9793,
+      "shape": 0.9331,
+      "glyph": 0.9502,
+      "passed": true
+    },
+    {
+      "id": "0-s3",
+      "shop": "茶屿七号",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "茶屿七号",
+      "score": 0.9796,
+      "shape": 0.9384,
+      "glyph": 0.9544,
+      "passed": true
+    },
+    {
+      "id": "0-s3",
+      "shop": "茶屿七号",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "茶屿七号",
+      "score": 0.9795,
+      "shape": 0.9326,
+      "glyph": 0.9504,
+      "passed": true
+    },
+    {
+      "id": "0-s4",
+      "shop": "半勺云面",
+      "test": "front",
+      "offset": 0,
+      "matched": "半勺云面",
+      "score": 0.9874,
+      "shape": 0.9497,
+      "glyph": 0.9538,
+      "passed": true
+    },
+    {
+      "id": "0-s4",
+      "shop": "半勺云面",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "半勺云面",
+      "score": 0.9887,
+      "shape": 0.9444,
+      "glyph": 0.949,
+      "passed": true
+    },
+    {
+      "id": "0-s4",
+      "shop": "半勺云面",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "半勺云面",
+      "score": 0.9889,
+      "shape": 0.948,
+      "glyph": 0.9524,
+      "passed": true
+    },
+    {
+      "id": "0-s4",
+      "shop": "半勺云面",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "半勺云面",
+      "score": 0.9883,
+      "shape": 0.9457,
+      "glyph": 0.9506,
+      "passed": true
+    },
+    {
+      "id": "0-s5",
+      "shop": "拾刻小铺",
+      "test": "front",
+      "offset": 0,
+      "matched": "拾刻小铺",
+      "score": 0.9724,
+      "shape": 0.9358,
+      "glyph": 0.9463,
+      "passed": true
+    },
+    {
+      "id": "0-s5",
+      "shop": "拾刻小铺",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "拾刻小铺",
+      "score": 0.9764,
+      "shape": 0.9343,
+      "glyph": 0.9451,
+      "passed": true
+    },
+    {
+      "id": "0-s5",
+      "shop": "拾刻小铺",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "拾刻小铺",
+      "score": 0.9764,
+      "shape": 0.9416,
+      "glyph": 0.9501,
+      "passed": true
+    },
+    {
+      "id": "0-s5",
+      "shop": "拾刻小铺",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "拾刻小铺",
+      "score": 0.9756,
+      "shape": 0.9312,
+      "glyph": 0.9457,
+      "passed": true
+    },
+    {
+      "id": "0-s6",
+      "shop": "酥灯小铺",
+      "test": "front",
+      "offset": 0,
+      "matched": "酥灯小铺",
+      "score": 0.9806,
+      "shape": 0.964,
+      "glyph": 0.9495,
+      "passed": true
+    },
+    {
+      "id": "0-s6",
+      "shop": "酥灯小铺",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "酥灯小铺",
+      "score": 0.982,
+      "shape": 0.9586,
+      "glyph": 0.9449,
+      "passed": true
+    },
+    {
+      "id": "0-s6",
+      "shop": "酥灯小铺",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "酥灯小铺",
+      "score": 0.9815,
+      "shape": 0.9621,
+      "glyph": 0.9478,
+      "passed": true
+    },
+    {
+      "id": "0-s6",
+      "shop": "酥灯小铺",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "酥灯小铺",
+      "score": 0.9823,
+      "shape": 0.9615,
+      "glyph": 0.9476,
+      "passed": true
+    },
+    {
+      "id": "0-s7",
+      "shop": "花雾信箱",
+      "test": "front",
+      "offset": 0,
+      "matched": "花雾信箱",
+      "score": 0.9761,
+      "shape": 0.9293,
+      "glyph": 0.8218,
+      "passed": true
+    },
+    {
+      "id": "0-s7",
+      "shop": "花雾信箱",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "花雾信箱",
+      "score": 0.9797,
+      "shape": 0.9188,
+      "glyph": 0.8153,
+      "passed": true
+    },
+    {
+      "id": "0-s7",
+      "shop": "花雾信箱",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "花雾信箱",
+      "score": 0.9783,
+      "shape": 0.9259,
+      "glyph": 0.8191,
+      "passed": true
+    },
+    {
+      "id": "0-s7",
+      "shop": "花雾信箱",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "花雾信箱",
+      "score": 0.9783,
+      "shape": 0.93,
+      "glyph": 0.822,
+      "passed": true
+    },
+    {
+      "id": "0-s8",
+      "shop": "丰柚超市",
+      "test": "front",
+      "offset": 0,
+      "matched": "丰柚超市",
+      "score": 0.9893,
+      "shape": 0.9547,
+      "glyph": 0.8423,
+      "passed": true
+    },
+    {
+      "id": "0-s8",
+      "shop": "丰柚超市",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "丰柚超市",
+      "score": 0.9867,
+      "shape": 0.9459,
+      "glyph": 0.9556,
+      "passed": true
+    },
+    {
+      "id": "0-s8",
+      "shop": "丰柚超市",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "丰柚超市",
+      "score": 0.9878,
+      "shape": 0.9502,
+      "glyph": 0.9577,
+      "passed": true
+    },
+    {
+      "id": "0-s8",
+      "shop": "丰柚超市",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "丰柚超市",
+      "score": 0.9884,
+      "shape": 0.9497,
+      "glyph": 0.8403,
+      "passed": true
+    },
+    {
+      "id": "0-s9",
+      "shop": "琥盏茶社",
+      "test": "front",
+      "offset": 0,
+      "matched": "琥盏茶社",
+      "score": 0.9907,
+      "shape": 0.9454,
+      "glyph": 0.9436,
+      "passed": true
+    },
+    {
+      "id": "0-s9",
+      "shop": "琥盏茶社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "琥盏茶社",
+      "score": 0.9911,
+      "shape": 0.939,
+      "glyph": 0.942,
+      "passed": true
+    },
+    {
+      "id": "0-s9",
+      "shop": "琥盏茶社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "琥盏茶社",
+      "score": 0.991,
+      "shape": 0.9444,
+      "glyph": 0.9428,
+      "passed": true
+    },
+    {
+      "id": "0-s9",
+      "shop": "琥盏茶社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "琥盏茶社",
+      "score": 0.9902,
+      "shape": 0.9448,
+      "glyph": 0.9428,
+      "passed": true
+    },
+    {
+      "id": "0-s10",
+      "shop": "地铁服务台",
+      "test": "front",
+      "offset": 0,
+      "matched": "地铁服务台",
+      "score": 0.9965,
+      "shape": 0.9489,
+      "glyph": 0.8667,
+      "passed": true
+    },
+    {
+      "id": "0-s10",
+      "shop": "地铁服务台",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "地铁服务台",
+      "score": 0.9971,
+      "shape": 0.9387,
+      "glyph": 0.9488,
+      "passed": true
+    },
+    {
+      "id": "0-s10",
+      "shop": "地铁服务台",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "地铁服务台",
+      "score": 0.9971,
+      "shape": 0.9478,
+      "glyph": 0.9522,
+      "passed": true
+    },
+    {
+      "id": "0-s10",
+      "shop": "地铁服务台",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "地铁服务台",
+      "score": 0.9972,
+      "shape": 0.946,
+      "glyph": 0.9541,
+      "passed": true
+    },
+    {
+      "id": "0-s11",
+      "shop": "葵格百货",
+      "test": "front",
+      "offset": 0,
+      "matched": "葵格百货",
+      "score": 0.983,
+      "shape": 0.9536,
+      "glyph": 0.8311,
+      "passed": true
+    },
+    {
+      "id": "0-s11",
+      "shop": "葵格百货",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "葵格百货",
+      "score": 0.9848,
+      "shape": 0.9501,
+      "glyph": 0.955,
+      "passed": true
+    },
+    {
+      "id": "0-s11",
+      "shop": "葵格百货",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "葵格百货",
+      "score": 0.984,
+      "shape": 0.9522,
+      "glyph": 0.8236,
+      "passed": true
+    },
+    {
+      "id": "0-s11",
+      "shop": "葵格百货",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "葵格百货",
+      "score": 0.984,
+      "shape": 0.9506,
+      "glyph": 0.8233,
+      "passed": true
+    },
+    {
+      "id": "0-s12",
+      "shop": "糖绵朵",
+      "test": "front",
+      "offset": 0,
+      "matched": "糖绵朵",
+      "score": 0.9947,
+      "shape": 0.9647,
+      "glyph": 0.8426,
+      "passed": true
+    },
+    {
+      "id": "0-s12",
+      "shop": "糖绵朵",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "糖绵朵",
+      "score": 0.9949,
+      "shape": 0.9599,
+      "glyph": 0.951,
+      "passed": true
+    },
+    {
+      "id": "0-s12",
+      "shop": "糖绵朵",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "糖绵朵",
+      "score": 0.995,
+      "shape": 0.9606,
+      "glyph": 0.9543,
+      "passed": true
+    },
+    {
+      "id": "0-s12",
+      "shop": "糖绵朵",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "糖绵朵",
+      "score": 0.9948,
+      "shape": 0.9634,
+      "glyph": 0.9565,
+      "passed": true
+    },
+    {
+      "id": "0-s13",
+      "shop": "脆松糕点",
+      "test": "front",
+      "offset": 0,
+      "matched": "脆松糕点",
+      "score": 0.9589,
+      "shape": 0.9667,
+      "glyph": 0.9243,
+      "passed": true
+    },
+    {
+      "id": "0-s13",
+      "shop": "脆松糕点",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "脆松糕点",
+      "score": 0.9578,
+      "shape": 0.9658,
+      "glyph": 0.921,
+      "passed": true
+    },
+    {
+      "id": "0-s13",
+      "shop": "脆松糕点",
+      "test": "obliqueLeft",
+      "offset": 3.12,
+      "matched": "脆松糕点",
+      "score": 0.9609,
+      "shape": 0.964,
+      "glyph": 0.9206,
+      "passed": true
+    },
+    {
+      "id": "0-s13",
+      "shop": "脆松糕点",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "脆松糕点",
+      "score": 0.9577,
+      "shape": 0.9594,
+      "glyph": 0.9154,
+      "passed": true
+    },
+    {
+      "id": "0-s14",
+      "shop": "小鱼蒸坊",
+      "test": "front",
+      "offset": 0,
+      "matched": "小鱼蒸坊",
+      "score": 0.9755,
+      "shape": 0.9567,
+      "glyph": 0.9506,
+      "passed": true
+    },
+    {
+      "id": "0-s14",
+      "shop": "小鱼蒸坊",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "小鱼蒸坊",
+      "score": 0.9746,
+      "shape": 0.9538,
+      "glyph": 0.9471,
+      "passed": true
+    },
+    {
+      "id": "0-s14",
+      "shop": "小鱼蒸坊",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "小鱼蒸坊",
+      "score": 0.9761,
+      "shape": 0.9499,
+      "glyph": 0.9449,
+      "passed": true
+    },
+    {
+      "id": "0-s14",
+      "shop": "小鱼蒸坊",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "小鱼蒸坊",
+      "score": 0.9754,
+      "shape": 0.9569,
+      "glyph": 0.9489,
+      "passed": true
+    },
+    {
+      "id": "0-s15",
+      "shop": "蕉雨果饮",
+      "test": "front",
+      "offset": 0,
+      "matched": "蕉雨果饮",
+      "score": 0.9907,
+      "shape": 0.9691,
+      "glyph": 0.8229,
+      "passed": true
+    },
+    {
+      "id": "0-s15",
+      "shop": "蕉雨果饮",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "蕉雨果饮",
+      "score": 0.9905,
+      "shape": 0.9674,
+      "glyph": 0.9602,
+      "passed": true
+    },
+    {
+      "id": "0-s15",
+      "shop": "蕉雨果饮",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "蕉雨果饮",
+      "score": 0.9901,
+      "shape": 0.9683,
+      "glyph": 0.9611,
+      "passed": true
+    },
+    {
+      "id": "0-s15",
+      "shop": "蕉雨果饮",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "蕉雨果饮",
+      "score": 0.9904,
+      "shape": 0.9657,
+      "glyph": 0.8179,
+      "passed": true
+    },
+    {
+      "id": "1-s0",
+      "shop": "柔汐运动",
+      "test": "front",
+      "offset": 0,
+      "matched": "柔汐运动",
+      "score": 0.964,
+      "shape": 0.9582,
+      "glyph": 0.9575,
+      "passed": true
+    },
+    {
+      "id": "1-s0",
+      "shop": "柔汐运动",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "柔汐运动",
+      "score": 0.9651,
+      "shape": 0.9528,
+      "glyph": 0.9541,
+      "passed": true
+    },
+    {
+      "id": "1-s0",
+      "shop": "柔汐运动",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "柔汐运动",
+      "score": 0.965,
+      "shape": 0.9546,
+      "glyph": 0.9573,
+      "passed": true
+    },
+    {
+      "id": "1-s0",
+      "shop": "柔汐运动",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "柔汐运动",
+      "score": 0.9646,
+      "shape": 0.9563,
+      "glyph": 0.9578,
+      "passed": true
+    },
+    {
+      "id": "1-s1",
+      "shop": "棱舟数码",
+      "test": "front",
+      "offset": 0,
+      "matched": "棱舟数码",
+      "score": 0.9919,
+      "shape": 0.966,
+      "glyph": 0.9443,
+      "passed": true
+    },
+    {
+      "id": "1-s1",
+      "shop": "棱舟数码",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "棱舟数码",
+      "score": 0.99,
+      "shape": 0.9614,
+      "glyph": 0.9424,
+      "passed": true
+    },
+    {
+      "id": "1-s1",
+      "shop": "棱舟数码",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "棱舟数码",
+      "score": 0.9902,
+      "shape": 0.964,
+      "glyph": 0.9446,
+      "passed": true
+    },
+    {
+      "id": "1-s1",
+      "shop": "棱舟数码",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "棱舟数码",
+      "score": 0.9907,
+      "shape": 0.9623,
+      "glyph": 0.9458,
+      "passed": true
+    },
+    {
+      "id": "1-s2",
+      "shop": "绯芒美妆",
+      "test": "front",
+      "offset": 0,
+      "matched": "绯芒美妆",
+      "score": 0.9579,
+      "shape": 0.8495,
+      "glyph": 0.8923,
+      "passed": true
+    },
+    {
+      "id": "1-s2",
+      "shop": "绯芒美妆",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "绯芒美妆",
+      "score": 0.9591,
+      "shape": 0.85,
+      "glyph": 0.8878,
+      "passed": true
+    },
+    {
+      "id": "1-s2",
+      "shop": "绯芒美妆",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "绯芒美妆",
+      "score": 0.9575,
+      "shape": 0.8549,
+      "glyph": 0.8904,
+      "passed": true
+    },
+    {
+      "id": "1-s2",
+      "shop": "绯芒美妆",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "绯芒美妆",
+      "score": 0.9533,
+      "shape": 0.8483,
+      "glyph": 0.8942,
+      "passed": true
+    },
+    {
+      "id": "1-s3",
+      "shop": "雾铃咖啡",
+      "test": "front",
+      "offset": 0,
+      "matched": "雾铃咖啡",
+      "score": 0.9837,
+      "shape": 0.9575,
+      "glyph": 0.9189,
+      "passed": true
+    },
+    {
+      "id": "1-s3",
+      "shop": "雾铃咖啡",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "雾铃咖啡",
+      "score": 0.9836,
+      "shape": 0.9553,
+      "glyph": 0.9118,
+      "passed": true
+    },
+    {
+      "id": "1-s3",
+      "shop": "雾铃咖啡",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "雾铃咖啡",
+      "score": 0.9836,
+      "shape": 0.9591,
+      "glyph": 0.9163,
+      "passed": true
+    },
+    {
+      "id": "1-s3",
+      "shop": "雾铃咖啡",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "雾铃咖啡",
+      "score": 0.9818,
+      "shape": 0.9531,
+      "glyph": 0.9096,
+      "passed": true
+    },
+    {
+      "id": "1-s4",
+      "shop": "积木小行星",
+      "test": "front",
+      "offset": 0,
+      "matched": "积木小行星",
+      "score": 0.9918,
+      "shape": 0.9423,
+      "glyph": 0.8439,
+      "passed": true
+    },
+    {
+      "id": "1-s4",
+      "shop": "积木小行星",
+      "test": "farther",
+      "offset": 2.22,
+      "matched": "积木小行星",
+      "score": 0.992,
+      "shape": 0.9365,
+      "glyph": 0.9493,
+      "passed": true
+    },
+    {
+      "id": "1-s4",
+      "shop": "积木小行星",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "积木小行星",
+      "score": 0.9924,
+      "shape": 0.9382,
+      "glyph": 0.9499,
+      "passed": true
+    },
+    {
+      "id": "1-s4",
+      "shop": "积木小行星",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "积木小行星",
+      "score": 0.9924,
+      "shape": 0.9374,
+      "glyph": 0.8346,
+      "passed": true
+    },
+    {
+      "id": "1-s5",
+      "shop": "攀云社",
+      "test": "front",
+      "offset": 0,
+      "matched": "攀云社",
+      "score": 0.9952,
+      "shape": 0.9232,
+      "glyph": 0.9292,
+      "passed": true
+    },
+    {
+      "id": "1-s5",
+      "shop": "攀云社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "攀云社",
+      "score": 0.9958,
+      "shape": 0.9198,
+      "glyph": 0.9245,
+      "passed": true
+    },
+    {
+      "id": "1-s5",
+      "shop": "攀云社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "攀云社",
+      "score": 0.9959,
+      "shape": 0.9261,
+      "glyph": 0.9299,
+      "passed": true
+    },
+    {
+      "id": "1-s5",
+      "shop": "攀云社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "攀云社",
+      "score": 0.9959,
+      "shape": 0.9244,
+      "glyph": 0.9268,
+      "passed": true
+    },
+    {
+      "id": "1-s6",
+      "shop": "弧鲸展厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "弧鲸展厅",
+      "score": 0.9862,
+      "shape": 0.9448,
+      "glyph": 0.9432,
+      "passed": true
+    },
+    {
+      "id": "1-s6",
+      "shop": "弧鲸展厅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "弧鲸展厅",
+      "score": 0.9859,
+      "shape": 0.9405,
+      "glyph": 0.9385,
+      "passed": true
+    },
+    {
+      "id": "1-s6",
+      "shop": "弧鲸展厅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "弧鲸展厅",
+      "score": 0.9859,
+      "shape": 0.9436,
+      "glyph": 0.9431,
+      "passed": true
+    },
+    {
+      "id": "1-s6",
+      "shop": "弧鲸展厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "弧鲸展厅",
+      "score": 0.986,
+      "shape": 0.9433,
+      "glyph": 0.9422,
+      "passed": true
+    },
+    {
+      "id": "1-s7",
+      "shop": "光粒科技",
+      "test": "front",
+      "offset": 0,
+      "matched": "光粒科技",
+      "score": 0.9833,
+      "shape": 0.9523,
+      "glyph": 0.9471,
+      "passed": true
+    },
+    {
+      "id": "1-s7",
+      "shop": "光粒科技",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "光粒科技",
+      "score": 0.9851,
+      "shape": 0.9487,
+      "glyph": 0.9415,
+      "passed": true
+    },
+    {
+      "id": "1-s7",
+      "shop": "光粒科技",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "光粒科技",
+      "score": 0.9851,
+      "shape": 0.9548,
+      "glyph": 0.9476,
+      "passed": true
+    },
+    {
+      "id": "1-s7",
+      "shop": "光粒科技",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "光粒科技",
+      "score": 0.986,
+      "shape": 0.9526,
+      "glyph": 0.9467,
+      "passed": true
+    },
+    {
+      "id": "1-s8",
+      "shop": "琥盏茶社",
+      "test": "front",
+      "offset": 0,
+      "matched": "琥盏茶社",
+      "score": 0.9907,
+      "shape": 0.9403,
+      "glyph": 0.9412,
+      "passed": true
+    },
+    {
+      "id": "1-s8",
+      "shop": "琥盏茶社",
+      "test": "farther",
+      "offset": 2.21,
+      "matched": "琥盏茶社",
+      "score": 0.9909,
+      "shape": 0.9362,
+      "glyph": 0.9386,
+      "passed": true
+    },
+    {
+      "id": "1-s8",
+      "shop": "琥盏茶社",
+      "test": "obliqueLeft",
+      "offset": 2.73,
+      "matched": "琥盏茶社",
+      "score": 0.9913,
+      "shape": 0.9401,
+      "glyph": 0.9421,
+      "passed": true
+    },
+    {
+      "id": "1-s8",
+      "shop": "琥盏茶社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "琥盏茶社",
+      "score": 0.9902,
+      "shape": 0.9429,
+      "glyph": 0.942,
+      "passed": true
+    },
+    {
+      "id": "1-s9",
+      "shop": "琉月饰品",
+      "test": "front",
+      "offset": 0,
+      "matched": "琉月饰品",
+      "score": 0.9823,
+      "shape": 0.8828,
+      "glyph": 0.8856,
+      "passed": true
+    },
+    {
+      "id": "1-s9",
+      "shop": "琉月饰品",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "琉月饰品",
+      "score": 0.9831,
+      "shape": 0.8871,
+      "glyph": 0.8765,
+      "passed": true
+    },
+    {
+      "id": "1-s9",
+      "shop": "琉月饰品",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "琉月饰品",
+      "score": 0.9836,
+      "shape": 0.8827,
+      "glyph": 0.8824,
+      "passed": true
+    },
+    {
+      "id": "1-s9",
+      "shop": "琉月饰品",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "琉月饰品",
+      "score": 0.9833,
+      "shape": 0.8922,
+      "glyph": 0.8823,
+      "passed": true
+    },
+    {
+      "id": "1-s10",
+      "shop": "绒沫烘焙",
+      "test": "front",
+      "offset": 0,
+      "matched": "绒沫烘焙",
+      "score": 0.991,
+      "shape": 0.9532,
+      "glyph": 0.9126,
+      "passed": true
+    },
+    {
+      "id": "1-s10",
+      "shop": "绒沫烘焙",
+      "test": "farther",
+      "offset": 1.74,
+      "matched": "绒沫烘焙",
+      "score": 0.9915,
+      "shape": 0.9475,
+      "glyph": 0.9085,
+      "passed": true
+    },
+    {
+      "id": "1-s10",
+      "shop": "绒沫烘焙",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "绒沫烘焙",
+      "score": 0.9914,
+      "shape": 0.953,
+      "glyph": 0.914,
+      "passed": true
+    },
+    {
+      "id": "1-s10",
+      "shop": "绒沫烘焙",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "绒沫烘焙",
+      "score": 0.9918,
+      "shape": 0.9569,
+      "glyph": 0.9167,
+      "passed": true
+    },
+    {
+      "id": "1-s11",
+      "shop": "蓝枝饮所",
+      "test": "front",
+      "offset": 0,
+      "matched": "蓝枝饮所",
+      "score": 0.9817,
+      "shape": 0.9617,
+      "glyph": 0.9307,
+      "passed": true
+    },
+    {
+      "id": "1-s11",
+      "shop": "蓝枝饮所",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "蓝枝饮所",
+      "score": 0.9845,
+      "shape": 0.9575,
+      "glyph": 0.927,
+      "passed": true
+    },
+    {
+      "id": "1-s11",
+      "shop": "蓝枝饮所",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "蓝枝饮所",
+      "score": 0.9837,
+      "shape": 0.9561,
+      "glyph": 0.9267,
+      "passed": true
+    },
+    {
+      "id": "1-s11",
+      "shop": "蓝枝饮所",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "蓝枝饮所",
+      "score": 0.9846,
+      "shape": 0.9569,
+      "glyph": 0.833,
+      "passed": true
+    },
+    {
+      "id": "1-s12",
+      "shop": "昼晷工坊",
+      "test": "front",
+      "offset": 0,
+      "matched": "昼晷工坊",
+      "score": 0.9525,
+      "shape": 0.8618,
+      "glyph": 0.9089,
+      "passed": true
+    },
+    {
+      "id": "1-s12",
+      "shop": "昼晷工坊",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "昼晷工坊",
+      "score": 0.9494,
+      "shape": 0.8574,
+      "glyph": 0.9036,
+      "passed": true
+    },
+    {
+      "id": "1-s12",
+      "shop": "昼晷工坊",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "昼晷工坊",
+      "score": 0.9521,
+      "shape": 0.868,
+      "glyph": 0.909,
+      "passed": true
+    },
+    {
+      "id": "1-s12",
+      "shop": "昼晷工坊",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "昼晷工坊",
+      "score": 0.9511,
+      "shape": 0.8729,
+      "glyph": 0.912,
+      "passed": true
+    },
+    {
+      "id": "1-s13",
+      "shop": "榛谷茶点",
+      "test": "front",
+      "offset": 0,
+      "matched": "榛谷茶点",
+      "score": 0.9724,
+      "shape": 0.9407,
+      "glyph": 0.9474,
+      "passed": true
+    },
+    {
+      "id": "1-s13",
+      "shop": "榛谷茶点",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "榛谷茶点",
+      "score": 0.9725,
+      "shape": 0.9399,
+      "glyph": 0.9482,
+      "passed": true
+    },
+    {
+      "id": "1-s13",
+      "shop": "榛谷茶点",
+      "test": "obliqueLeft",
+      "offset": 3.12,
+      "matched": "榛谷茶点",
+      "score": 0.9739,
+      "shape": 0.9344,
+      "glyph": 0.9481,
+      "passed": true
+    },
+    {
+      "id": "1-s13",
+      "shop": "榛谷茶点",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "榛谷茶点",
+      "score": 0.9736,
+      "shape": 0.9371,
+      "glyph": 0.9465,
+      "passed": true
+    },
+    {
+      "id": "1-s14",
+      "shop": "波影镜社",
+      "test": "front",
+      "offset": 0,
+      "matched": "波影镜社",
+      "score": 0.9753,
+      "shape": 0.9183,
+      "glyph": 0.9376,
+      "passed": true
+    },
+    {
+      "id": "1-s14",
+      "shop": "波影镜社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "波影镜社",
+      "score": 0.9747,
+      "shape": 0.9145,
+      "glyph": 0.9316,
+      "passed": true
+    },
+    {
+      "id": "1-s14",
+      "shop": "波影镜社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "波影镜社",
+      "score": 0.9742,
+      "shape": 0.9175,
+      "glyph": 0.9334,
+      "passed": true
+    },
+    {
+      "id": "1-s14",
+      "shop": "波影镜社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "波影镜社",
+      "score": 0.9748,
+      "shape": 0.9199,
+      "glyph": 0.9343,
+      "passed": true
+    },
+    {
+      "id": "1-s15",
+      "shop": "墨桃文具",
+      "test": "front",
+      "offset": 0,
+      "matched": "墨桃文具",
+      "score": 0.986,
+      "shape": 0.9489,
+      "glyph": 0.9429,
+      "passed": true
+    },
+    {
+      "id": "1-s15",
+      "shop": "墨桃文具",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "墨桃文具",
+      "score": 0.9888,
+      "shape": 0.9429,
+      "glyph": 0.9361,
+      "passed": true
+    },
+    {
+      "id": "1-s15",
+      "shop": "墨桃文具",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "墨桃文具",
+      "score": 0.9879,
+      "shape": 0.9468,
+      "glyph": 0.9392,
+      "passed": true
+    },
+    {
+      "id": "1-s15",
+      "shop": "墨桃文具",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "墨桃文具",
+      "score": 0.9876,
+      "shape": 0.9486,
+      "glyph": 0.943,
+      "passed": true
+    },
+    {
+      "id": "2-s0",
+      "shop": "岚纬衣橱",
+      "test": "front",
+      "offset": 0,
+      "matched": "岚纬衣橱",
+      "score": 0.9705,
+      "shape": 0.8767,
+      "glyph": 0.9052,
+      "passed": true
+    },
+    {
+      "id": "2-s0",
+      "shop": "岚纬衣橱",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "岚纬衣橱",
+      "score": 0.9708,
+      "shape": 0.8775,
+      "glyph": 0.8969,
+      "passed": true
+    },
+    {
+      "id": "2-s0",
+      "shop": "岚纬衣橱",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "岚纬衣橱",
+      "score": 0.9696,
+      "shape": 0.8789,
+      "glyph": 0.9023,
+      "passed": true
+    },
+    {
+      "id": "2-s0",
+      "shop": "岚纬衣橱",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "岚纬衣橱",
+      "score": 0.9703,
+      "shape": 0.8817,
+      "glyph": 0.9019,
+      "passed": true
+    },
+    {
+      "id": "2-s1",
+      "shop": "柔芦织造",
+      "test": "front",
+      "offset": 0,
+      "matched": "柔芦织造",
+      "score": 0.9733,
+      "shape": 0.9368,
+      "glyph": 0.9345,
+      "passed": true
+    },
+    {
+      "id": "2-s1",
+      "shop": "柔芦织造",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "柔芦织造",
+      "score": 0.9752,
+      "shape": 0.9253,
+      "glyph": 0.931,
+      "passed": true
+    },
+    {
+      "id": "2-s1",
+      "shop": "柔芦织造",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "柔芦织造",
+      "score": 0.976,
+      "shape": 0.9327,
+      "glyph": 0.9348,
+      "passed": true
+    },
+    {
+      "id": "2-s1",
+      "shop": "柔芦织造",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "柔芦织造",
+      "score": 0.9759,
+      "shape": 0.9267,
+      "glyph": 0.9338,
+      "passed": true
+    },
+    {
+      "id": "2-s2",
+      "shop": "四格半",
+      "test": "front",
+      "offset": 0,
+      "matched": "四格半",
+      "score": 0.9906,
+      "shape": 0.9563,
+      "glyph": 0.9578,
+      "passed": true
+    },
+    {
+      "id": "2-s2",
+      "shop": "四格半",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "四格半",
+      "score": 0.9925,
+      "shape": 0.9521,
+      "glyph": 0.954,
+      "passed": true
+    },
+    {
+      "id": "2-s2",
+      "shop": "四格半",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "四格半",
+      "score": 0.9915,
+      "shape": 0.9546,
+      "glyph": 0.9525,
+      "passed": true
+    },
+    {
+      "id": "2-s2",
+      "shop": "四格半",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "四格半",
+      "score": 0.9923,
+      "shape": 0.9526,
+      "glyph": 0.9535,
+      "passed": true
+    },
+    {
+      "id": "2-s3",
+      "shop": "棉凫羽衣",
+      "test": "front",
+      "offset": 0,
+      "matched": "棉凫羽衣",
+      "score": 0.9747,
+      "shape": 0.9295,
+      "glyph": 0.9425,
+      "passed": true
+    },
+    {
+      "id": "2-s3",
+      "shop": "棉凫羽衣",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "棉凫羽衣",
+      "score": 0.9757,
+      "shape": 0.9242,
+      "glyph": 0.9451,
+      "passed": true
+    },
+    {
+      "id": "2-s3",
+      "shop": "棉凫羽衣",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "棉凫羽衣",
+      "score": 0.9748,
+      "shape": 0.9295,
+      "glyph": 0.948,
+      "passed": true
+    },
+    {
+      "id": "2-s3",
+      "shop": "棉凫羽衣",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "棉凫羽衣",
+      "score": 0.9762,
+      "shape": 0.9215,
+      "glyph": 0.9426,
+      "passed": true
+    },
+    {
+      "id": "2-s4",
+      "shop": "垂线档案",
+      "test": "front",
+      "offset": 0,
+      "matched": "垂线档案",
+      "score": 0.9826,
+      "shape": 0.9322,
+      "glyph": 0.9354,
+      "passed": true
+    },
+    {
+      "id": "2-s4",
+      "shop": "垂线档案",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "垂线档案",
+      "score": 0.9817,
+      "shape": 0.9309,
+      "glyph": 0.9361,
+      "passed": true
+    },
+    {
+      "id": "2-s4",
+      "shop": "垂线档案",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "垂线档案",
+      "score": 0.9818,
+      "shape": 0.9322,
+      "glyph": 0.9366,
+      "passed": true
+    },
+    {
+      "id": "2-s4",
+      "shop": "垂线档案",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "垂线档案",
+      "score": 0.9814,
+      "shape": 0.9261,
+      "glyph": 0.9311,
+      "passed": true
+    },
+    {
+      "id": "2-s5",
+      "shop": "织汀社",
+      "test": "front",
+      "offset": 0,
+      "matched": "织汀社",
+      "score": 0.993,
+      "shape": 0.9521,
+      "glyph": 0.9598,
+      "passed": true
+    },
+    {
+      "id": "2-s5",
+      "shop": "织汀社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "织汀社",
+      "score": 0.995,
+      "shape": 0.9504,
+      "glyph": 0.9594,
+      "passed": true
+    },
+    {
+      "id": "2-s5",
+      "shop": "织汀社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "织汀社",
+      "score": 0.9941,
+      "shape": 0.9528,
+      "glyph": 0.9602,
+      "passed": true
+    },
+    {
+      "id": "2-s5",
+      "shop": "织汀社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "织汀社",
+      "score": 0.9939,
+      "shape": 0.9486,
+      "glyph": 0.9623,
+      "passed": true
+    },
+    {
+      "id": "2-s6",
+      "shop": "折鲸书局",
+      "test": "front",
+      "offset": 0,
+      "matched": "折鲸书局",
+      "score": 0.9741,
+      "shape": 0.943,
+      "glyph": 0.9468,
+      "passed": true
+    },
+    {
+      "id": "2-s6",
+      "shop": "折鲸书局",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "折鲸书局",
+      "score": 0.9713,
+      "shape": 0.9379,
+      "glyph": 0.9425,
+      "passed": true
+    },
+    {
+      "id": "2-s6",
+      "shop": "折鲸书局",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "折鲸书局",
+      "score": 0.9728,
+      "shape": 0.9409,
+      "glyph": 0.946,
+      "passed": true
+    },
+    {
+      "id": "2-s6",
+      "shop": "折鲸书局",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "折鲸书局",
+      "score": 0.9728,
+      "shape": 0.9396,
+      "glyph": 0.9443,
+      "passed": true
+    },
+    {
+      "id": "2-s7",
+      "shop": "拾露香室",
+      "test": "front",
+      "offset": 0,
+      "matched": "拾露香室",
+      "score": 0.9774,
+      "shape": 0.9222,
+      "glyph": 0.7998,
+      "passed": true
+    },
+    {
+      "id": "2-s7",
+      "shop": "拾露香室",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "拾露香室",
+      "score": 0.9768,
+      "shape": 0.9138,
+      "glyph": 0.7922,
+      "passed": true
+    },
+    {
+      "id": "2-s7",
+      "shop": "拾露香室",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "拾露香室",
+      "score": 0.9792,
+      "shape": 0.9234,
+      "glyph": 0.7984,
+      "passed": true
+    },
+    {
+      "id": "2-s7",
+      "shop": "拾露香室",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "拾露香室",
+      "score": 0.9799,
+      "shape": 0.9255,
+      "glyph": 0.8026,
+      "passed": true
+    },
+    {
+      "id": "2-s8",
+      "shop": "镜梢工坊",
+      "test": "front",
+      "offset": 0,
+      "matched": "镜梢工坊",
+      "score": 0.9886,
+      "shape": 0.9196,
+      "glyph": 0.8803,
+      "passed": true
+    },
+    {
+      "id": "2-s8",
+      "shop": "镜梢工坊",
+      "test": "farther",
+      "offset": 2.21,
+      "matched": "镜梢工坊",
+      "score": 0.9899,
+      "shape": 0.9175,
+      "glyph": 0.9398,
+      "passed": true
+    },
+    {
+      "id": "2-s8",
+      "shop": "镜梢工坊",
+      "test": "obliqueLeft",
+      "offset": 2.73,
+      "matched": "镜梢工坊",
+      "score": 0.9897,
+      "shape": 0.9203,
+      "glyph": 0.942,
+      "passed": true
+    },
+    {
+      "id": "2-s8",
+      "shop": "镜梢工坊",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "镜梢工坊",
+      "score": 0.9899,
+      "shape": 0.9186,
+      "glyph": 0.8834,
+      "passed": true
+    },
+    {
+      "id": "2-s9",
+      "shop": "三屿鞋履",
+      "test": "front",
+      "offset": 0,
+      "matched": "三屿鞋履",
+      "score": 0.9902,
+      "shape": 0.9641,
+      "glyph": 0.9456,
+      "passed": true
+    },
+    {
+      "id": "2-s9",
+      "shop": "三屿鞋履",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "三屿鞋履",
+      "score": 0.9908,
+      "shape": 0.9586,
+      "glyph": 0.94,
+      "passed": true
+    },
+    {
+      "id": "2-s9",
+      "shop": "三屿鞋履",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "三屿鞋履",
+      "score": 0.9916,
+      "shape": 0.9619,
+      "glyph": 0.945,
+      "passed": true
+    },
+    {
+      "id": "2-s9",
+      "shop": "三屿鞋履",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "三屿鞋履",
+      "score": 0.991,
+      "shape": 0.9631,
+      "glyph": 0.9447,
+      "passed": true
+    },
+    {
+      "id": "2-s10",
+      "shop": "焙月咖啡",
+      "test": "front",
+      "offset": 0,
+      "matched": "焙月咖啡",
+      "score": 0.9675,
+      "shape": 0.9542,
+      "glyph": 0.9181,
+      "passed": true
+    },
+    {
+      "id": "2-s10",
+      "shop": "焙月咖啡",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "焙月咖啡",
+      "score": 0.9687,
+      "shape": 0.9494,
+      "glyph": 0.909,
+      "passed": true
+    },
+    {
+      "id": "2-s10",
+      "shop": "焙月咖啡",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "焙月咖啡",
+      "score": 0.9704,
+      "shape": 0.9556,
+      "glyph": 0.9178,
+      "passed": true
+    },
+    {
+      "id": "2-s10",
+      "shop": "焙月咖啡",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "焙月咖啡",
+      "score": 0.9691,
+      "shape": 0.9587,
+      "glyph": 0.917,
+      "passed": true
+    },
+    {
+      "id": "2-s11",
+      "shop": "青幕小物",
+      "test": "front",
+      "offset": 0,
+      "matched": "青幕小物",
+      "score": 0.993,
+      "shape": 0.9553,
+      "glyph": 0.92,
+      "passed": true
+    },
+    {
+      "id": "2-s11",
+      "shop": "青幕小物",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "青幕小物",
+      "score": 0.9932,
+      "shape": 0.9537,
+      "glyph": 0.9166,
+      "passed": true
+    },
+    {
+      "id": "2-s11",
+      "shop": "青幕小物",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "青幕小物",
+      "score": 0.9937,
+      "shape": 0.9561,
+      "glyph": 0.9205,
+      "passed": true
+    },
+    {
+      "id": "2-s11",
+      "shop": "青幕小物",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "青幕小物",
+      "score": 0.9932,
+      "shape": 0.9536,
+      "glyph": 0.9139,
+      "passed": true
+    },
+    {
+      "id": "2-s12",
+      "shop": "银絮工坊",
+      "test": "front",
+      "offset": 0,
+      "matched": "银絮工坊",
+      "score": 0.9602,
+      "shape": 0.8908,
+      "glyph": 0.8962,
+      "passed": true
+    },
+    {
+      "id": "2-s12",
+      "shop": "银絮工坊",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "银絮工坊",
+      "score": 0.9671,
+      "shape": 0.8868,
+      "glyph": 0.886,
+      "passed": true
+    },
+    {
+      "id": "2-s12",
+      "shop": "银絮工坊",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "银絮工坊",
+      "score": 0.9687,
+      "shape": 0.8945,
+      "glyph": 0.8935,
+      "passed": true
+    },
+    {
+      "id": "2-s12",
+      "shop": "银絮工坊",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "银絮工坊",
+      "score": 0.9658,
+      "shape": 0.8962,
+      "glyph": 0.8929,
+      "passed": true
+    },
+    {
+      "id": "2-s13",
+      "shop": "絮岛成衣",
+      "test": "front",
+      "offset": 0,
+      "matched": "絮岛成衣",
+      "score": 0.9802,
+      "shape": 0.9218,
+      "glyph": 0.8433,
+      "passed": true
+    },
+    {
+      "id": "2-s13",
+      "shop": "絮岛成衣",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "絮岛成衣",
+      "score": 0.9813,
+      "shape": 0.9195,
+      "glyph": 0.9329,
+      "passed": true
+    },
+    {
+      "id": "2-s13",
+      "shop": "絮岛成衣",
+      "test": "obliqueLeft",
+      "offset": 3.12,
+      "matched": "絮岛成衣",
+      "score": 0.9818,
+      "shape": 0.9163,
+      "glyph": 0.8392,
+      "passed": true
+    },
+    {
+      "id": "2-s13",
+      "shop": "絮岛成衣",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "絮岛成衣",
+      "score": 0.981,
+      "shape": 0.9166,
+      "glyph": 0.9348,
+      "passed": true
+    },
+    {
+      "id": "2-s14",
+      "shop": "杏册皮具",
+      "test": "front",
+      "offset": 0,
+      "matched": "杏册皮具",
+      "score": 0.9688,
+      "shape": 0.8657,
+      "glyph": 0.8752,
+      "passed": true
+    },
+    {
+      "id": "2-s14",
+      "shop": "杏册皮具",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "杏册皮具",
+      "score": 0.9689,
+      "shape": 0.862,
+      "glyph": 0.8741,
+      "passed": true
+    },
+    {
+      "id": "2-s14",
+      "shop": "杏册皮具",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "杏册皮具",
+      "score": 0.9701,
+      "shape": 0.8675,
+      "glyph": 0.8748,
+      "passed": true
+    },
+    {
+      "id": "2-s14",
+      "shop": "杏册皮具",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "杏册皮具",
+      "score": 0.9725,
+      "shape": 0.8659,
+      "glyph": 0.8804,
+      "passed": true
+    },
+    {
+      "id": "2-s15",
+      "shop": "花沫围巾",
+      "test": "front",
+      "offset": 0,
+      "matched": "花沫围巾",
+      "score": 0.9799,
+      "shape": 0.9317,
+      "glyph": 0.9406,
+      "passed": true
+    },
+    {
+      "id": "2-s15",
+      "shop": "花沫围巾",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "花沫围巾",
+      "score": 0.9809,
+      "shape": 0.929,
+      "glyph": 0.941,
+      "passed": true
+    },
+    {
+      "id": "2-s15",
+      "shop": "花沫围巾",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "花沫围巾",
+      "score": 0.981,
+      "shape": 0.9347,
+      "glyph": 0.9437,
+      "passed": true
+    },
+    {
+      "id": "2-s15",
+      "shop": "花沫围巾",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "花沫围巾",
+      "score": 0.9819,
+      "shape": 0.9278,
+      "glyph": 0.9413,
+      "passed": true
+    },
+    {
+      "id": "3-s0",
+      "shop": "风纹跑社",
+      "test": "front",
+      "offset": 0,
+      "matched": "风纹跑社",
+      "score": 0.9906,
+      "shape": 0.9637,
+      "glyph": 0.8487,
+      "passed": true
+    },
+    {
+      "id": "3-s0",
+      "shop": "风纹跑社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "风纹跑社",
+      "score": 0.9908,
+      "shape": 0.9596,
+      "glyph": 0.8532,
+      "passed": true
+    },
+    {
+      "id": "3-s0",
+      "shop": "风纹跑社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "风纹跑社",
+      "score": 0.9903,
+      "shape": 0.9619,
+      "glyph": 0.8536,
+      "passed": true
+    },
+    {
+      "id": "3-s0",
+      "shop": "风纹跑社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "风纹跑社",
+      "score": 0.9908,
+      "shape": 0.9628,
+      "glyph": 0.8537,
+      "passed": true
+    },
+    {
+      "id": "3-s1",
+      "shop": "叠岭装备",
+      "test": "front",
+      "offset": 0,
+      "matched": "叠岭装备",
+      "score": 0.974,
+      "shape": 0.9604,
+      "glyph": 0.806,
+      "passed": true
+    },
+    {
+      "id": "3-s1",
+      "shop": "叠岭装备",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "叠岭装备",
+      "score": 0.9742,
+      "shape": 0.9535,
+      "glyph": 0.8097,
+      "passed": true
+    },
+    {
+      "id": "3-s1",
+      "shop": "叠岭装备",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "叠岭装备",
+      "score": 0.9739,
+      "shape": 0.9568,
+      "glyph": 0.8097,
+      "passed": true
+    },
+    {
+      "id": "3-s1",
+      "shop": "叠岭装备",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "叠岭装备",
+      "score": 0.9705,
+      "shape": 0.9561,
+      "glyph": 0.81,
+      "passed": true
+    },
+    {
+      "id": "3-s2",
+      "shop": "绒球星站",
+      "test": "front",
+      "offset": 0,
+      "matched": "绒球星站",
+      "score": 0.9812,
+      "shape": 0.961,
+      "glyph": 0.8286,
+      "passed": true
+    },
+    {
+      "id": "3-s2",
+      "shop": "绒球星站",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "绒球星站",
+      "score": 0.9772,
+      "shape": 0.9551,
+      "glyph": 0.9511,
+      "passed": true
+    },
+    {
+      "id": "3-s2",
+      "shop": "绒球星站",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "绒球星站",
+      "score": 0.9797,
+      "shape": 0.9601,
+      "glyph": 0.9563,
+      "passed": true
+    },
+    {
+      "id": "3-s2",
+      "shop": "绒球星站",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "绒球星站",
+      "score": 0.9805,
+      "shape": 0.9574,
+      "glyph": 0.8208,
+      "passed": true
+    },
+    {
+      "id": "3-s3",
+      "shop": "脆柚口袋",
+      "test": "front",
+      "offset": 0,
+      "matched": "脆柚口袋",
+      "score": 0.9929,
+      "shape": 0.9687,
+      "glyph": 0.8536,
+      "passed": true
+    },
+    {
+      "id": "3-s3",
+      "shop": "脆柚口袋",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "脆柚口袋",
+      "score": 0.9929,
+      "shape": 0.9611,
+      "glyph": 0.8476,
+      "passed": true
+    },
+    {
+      "id": "3-s3",
+      "shop": "脆柚口袋",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "脆柚口袋",
+      "score": 0.9933,
+      "shape": 0.9667,
+      "glyph": 0.8505,
+      "passed": true
+    },
+    {
+      "id": "3-s3",
+      "shop": "脆柚口袋",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "脆柚口袋",
+      "score": 0.9931,
+      "shape": 0.964,
+      "glyph": 0.8485,
+      "passed": true
+    },
+    {
+      "id": "3-s4",
+      "shop": "方芽积木",
+      "test": "front",
+      "offset": 0,
+      "matched": "方芽积木",
+      "score": 0.9911,
+      "shape": 0.947,
+      "glyph": 0.8403,
+      "passed": true
+    },
+    {
+      "id": "3-s4",
+      "shop": "方芽积木",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "方芽积木",
+      "score": 0.9903,
+      "shape": 0.9351,
+      "glyph": 0.9556,
+      "passed": true
+    },
+    {
+      "id": "3-s4",
+      "shop": "方芽积木",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "方芽积木",
+      "score": 0.9905,
+      "shape": 0.9397,
+      "glyph": 0.8328,
+      "passed": true
+    },
+    {
+      "id": "3-s4",
+      "shop": "方芽积木",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "方芽积木",
+      "score": 0.9909,
+      "shape": 0.9417,
+      "glyph": 0.831,
+      "passed": true
+    },
+    {
+      "id": "3-s5",
+      "shop": "橡籽营地",
+      "test": "front",
+      "offset": 0,
+      "matched": "橡籽营地",
+      "score": 0.9794,
+      "shape": 0.963,
+      "glyph": 0.922,
+      "passed": true
+    },
+    {
+      "id": "3-s5",
+      "shop": "橡籽营地",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "橡籽营地",
+      "score": 0.9795,
+      "shape": 0.9597,
+      "glyph": 0.9223,
+      "passed": true
+    },
+    {
+      "id": "3-s5",
+      "shop": "橡籽营地",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "橡籽营地",
+      "score": 0.9808,
+      "shape": 0.9632,
+      "glyph": 0.9257,
+      "passed": true
+    },
+    {
+      "id": "3-s5",
+      "shop": "橡籽营地",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "橡籽营地",
+      "score": 0.9814,
+      "shape": 0.9607,
+      "glyph": 0.84,
+      "passed": true
+    },
+    {
+      "id": "3-s6",
+      "shop": "茸鹿绘本",
+      "test": "front",
+      "offset": 0,
+      "matched": "茸鹿绘本",
+      "score": 0.9848,
+      "shape": 0.965,
+      "glyph": 0.9126,
+      "passed": true
+    },
+    {
+      "id": "3-s6",
+      "shop": "茸鹿绘本",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "茸鹿绘本",
+      "score": 0.9849,
+      "shape": 0.9571,
+      "glyph": 0.9035,
+      "passed": true
+    },
+    {
+      "id": "3-s6",
+      "shop": "茸鹿绘本",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "茸鹿绘本",
+      "score": 0.9857,
+      "shape": 0.9629,
+      "glyph": 0.9109,
+      "passed": true
+    },
+    {
+      "id": "3-s6",
+      "shop": "茸鹿绘本",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "茸鹿绘本",
+      "score": 0.985,
+      "shape": 0.9622,
+      "glyph": 0.9082,
+      "passed": true
+    },
+    {
+      "id": "3-s7",
+      "shop": "轻跃研究所",
+      "test": "front",
+      "offset": 0,
+      "matched": "轻跃研究所",
+      "score": 0.9962,
+      "shape": 0.9465,
+      "glyph": 0.9298,
+      "passed": true
+    },
+    {
+      "id": "3-s7",
+      "shop": "轻跃研究所",
+      "test": "farther",
+      "offset": 2.24,
+      "matched": "轻跃研究所",
+      "score": 0.9966,
+      "shape": 0.939,
+      "glyph": 0.9262,
+      "passed": true
+    },
+    {
+      "id": "3-s7",
+      "shop": "轻跃研究所",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "轻跃研究所",
+      "score": 0.9965,
+      "shape": 0.9435,
+      "glyph": 0.9301,
+      "passed": true
+    },
+    {
+      "id": "3-s7",
+      "shop": "轻跃研究所",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "轻跃研究所",
+      "score": 0.9965,
+      "shape": 0.9473,
+      "glyph": 0.9315,
+      "passed": true
+    },
+    {
+      "id": "3-s8",
+      "shop": "空格星球",
+      "test": "front",
+      "offset": 0,
+      "matched": "空格星球",
+      "score": 0.9874,
+      "shape": 0.967,
+      "glyph": 0.9504,
+      "passed": true
+    },
+    {
+      "id": "3-s8",
+      "shop": "空格星球",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "空格星球",
+      "score": 0.9883,
+      "shape": 0.9615,
+      "glyph": 0.9441,
+      "passed": true
+    },
+    {
+      "id": "3-s8",
+      "shop": "空格星球",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "空格星球",
+      "score": 0.9877,
+      "shape": 0.9648,
+      "glyph": 0.9503,
+      "passed": true
+    },
+    {
+      "id": "3-s8",
+      "shop": "空格星球",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "空格星球",
+      "score": 0.9871,
+      "shape": 0.9635,
+      "glyph": 0.9492,
+      "passed": true
+    },
+    {
+      "id": "3-s9",
+      "shop": "芽朵童装",
+      "test": "front",
+      "offset": 0,
+      "matched": "芽朵童装",
+      "score": 0.9836,
+      "shape": 0.9723,
+      "glyph": 0.8209,
+      "passed": true
+    },
+    {
+      "id": "3-s9",
+      "shop": "芽朵童装",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "芽朵童装",
+      "score": 0.9838,
+      "shape": 0.9646,
+      "glyph": 0.9503,
+      "passed": true
+    },
+    {
+      "id": "3-s9",
+      "shop": "芽朵童装",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "芽朵童装",
+      "score": 0.9837,
+      "shape": 0.9694,
+      "glyph": 0.9544,
+      "passed": true
+    },
+    {
+      "id": "3-s9",
+      "shop": "芽朵童装",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "芽朵童装",
+      "score": 0.984,
+      "shape": 0.9683,
+      "glyph": 0.9527,
+      "passed": true
+    },
+    {
+      "id": "3-s10",
+      "shop": "果狸餐厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "果狸餐厅",
+      "score": 0.9875,
+      "shape": 0.9729,
+      "glyph": 0.8202,
+      "passed": true
+    },
+    {
+      "id": "3-s10",
+      "shop": "果狸餐厅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "果狸餐厅",
+      "score": 0.987,
+      "shape": 0.9602,
+      "glyph": 0.806,
+      "passed": true
+    },
+    {
+      "id": "3-s10",
+      "shop": "果狸餐厅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "果狸餐厅",
+      "score": 0.9873,
+      "shape": 0.9687,
+      "glyph": 0.814,
+      "passed": true
+    },
+    {
+      "id": "3-s10",
+      "shop": "果狸餐厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "果狸餐厅",
+      "score": 0.9874,
+      "shape": 0.9669,
+      "glyph": 0.8127,
+      "passed": true
+    },
+    {
+      "id": "3-s11",
+      "shop": "潮檐滑板",
+      "test": "front",
+      "offset": 0,
+      "matched": "潮檐滑板",
+      "score": 0.9937,
+      "shape": 0.9617,
+      "glyph": 0.9172,
+      "passed": true
+    },
+    {
+      "id": "3-s11",
+      "shop": "潮檐滑板",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "潮檐滑板",
+      "score": 0.9935,
+      "shape": 0.9589,
+      "glyph": 0.9128,
+      "passed": true
+    },
+    {
+      "id": "3-s11",
+      "shop": "潮檐滑板",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "潮檐滑板",
+      "score": 0.9939,
+      "shape": 0.9607,
+      "glyph": 0.9161,
+      "passed": true
+    },
+    {
+      "id": "3-s11",
+      "shop": "潮檐滑板",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "潮檐滑板",
+      "score": 0.9936,
+      "shape": 0.9596,
+      "glyph": 0.914,
+      "passed": true
+    },
+    {
+      "id": "3-s12",
+      "shop": "小雀剧场",
+      "test": "front",
+      "offset": 0,
+      "matched": "小雀剧场",
+      "score": 0.9794,
+      "shape": 0.9508,
+      "glyph": 0.8451,
+      "passed": true
+    },
+    {
+      "id": "3-s12",
+      "shop": "小雀剧场",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "小雀剧场",
+      "score": 0.977,
+      "shape": 0.9482,
+      "glyph": 0.9524,
+      "passed": true
+    },
+    {
+      "id": "3-s12",
+      "shop": "小雀剧场",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "小雀剧场",
+      "score": 0.9789,
+      "shape": 0.9509,
+      "glyph": 0.9562,
+      "passed": true
+    },
+    {
+      "id": "3-s12",
+      "shop": "小雀剧场",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "小雀剧场",
+      "score": 0.9772,
+      "shape": 0.9509,
+      "glyph": 0.9555,
+      "passed": true
+    },
+    {
+      "id": "3-s13",
+      "shop": "小狐披风",
+      "test": "front",
+      "offset": 0,
+      "matched": "小狐披风",
+      "score": 0.9676,
+      "shape": 0.9569,
+      "glyph": 0.8654,
+      "passed": true
+    },
+    {
+      "id": "3-s13",
+      "shop": "小狐披风",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "小狐披风",
+      "score": 0.9658,
+      "shape": 0.9557,
+      "glyph": 0.9629,
+      "passed": true
+    },
+    {
+      "id": "3-s13",
+      "shop": "小狐披风",
+      "test": "obliqueLeft",
+      "offset": 3.17,
+      "matched": "小狐披风",
+      "score": 0.9658,
+      "shape": 0.9549,
+      "glyph": 0.9636,
+      "passed": true
+    },
+    {
+      "id": "3-s13",
+      "shop": "小狐披风",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "小狐披风",
+      "score": 0.9659,
+      "shape": 0.9522,
+      "glyph": 0.963,
+      "passed": true
+    },
+    {
+      "id": "3-s14",
+      "shop": "芽轮车社",
+      "test": "front",
+      "offset": 0,
+      "matched": "芽轮车社",
+      "score": 0.9839,
+      "shape": 0.9519,
+      "glyph": 0.8333,
+      "passed": true
+    },
+    {
+      "id": "3-s14",
+      "shop": "芽轮车社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "芽轮车社",
+      "score": 0.9857,
+      "shape": 0.9474,
+      "glyph": 0.8341,
+      "passed": true
+    },
+    {
+      "id": "3-s14",
+      "shop": "芽轮车社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "芽轮车社",
+      "score": 0.9849,
+      "shape": 0.9481,
+      "glyph": 0.8328,
+      "passed": true
+    },
+    {
+      "id": "3-s14",
+      "shop": "芽轮车社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "芽轮车社",
+      "score": 0.987,
+      "shape": 0.9512,
+      "glyph": 0.8358,
+      "passed": true
+    },
+    {
+      "id": "3-s15",
+      "shop": "晴蓝泳具",
+      "test": "front",
+      "offset": 0,
+      "matched": "晴蓝泳具",
+      "score": 0.9837,
+      "shape": 0.9665,
+      "glyph": 0.9498,
+      "passed": true
+    },
+    {
+      "id": "3-s15",
+      "shop": "晴蓝泳具",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "晴蓝泳具",
+      "score": 0.9847,
+      "shape": 0.9636,
+      "glyph": 0.9462,
+      "passed": true
+    },
+    {
+      "id": "3-s15",
+      "shop": "晴蓝泳具",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "晴蓝泳具",
+      "score": 0.9848,
+      "shape": 0.9653,
+      "glyph": 0.9494,
+      "passed": true
+    },
+    {
+      "id": "3-s15",
+      "shop": "晴蓝泳具",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "晴蓝泳具",
+      "score": 0.984,
+      "shape": 0.963,
+      "glyph": 0.9478,
+      "passed": true
+    },
+    {
+      "id": "4-s0",
+      "shop": "叁茸菌锅",
+      "test": "front",
+      "offset": 0,
+      "matched": "叁茸菌锅",
+      "score": 0.9726,
+      "shape": 0.9594,
+      "glyph": 0.9473,
+      "passed": true
+    },
+    {
+      "id": "4-s0",
+      "shop": "叁茸菌锅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "叁茸菌锅",
+      "score": 0.9719,
+      "shape": 0.9555,
+      "glyph": 0.9457,
+      "passed": true
+    },
+    {
+      "id": "4-s0",
+      "shop": "叁茸菌锅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "叁茸菌锅",
+      "score": 0.9749,
+      "shape": 0.9578,
+      "glyph": 0.9472,
+      "passed": true
+    },
+    {
+      "id": "4-s0",
+      "shop": "叁茸菌锅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "叁茸菌锅",
+      "score": 0.9738,
+      "shape": 0.9588,
+      "glyph": 0.9463,
+      "passed": true
+    },
+    {
+      "id": "4-s1",
+      "shop": "麦荫小馆",
+      "test": "front",
+      "offset": 0,
+      "matched": "麦荫小馆",
+      "score": 0.9688,
+      "shape": 0.95,
+      "glyph": 0.9452,
+      "passed": true
+    },
+    {
+      "id": "4-s1",
+      "shop": "麦荫小馆",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "麦荫小馆",
+      "score": 0.9726,
+      "shape": 0.9393,
+      "glyph": 0.9403,
+      "passed": true
+    },
+    {
+      "id": "4-s1",
+      "shop": "麦荫小馆",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "麦荫小馆",
+      "score": 0.9723,
+      "shape": 0.946,
+      "glyph": 0.9462,
+      "passed": true
+    },
+    {
+      "id": "4-s1",
+      "shop": "麦荫小馆",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "麦荫小馆",
+      "score": 0.9712,
+      "shape": 0.9413,
+      "glyph": 0.9433,
+      "passed": true
+    },
+    {
+      "id": "4-s2",
+      "shop": "沸雪火锅",
+      "test": "front",
+      "offset": 0,
+      "matched": "沸雪火锅",
+      "score": 0.9858,
+      "shape": 0.9582,
+      "glyph": 0.9473,
+      "passed": true
+    },
+    {
+      "id": "4-s2",
+      "shop": "沸雪火锅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "沸雪火锅",
+      "score": 0.9853,
+      "shape": 0.954,
+      "glyph": 0.9431,
+      "passed": true
+    },
+    {
+      "id": "4-s2",
+      "shop": "沸雪火锅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "沸雪火锅",
+      "score": 0.9857,
+      "shape": 0.9568,
+      "glyph": 0.9445,
+      "passed": true
+    },
+    {
+      "id": "4-s2",
+      "shop": "沸雪火锅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "沸雪火锅",
+      "score": 0.9862,
+      "shape": 0.9556,
+      "glyph": 0.9443,
+      "passed": true
+    },
+    {
+      "id": "4-s3",
+      "shop": "东潮渔社",
+      "test": "front",
+      "offset": 0,
+      "matched": "东潮渔社",
+      "score": 0.9858,
+      "shape": 0.9448,
+      "glyph": 0.9463,
+      "passed": true
+    },
+    {
+      "id": "4-s3",
+      "shop": "东潮渔社",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "东潮渔社",
+      "score": 0.9875,
+      "shape": 0.9398,
+      "glyph": 0.9431,
+      "passed": true
+    },
+    {
+      "id": "4-s3",
+      "shop": "东潮渔社",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "东潮渔社",
+      "score": 0.9877,
+      "shape": 0.9454,
+      "glyph": 0.9463,
+      "passed": true
+    },
+    {
+      "id": "4-s3",
+      "shop": "东潮渔社",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "东潮渔社",
+      "score": 0.9873,
+      "shape": 0.9396,
+      "glyph": 0.9433,
+      "passed": true
+    },
+    {
+      "id": "4-s4",
+      "shop": "小柴烤炉",
+      "test": "front",
+      "offset": 0,
+      "matched": "小柴烤炉",
+      "score": 0.9758,
+      "shape": 0.9262,
+      "glyph": 0.9353,
+      "passed": true
+    },
+    {
+      "id": "4-s4",
+      "shop": "小柴烤炉",
+      "test": "farther",
+      "offset": 1.75,
+      "matched": "小柴烤炉",
+      "score": 0.9752,
+      "shape": 0.923,
+      "glyph": 0.9305,
+      "passed": true
+    },
+    {
+      "id": "4-s4",
+      "shop": "小柴烤炉",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "小柴烤炉",
+      "score": 0.9768,
+      "shape": 0.925,
+      "glyph": 0.931,
+      "passed": true
+    },
+    {
+      "id": "4-s4",
+      "shop": "小柴烤炉",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "小柴烤炉",
+      "score": 0.9756,
+      "shape": 0.9228,
+      "glyph": 0.9287,
+      "passed": true
+    },
+    {
+      "id": "4-s5",
+      "shop": "笋衣小院",
+      "test": "front",
+      "offset": 0,
+      "matched": "笋衣小院",
+      "score": 0.9874,
+      "shape": 0.9358,
+      "glyph": 0.9469,
+      "passed": true
+    },
+    {
+      "id": "4-s5",
+      "shop": "笋衣小院",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "笋衣小院",
+      "score": 0.9872,
+      "shape": 0.9315,
+      "glyph": 0.9412,
+      "passed": true
+    },
+    {
+      "id": "4-s5",
+      "shop": "笋衣小院",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "笋衣小院",
+      "score": 0.988,
+      "shape": 0.9376,
+      "glyph": 0.9454,
+      "passed": true
+    },
+    {
+      "id": "4-s5",
+      "shop": "笋衣小院",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "笋衣小院",
+      "score": 0.9878,
+      "shape": 0.9367,
+      "glyph": 0.9444,
+      "passed": true
+    },
+    {
+      "id": "4-s6",
+      "shop": "南塘小碗",
+      "test": "front",
+      "offset": 0,
+      "matched": "南塘小碗",
+      "score": 0.9853,
+      "shape": 0.9501,
+      "glyph": 0.9531,
+      "passed": true
+    },
+    {
+      "id": "4-s6",
+      "shop": "南塘小碗",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "南塘小碗",
+      "score": 0.985,
+      "shape": 0.9407,
+      "glyph": 0.9465,
+      "passed": true
+    },
+    {
+      "id": "4-s6",
+      "shop": "南塘小碗",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "南塘小碗",
+      "score": 0.9862,
+      "shape": 0.9484,
+      "glyph": 0.9497,
+      "passed": true
+    },
+    {
+      "id": "4-s6",
+      "shop": "南塘小碗",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "南塘小碗",
+      "score": 0.9854,
+      "shape": 0.947,
+      "glyph": 0.9495,
+      "passed": true
+    },
+    {
+      "id": "4-s7",
+      "shop": "炭雀小串",
+      "test": "front",
+      "offset": 0,
+      "matched": "炭雀小串",
+      "score": 0.9752,
+      "shape": 0.9232,
+      "glyph": 0.9388,
+      "passed": true
+    },
+    {
+      "id": "4-s7",
+      "shop": "炭雀小串",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "炭雀小串",
+      "score": 0.9773,
+      "shape": 0.9131,
+      "glyph": 0.932,
+      "passed": true
+    },
+    {
+      "id": "4-s7",
+      "shop": "炭雀小串",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "炭雀小串",
+      "score": 0.9777,
+      "shape": 0.9219,
+      "glyph": 0.9376,
+      "passed": true
+    },
+    {
+      "id": "4-s7",
+      "shop": "炭雀小串",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "炭雀小串",
+      "score": 0.9787,
+      "shape": 0.9243,
+      "glyph": 0.9362,
+      "passed": true
+    },
+    {
+      "id": "4-s8",
+      "shop": "湖棠餐厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "湖棠餐厅",
+      "score": 0.9884,
+      "shape": 0.947,
+      "glyph": 0.9383,
+      "passed": true
+    },
+    {
+      "id": "4-s8",
+      "shop": "湖棠餐厅",
+      "test": "farther",
+      "offset": 2.21,
+      "matched": "湖棠餐厅",
+      "score": 0.9879,
+      "shape": 0.9434,
+      "glyph": 0.9345,
+      "passed": true
+    },
+    {
+      "id": "4-s8",
+      "shop": "湖棠餐厅",
+      "test": "obliqueLeft",
+      "offset": 2.73,
+      "matched": "湖棠餐厅",
+      "score": 0.9883,
+      "shape": 0.9464,
+      "glyph": 0.9379,
+      "passed": true
+    },
+    {
+      "id": "4-s8",
+      "shop": "湖棠餐厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "湖棠餐厅",
+      "score": 0.9889,
+      "shape": 0.9442,
+      "glyph": 0.9346,
+      "passed": true
+    },
+    {
+      "id": "4-s9",
+      "shop": "十禾食堂",
+      "test": "front",
+      "offset": 0,
+      "matched": "十禾食堂",
+      "score": 0.991,
+      "shape": 0.9619,
+      "glyph": 0.9553,
+      "passed": true
+    },
+    {
+      "id": "4-s9",
+      "shop": "十禾食堂",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "十禾食堂",
+      "score": 0.9917,
+      "shape": 0.9569,
+      "glyph": 0.9504,
+      "passed": true
+    },
+    {
+      "id": "4-s9",
+      "shop": "十禾食堂",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "十禾食堂",
+      "score": 0.9915,
+      "shape": 0.9608,
+      "glyph": 0.9536,
+      "passed": true
+    },
+    {
+      "id": "4-s9",
+      "shop": "十禾食堂",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "十禾食堂",
+      "score": 0.9917,
+      "shape": 0.9605,
+      "glyph": 0.9536,
+      "passed": true
+    },
+    {
+      "id": "4-s10",
+      "shop": "莓羽甜点",
+      "test": "front",
+      "offset": 0,
+      "matched": "莓羽甜点",
+      "score": 0.9643,
+      "shape": 0.9593,
+      "glyph": 0.8409,
+      "passed": true
+    },
+    {
+      "id": "4-s10",
+      "shop": "莓羽甜点",
+      "test": "farther",
+      "offset": 1.74,
+      "matched": "莓羽甜点",
+      "score": 0.9673,
+      "shape": 0.9532,
+      "glyph": 0.9292,
+      "passed": true
+    },
+    {
+      "id": "4-s10",
+      "shop": "莓羽甜点",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "莓羽甜点",
+      "score": 0.9669,
+      "shape": 0.9585,
+      "glyph": 0.9345,
+      "passed": true
+    },
+    {
+      "id": "4-s10",
+      "shop": "莓羽甜点",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "莓羽甜点",
+      "score": 0.9678,
+      "shape": 0.9578,
+      "glyph": 0.933,
+      "passed": true
+    },
+    {
+      "id": "4-s11",
+      "shop": "木苔茶屋",
+      "test": "front",
+      "offset": 0,
+      "matched": "木苔茶屋",
+      "score": 0.9779,
+      "shape": 0.9371,
+      "glyph": 0.947,
+      "passed": true
+    },
+    {
+      "id": "4-s11",
+      "shop": "木苔茶屋",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "木苔茶屋",
+      "score": 0.9817,
+      "shape": 0.9335,
+      "glyph": 0.9424,
+      "passed": true
+    },
+    {
+      "id": "4-s11",
+      "shop": "木苔茶屋",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "木苔茶屋",
+      "score": 0.9809,
+      "shape": 0.9358,
+      "glyph": 0.9462,
+      "passed": true
+    },
+    {
+      "id": "4-s11",
+      "shop": "木苔茶屋",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "木苔茶屋",
+      "score": 0.9804,
+      "shape": 0.9322,
+      "glyph": 0.9427,
+      "passed": true
+    },
+    {
+      "id": "4-s12",
+      "shop": "一笠蒸铺",
+      "test": "front",
+      "offset": 0,
+      "matched": "一笠蒸铺",
+      "score": 0.9848,
+      "shape": 0.9532,
+      "glyph": 0.9356,
+      "passed": true
+    },
+    {
+      "id": "4-s12",
+      "shop": "一笠蒸铺",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "一笠蒸铺",
+      "score": 0.9844,
+      "shape": 0.9464,
+      "glyph": 0.9304,
+      "passed": true
+    },
+    {
+      "id": "4-s12",
+      "shop": "一笠蒸铺",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "一笠蒸铺",
+      "score": 0.9852,
+      "shape": 0.9548,
+      "glyph": 0.9367,
+      "passed": true
+    },
+    {
+      "id": "4-s12",
+      "shop": "一笠蒸铺",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "一笠蒸铺",
+      "score": 0.9848,
+      "shape": 0.9522,
+      "glyph": 0.9339,
+      "passed": true
+    },
+    {
+      "id": "4-s13",
+      "shop": "糯栗饼屋",
+      "test": "front",
+      "offset": 0,
+      "matched": "糯栗饼屋",
+      "score": 0.9892,
+      "shape": 0.9649,
+      "glyph": 0.9231,
+      "passed": true
+    },
+    {
+      "id": "4-s13",
+      "shop": "糯栗饼屋",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "糯栗饼屋",
+      "score": 0.9908,
+      "shape": 0.9635,
+      "glyph": 0.9224,
+      "passed": true
+    },
+    {
+      "id": "4-s13",
+      "shop": "糯栗饼屋",
+      "test": "obliqueLeft",
+      "offset": 3.12,
+      "matched": "糯栗饼屋",
+      "score": 0.991,
+      "shape": 0.9617,
+      "glyph": 0.9229,
+      "passed": true
+    },
+    {
+      "id": "4-s13",
+      "shop": "糯栗饼屋",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "糯栗饼屋",
+      "score": 0.9909,
+      "shape": 0.9612,
+      "glyph": 0.9176,
+      "passed": true
+    },
+    {
+      "id": "4-s14",
+      "shop": "月鳞寿司",
+      "test": "front",
+      "offset": 0,
+      "matched": "月鳞寿司",
+      "score": 0.987,
+      "shape": 0.9479,
+      "glyph": 0.9266,
+      "passed": true
+    },
+    {
+      "id": "4-s14",
+      "shop": "月鳞寿司",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "月鳞寿司",
+      "score": 0.9889,
+      "shape": 0.9431,
+      "glyph": 0.9213,
+      "passed": true
+    },
+    {
+      "id": "4-s14",
+      "shop": "月鳞寿司",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "月鳞寿司",
+      "score": 0.9887,
+      "shape": 0.9445,
+      "glyph": 0.9213,
+      "passed": true
+    },
+    {
+      "id": "4-s14",
+      "shop": "月鳞寿司",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "月鳞寿司",
+      "score": 0.9885,
+      "shape": 0.9473,
+      "glyph": 0.9269,
+      "passed": true
+    },
+    {
+      "id": "4-s15",
+      "shop": "望灯小馆",
+      "test": "front",
+      "offset": 0,
+      "matched": "望灯小馆",
+      "score": 0.9685,
+      "shape": 0.9483,
+      "glyph": 0.9402,
+      "passed": true
+    },
+    {
+      "id": "4-s15",
+      "shop": "望灯小馆",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "望灯小馆",
+      "score": 0.9637,
+      "shape": 0.9418,
+      "glyph": 0.9367,
+      "passed": true
+    },
+    {
+      "id": "4-s15",
+      "shop": "望灯小馆",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "望灯小馆",
+      "score": 0.9667,
+      "shape": 0.9455,
+      "glyph": 0.937,
+      "passed": true
+    },
+    {
+      "id": "4-s15",
+      "shop": "望灯小馆",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "望灯小馆",
+      "score": 0.9669,
+      "shape": 0.9392,
+      "glyph": 0.9417,
+      "passed": true
+    },
+    {
+      "id": "5-s0",
+      "shop": "声轨派对",
+      "test": "front",
+      "offset": 0,
+      "matched": "声轨派对",
+      "score": 0.9891,
+      "shape": 0.9705,
+      "glyph": 0.9594,
+      "passed": true
+    },
+    {
+      "id": "5-s0",
+      "shop": "声轨派对",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "声轨派对",
+      "score": 0.9891,
+      "shape": 0.9675,
+      "glyph": 0.9567,
+      "passed": true
+    },
+    {
+      "id": "5-s0",
+      "shop": "声轨派对",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "声轨派对",
+      "score": 0.9894,
+      "shape": 0.9683,
+      "glyph": 0.9592,
+      "passed": true
+    },
+    {
+      "id": "5-s0",
+      "shop": "声轨派对",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "声轨派对",
+      "score": 0.9897,
+      "shape": 0.9697,
+      "glyph": 0.9592,
+      "passed": true
+    },
+    {
+      "id": "5-s1",
+      "shop": "镜潮空间",
+      "test": "front",
+      "offset": 0,
+      "matched": "镜潮空间",
+      "score": 0.9835,
+      "shape": 0.9549,
+      "glyph": 0.9109,
+      "passed": true
+    },
+    {
+      "id": "5-s1",
+      "shop": "镜潮空间",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "镜潮空间",
+      "score": 0.9852,
+      "shape": 0.9479,
+      "glyph": 0.9043,
+      "passed": true
+    },
+    {
+      "id": "5-s1",
+      "shop": "镜潮空间",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "镜潮空间",
+      "score": 0.9856,
+      "shape": 0.9538,
+      "glyph": 0.9101,
+      "passed": true
+    },
+    {
+      "id": "5-s1",
+      "shop": "镜潮空间",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "镜潮空间",
+      "score": 0.9843,
+      "shape": 0.95,
+      "glyph": 0.9067,
+      "passed": true
+    },
+    {
+      "id": "5-s2",
+      "shop": "星栈影城",
+      "test": "front",
+      "offset": 0,
+      "matched": "星栈影城",
+      "score": 0.9192,
+      "shape": 0.8831,
+      "glyph": 0.855,
+      "passed": true
+    },
+    {
+      "id": "5-s2",
+      "shop": "星栈影城",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "星栈影城",
+      "score": 0.9294,
+      "shape": 0.8964,
+      "glyph": 0.8481,
+      "passed": true
+    },
+    {
+      "id": "5-s2",
+      "shop": "星栈影城",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "星栈影城",
+      "score": 0.9288,
+      "shape": 0.8969,
+      "glyph": 0.854,
+      "passed": true
+    },
+    {
+      "id": "5-s2",
+      "shop": "星栈影城",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "星栈影城",
+      "score": 0.9184,
+      "shape": 0.8918,
+      "glyph": 0.8538,
+      "passed": true
+    },
+    {
+      "id": "5-s3",
+      "shop": "弦光电玩",
+      "test": "front",
+      "offset": 0,
+      "matched": "弦光电玩",
+      "score": 0.9799,
+      "shape": 0.9507,
+      "glyph": 0.9584,
+      "passed": true
+    },
+    {
+      "id": "5-s3",
+      "shop": "弦光电玩",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "弦光电玩",
+      "score": 0.9799,
+      "shape": 0.9496,
+      "glyph": 0.9565,
+      "passed": true
+    },
+    {
+      "id": "5-s3",
+      "shop": "弦光电玩",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "弦光电玩",
+      "score": 0.9804,
+      "shape": 0.95,
+      "glyph": 0.9591,
+      "passed": true
+    },
+    {
+      "id": "5-s3",
+      "shop": "弦光电玩",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "弦光电玩",
+      "score": 0.9802,
+      "shape": 0.9457,
+      "glyph": 0.9569,
+      "passed": true
+    },
+    {
+      "id": "5-s4",
+      "shop": "云砾工坊",
+      "test": "front",
+      "offset": 0,
+      "matched": "云砾工坊",
+      "score": 0.9897,
+      "shape": 0.9197,
+      "glyph": 0.946,
+      "passed": true
+    },
+    {
+      "id": "5-s4",
+      "shop": "云砾工坊",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "云砾工坊",
+      "score": 0.9913,
+      "shape": 0.9161,
+      "glyph": 0.9424,
+      "passed": true
+    },
+    {
+      "id": "5-s4",
+      "shop": "云砾工坊",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "云砾工坊",
+      "score": 0.9905,
+      "shape": 0.9202,
+      "glyph": 0.9447,
+      "passed": true
+    },
+    {
+      "id": "5-s4",
+      "shop": "云砾工坊",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "云砾工坊",
+      "score": 0.9916,
+      "shape": 0.9138,
+      "glyph": 0.9431,
+      "passed": true
+    },
+    {
+      "id": "5-s5",
+      "shop": "风弦音乐厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "风弦音乐厅",
+      "score": 0.9894,
+      "shape": 0.8837,
+      "glyph": 0.8639,
+      "passed": true
+    },
+    {
+      "id": "5-s5",
+      "shop": "风弦音乐厅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "风弦音乐厅",
+      "score": 0.9902,
+      "shape": 0.8829,
+      "glyph": 0.8565,
+      "passed": true
+    },
+    {
+      "id": "5-s5",
+      "shop": "风弦音乐厅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "风弦音乐厅",
+      "score": 0.9899,
+      "shape": 0.8844,
+      "glyph": 0.8608,
+      "passed": true
+    },
+    {
+      "id": "5-s5",
+      "shop": "风弦音乐厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "风弦音乐厅",
+      "score": 0.9896,
+      "shape": 0.883,
+      "glyph": 0.8656,
+      "passed": true
+    },
+    {
+      "id": "5-s6",
+      "shop": "青芒露台",
+      "test": "front",
+      "offset": 0,
+      "matched": "青芒露台",
+      "score": 0.9883,
+      "shape": 0.9661,
+      "glyph": 0.8148,
+      "passed": true
+    },
+    {
+      "id": "5-s6",
+      "shop": "青芒露台",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "青芒露台",
+      "score": 0.9868,
+      "shape": 0.9592,
+      "glyph": 0.9442,
+      "passed": true
+    },
+    {
+      "id": "5-s6",
+      "shop": "青芒露台",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "青芒露台",
+      "score": 0.988,
+      "shape": 0.9633,
+      "glyph": 0.8044,
+      "passed": true
+    },
+    {
+      "id": "5-s6",
+      "shop": "青芒露台",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "青芒露台",
+      "score": 0.987,
+      "shape": 0.9614,
+      "glyph": 0.9471,
+      "passed": true
+    },
+    {
+      "id": "5-s7",
+      "shop": "拾帧放映厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "拾帧放映厅",
+      "score": 0.9942,
+      "shape": 0.8612,
+      "glyph": 0.8472,
+      "passed": true
+    },
+    {
+      "id": "5-s7",
+      "shop": "拾帧放映厅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "拾帧放映厅",
+      "score": 0.9933,
+      "shape": 0.8751,
+      "glyph": 0.844,
+      "passed": true
+    },
+    {
+      "id": "5-s7",
+      "shop": "拾帧放映厅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "拾帧放映厅",
+      "score": 0.9938,
+      "shape": 0.8709,
+      "glyph": 0.8505,
+      "passed": true
+    },
+    {
+      "id": "5-s7",
+      "shop": "拾帧放映厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "拾帧放映厅",
+      "score": 0.9936,
+      "shape": 0.8727,
+      "glyph": 0.846,
+      "passed": true
+    },
+    {
+      "id": "5-s8",
+      "shop": "雨签书吧",
+      "test": "front",
+      "offset": 0,
+      "matched": "雨签书吧",
+      "score": 0.9809,
+      "shape": 0.9464,
+      "glyph": 0.9441,
+      "passed": true
+    },
+    {
+      "id": "5-s8",
+      "shop": "雨签书吧",
+      "test": "farther",
+      "offset": 2.21,
+      "matched": "雨签书吧",
+      "score": 0.9837,
+      "shape": 0.9425,
+      "glyph": 0.9444,
+      "passed": true
+    },
+    {
+      "id": "5-s8",
+      "shop": "雨签书吧",
+      "test": "obliqueLeft",
+      "offset": 2.73,
+      "matched": "雨签书吧",
+      "score": 0.9826,
+      "shape": 0.9445,
+      "glyph": 0.9454,
+      "passed": true
+    },
+    {
+      "id": "5-s8",
+      "shop": "雨签书吧",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "雨签书吧",
+      "score": 0.9833,
+      "shape": 0.9432,
+      "glyph": 0.9446,
+      "passed": true
+    },
+    {
+      "id": "5-s9",
+      "shop": "栈桥咖啡",
+      "test": "front",
+      "offset": 0,
+      "matched": "栈桥咖啡",
+      "score": 0.9714,
+      "shape": 0.9623,
+      "glyph": 0.9157,
+      "passed": true
+    },
+    {
+      "id": "5-s9",
+      "shop": "栈桥咖啡",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "栈桥咖啡",
+      "score": 0.9745,
+      "shape": 0.959,
+      "glyph": 0.9087,
+      "passed": true
+    },
+    {
+      "id": "5-s9",
+      "shop": "栈桥咖啡",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "栈桥咖啡",
+      "score": 0.9742,
+      "shape": 0.9621,
+      "glyph": 0.9145,
+      "passed": true
+    },
+    {
+      "id": "5-s9",
+      "shop": "栈桥咖啡",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "栈桥咖啡",
+      "score": 0.9746,
+      "shape": 0.9624,
+      "glyph": 0.9122,
+      "passed": true
+    },
+    {
+      "id": "5-s10",
+      "shop": "云团冰屋",
+      "test": "front",
+      "offset": 0,
+      "matched": "云团冰屋",
+      "score": 0.9937,
+      "shape": 0.9637,
+      "glyph": 0.813,
+      "passed": true
+    },
+    {
+      "id": "5-s10",
+      "shop": "云团冰屋",
+      "test": "farther",
+      "offset": 2.6,
+      "matched": "云团冰屋",
+      "score": 0.9934,
+      "shape": 0.9554,
+      "glyph": 0.9463,
+      "passed": true
+    },
+    {
+      "id": "5-s10",
+      "shop": "云团冰屋",
+      "test": "obliqueLeft",
+      "offset": 3.8,
+      "matched": "云团冰屋",
+      "score": 0.9933,
+      "shape": 0.9671,
+      "glyph": 0.9551,
+      "passed": true
+    },
+    {
+      "id": "5-s10",
+      "shop": "云团冰屋",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "云团冰屋",
+      "score": 0.9929,
+      "shape": 0.9629,
+      "glyph": 0.9503,
+      "passed": true
+    },
+    {
+      "id": "5-s11",
+      "shop": "椿果桌游",
+      "test": "front",
+      "offset": 0,
+      "matched": "椿果桌游",
+      "score": 0.9742,
+      "shape": 0.9594,
+      "glyph": 0.8145,
+      "passed": true
+    },
+    {
+      "id": "5-s11",
+      "shop": "椿果桌游",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "椿果桌游",
+      "score": 0.9758,
+      "shape": 0.9546,
+      "glyph": 0.9448,
+      "passed": true
+    },
+    {
+      "id": "5-s11",
+      "shop": "椿果桌游",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "椿果桌游",
+      "score": 0.9761,
+      "shape": 0.9583,
+      "glyph": 0.8118,
+      "passed": true
+    },
+    {
+      "id": "5-s11",
+      "shop": "椿果桌游",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "椿果桌游",
+      "score": 0.9753,
+      "shape": 0.9546,
+      "glyph": 0.8146,
+      "passed": true
+    },
+    {
+      "id": "5-s12",
+      "shop": "折光展厅",
+      "test": "front",
+      "offset": 0,
+      "matched": "折光展厅",
+      "score": 0.9736,
+      "shape": 0.9372,
+      "glyph": 0.935,
+      "passed": true
+    },
+    {
+      "id": "5-s12",
+      "shop": "折光展厅",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "折光展厅",
+      "score": 0.9771,
+      "shape": 0.9323,
+      "glyph": 0.9314,
+      "passed": true
+    },
+    {
+      "id": "5-s12",
+      "shop": "折光展厅",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "折光展厅",
+      "score": 0.9761,
+      "shape": 0.9376,
+      "glyph": 0.9358,
+      "passed": true
+    },
+    {
+      "id": "5-s12",
+      "shop": "折光展厅",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "折光展厅",
+      "score": 0.9766,
+      "shape": 0.9403,
+      "glyph": 0.9348,
+      "passed": true
+    },
+    {
+      "id": "5-s13",
+      "shop": "乐谱电台",
+      "test": "front",
+      "offset": 0,
+      "matched": "乐谱电台",
+      "score": 0.9885,
+      "shape": 0.9565,
+      "glyph": 0.9526,
+      "passed": true
+    },
+    {
+      "id": "5-s13",
+      "shop": "乐谱电台",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "乐谱电台",
+      "score": 0.989,
+      "shape": 0.9559,
+      "glyph": 0.953,
+      "passed": true
+    },
+    {
+      "id": "5-s13",
+      "shop": "乐谱电台",
+      "test": "obliqueLeft",
+      "offset": 3.12,
+      "matched": "乐谱电台",
+      "score": 0.9898,
+      "shape": 0.9525,
+      "glyph": 0.9527,
+      "passed": true
+    },
+    {
+      "id": "5-s13",
+      "shop": "乐谱电台",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "乐谱电台",
+      "score": 0.9901,
+      "shape": 0.953,
+      "glyph": 0.953,
+      "passed": true
+    },
+    {
+      "id": "5-s14",
+      "shop": "幻色画材",
+      "test": "front",
+      "offset": 0,
+      "matched": "幻色画材",
+      "score": 0.9839,
+      "shape": 0.9599,
+      "glyph": 0.9612,
+      "passed": true
+    },
+    {
+      "id": "5-s14",
+      "shop": "幻色画材",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "幻色画材",
+      "score": 0.9831,
+      "shape": 0.9572,
+      "glyph": 0.959,
+      "passed": true
+    },
+    {
+      "id": "5-s14",
+      "shop": "幻色画材",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "幻色画材",
+      "score": 0.984,
+      "shape": 0.9571,
+      "glyph": 0.9604,
+      "passed": true
+    },
+    {
+      "id": "5-s14",
+      "shop": "幻色画材",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "幻色画材",
+      "score": 0.9835,
+      "shape": 0.9606,
+      "glyph": 0.9611,
+      "passed": true
+    },
+    {
+      "id": "5-s15",
+      "shop": "木偶剧亭",
+      "test": "front",
+      "offset": 0,
+      "matched": "木偶剧亭",
+      "score": 0.9894,
+      "shape": 0.8876,
+      "glyph": 0.8783,
+      "passed": true
+    },
+    {
+      "id": "5-s15",
+      "shop": "木偶剧亭",
+      "test": "farther",
+      "offset": 2.25,
+      "matched": "木偶剧亭",
+      "score": 0.9886,
+      "shape": 0.9059,
+      "glyph": 0.8758,
+      "passed": true
+    },
+    {
+      "id": "5-s15",
+      "shop": "木偶剧亭",
+      "test": "obliqueLeft",
+      "offset": 3.13,
+      "matched": "木偶剧亭",
+      "score": 0.9902,
+      "shape": 0.9059,
+      "glyph": 0.8805,
+      "passed": true
+    },
+    {
+      "id": "5-s15",
+      "shop": "木偶剧亭",
+      "test": "obliqueRight",
+      "offset": 3.13,
+      "matched": "木偶剧亭",
+      "score": 0.9899,
+      "shape": 0.8954,
+      "glyph": 0.8799,
+      "passed": true
+    }
+  ],
+  "negative": [
+    {
+      "id": "0-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6671,
+      "shape": 0
+    },
+    {
+      "id": "0-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7787,
+      "shape": 0
+    },
+    {
+      "id": "0-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8901,
+      "shape": 0
+    },
+    {
+      "id": "0-s1",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.1751,
+      "shape": 0
+    },
+    {
+      "id": "0-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5935,
+      "shape": 0
+    },
+    {
+      "id": "0-s1",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2963,
+      "shape": 0
+    },
+    {
+      "id": "0-s2",
+      "test": "occluded",
+      "glyph": 0.0855,
+      "matched": null,
+      "score": 0.3598,
+      "shape": 0.5226
+    },
+    {
+      "id": "0-s2",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7823,
+      "shape": 0
+    },
+    {
+      "id": "0-s2",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.593,
+      "shape": 0
+    },
+    {
+      "id": "0-s3",
+      "test": "occluded",
+      "glyph": 0.0878,
+      "matched": null,
+      "score": 0.7574,
+      "shape": 0.5214
+    },
+    {
+      "id": "0-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3477,
+      "shape": 0
+    },
+    {
+      "id": "0-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3268,
+      "shape": 0
+    },
+    {
+      "id": "0-s4",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9594,
+      "shape": 0
+    },
+    {
+      "id": "0-s4",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.808,
+      "shape": 0
+    },
+    {
+      "id": "0-s4",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7909,
+      "shape": 0
+    },
+    {
+      "id": "0-s5",
+      "test": "occluded",
+      "glyph": 0.0532,
+      "matched": null,
+      "score": 0.3077,
+      "shape": -0.0349
+    },
+    {
+      "id": "0-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3733,
+      "shape": 0
+    },
+    {
+      "id": "0-s5",
+      "test": "alternate",
+      "glyph": 0.1525,
+      "matched": null,
+      "score": 0.3087,
+      "shape": 0.5897
+    },
+    {
+      "id": "0-s6",
+      "test": "occluded",
+      "glyph": 0.0725,
+      "matched": null,
+      "score": 0.3534,
+      "shape": 0.5161
+    },
+    {
+      "id": "0-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.844,
+      "shape": 0
+    },
+    {
+      "id": "0-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9234,
+      "shape": 0
+    },
+    {
+      "id": "0-s7",
+      "test": "occluded",
+      "glyph": 0.0535,
+      "matched": null,
+      "score": 0.6677,
+      "shape": 0.5249
+    },
+    {
+      "id": "0-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4372,
+      "shape": 0
+    },
+    {
+      "id": "0-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5085,
+      "shape": 0
+    },
+    {
+      "id": "0-s8",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7127,
+      "shape": 0
+    },
+    {
+      "id": "0-s8",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6481,
+      "shape": 0
+    },
+    {
+      "id": "0-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8499,
+      "shape": 0
+    },
+    {
+      "id": "0-s9",
+      "test": "occluded",
+      "glyph": 0.3745,
+      "matched": null,
+      "score": 0.2962,
+      "shape": 0.4327
+    },
+    {
+      "id": "0-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.844,
+      "shape": 0
+    },
+    {
+      "id": "0-s9",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6228,
+      "shape": 0
+    },
+    {
+      "id": "0-s10",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4599,
+      "shape": 0
+    },
+    {
+      "id": "0-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9312,
+      "shape": 0
+    },
+    {
+      "id": "0-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8541,
+      "shape": 0
+    },
+    {
+      "id": "0-s11",
+      "test": "occluded",
+      "glyph": 0.0813,
+      "matched": null,
+      "score": 0.9735,
+      "shape": 0.5453
+    },
+    {
+      "id": "0-s11",
+      "test": "unseen",
+      "glyph": 0.0864,
+      "matched": null,
+      "score": 0.2022,
+      "shape": 0.5897
+    },
+    {
+      "id": "0-s11",
+      "test": "alternate",
+      "glyph": 0.0903,
+      "matched": null,
+      "score": 0.2152,
+      "shape": 0.575
+    },
+    {
+      "id": "0-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8146,
+      "shape": 0
+    },
+    {
+      "id": "0-s12",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6261,
+      "shape": 0
+    },
+    {
+      "id": "0-s12",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6086,
+      "shape": 0
+    },
+    {
+      "id": "0-s13",
+      "test": "occluded",
+      "glyph": 0.1149,
+      "matched": null,
+      "score": 0.3452,
+      "shape": 0.575
+    },
+    {
+      "id": "0-s13",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8948,
+      "shape": 0
+    },
+    {
+      "id": "0-s13",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.843,
+      "shape": 0
+    },
+    {
+      "id": "0-s14",
+      "test": "occluded",
+      "glyph": 0.1058,
+      "matched": null,
+      "score": 0.6635,
+      "shape": 0.5125
+    },
+    {
+      "id": "0-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5901,
+      "shape": 0
+    },
+    {
+      "id": "0-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7619,
+      "shape": 0
+    },
+    {
+      "id": "0-s15",
+      "test": "occluded",
+      "glyph": 0.0921,
+      "matched": null,
+      "score": 0.9153,
+      "shape": 0.5731
+    },
+    {
+      "id": "0-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6487,
+      "shape": 0
+    },
+    {
+      "id": "0-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.698,
+      "shape": 0
+    },
+    {
+      "id": "1-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8756,
+      "shape": 0
+    },
+    {
+      "id": "1-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7111,
+      "shape": 0
+    },
+    {
+      "id": "1-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8814,
+      "shape": 0
+    },
+    {
+      "id": "1-s1",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2971,
+      "shape": 0
+    },
+    {
+      "id": "1-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9414,
+      "shape": 0
+    },
+    {
+      "id": "1-s1",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8423,
+      "shape": 0
+    },
+    {
+      "id": "1-s2",
+      "test": "occluded",
+      "glyph": 0.0577,
+      "matched": null,
+      "score": 0.5966,
+      "shape": 0.5484
+    },
+    {
+      "id": "1-s2",
+      "test": "unseen",
+      "glyph": 0.0524,
+      "matched": null,
+      "score": 0.5655,
+      "shape": 0.2449
+    },
+    {
+      "id": "1-s2",
+      "test": "alternate",
+      "glyph": 0.0513,
+      "matched": null,
+      "score": 0.5084,
+      "shape": 0.2381
+    },
+    {
+      "id": "1-s3",
+      "test": "occluded",
+      "glyph": 0.063,
+      "matched": null,
+      "score": 0.6107,
+      "shape": 0.528
+    },
+    {
+      "id": "1-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8468,
+      "shape": 0
+    },
+    {
+      "id": "1-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8332,
+      "shape": 0
+    },
+    {
+      "id": "1-s4",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2833,
+      "shape": 0
+    },
+    {
+      "id": "1-s4",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.546,
+      "shape": 0
+    },
+    {
+      "id": "1-s4",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5077,
+      "shape": 0
+    },
+    {
+      "id": "1-s5",
+      "test": "occluded",
+      "glyph": 0.0537,
+      "matched": null,
+      "score": 0.4284,
+      "shape": 0.322
+    },
+    {
+      "id": "1-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6082,
+      "shape": 0
+    },
+    {
+      "id": "1-s5",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5161,
+      "shape": 0
+    },
+    {
+      "id": "1-s6",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4278,
+      "shape": 0
+    },
+    {
+      "id": "1-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8773,
+      "shape": 0
+    },
+    {
+      "id": "1-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9411,
+      "shape": 0
+    },
+    {
+      "id": "1-s7",
+      "test": "occluded",
+      "glyph": 0.0992,
+      "matched": null,
+      "score": 0.699,
+      "shape": 0.5141
+    },
+    {
+      "id": "1-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8793,
+      "shape": 0
+    },
+    {
+      "id": "1-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8954,
+      "shape": 0
+    },
+    {
+      "id": "1-s8",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9532,
+      "shape": 0
+    },
+    {
+      "id": "1-s8",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6775,
+      "shape": 0
+    },
+    {
+      "id": "1-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8325,
+      "shape": 0
+    },
+    {
+      "id": "1-s9",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7494,
+      "shape": 0
+    },
+    {
+      "id": "1-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8884,
+      "shape": 0
+    },
+    {
+      "id": "1-s9",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6967,
+      "shape": 0
+    },
+    {
+      "id": "1-s10",
+      "test": "occluded",
+      "glyph": 0.0855,
+      "matched": null,
+      "score": 0.3598,
+      "shape": 0.5226
+    },
+    {
+      "id": "1-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7823,
+      "shape": 0
+    },
+    {
+      "id": "1-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.593,
+      "shape": 0
+    },
+    {
+      "id": "1-s11",
+      "test": "occluded",
+      "glyph": 0.0695,
+      "matched": null,
+      "score": 0.869,
+      "shape": 0.5292
+    },
+    {
+      "id": "1-s11",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2237,
+      "shape": 0
+    },
+    {
+      "id": "1-s11",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2495,
+      "shape": 0
+    },
+    {
+      "id": "1-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6037,
+      "shape": 0
+    },
+    {
+      "id": "1-s12",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2675,
+      "shape": 0
+    },
+    {
+      "id": "1-s12",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2723,
+      "shape": 0
+    },
+    {
+      "id": "1-s13",
+      "test": "occluded",
+      "glyph": 0.3214,
+      "matched": null,
+      "score": 0.1916,
+      "shape": 0.4722
+    },
+    {
+      "id": "1-s13",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8474,
+      "shape": 0
+    },
+    {
+      "id": "1-s13",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7775,
+      "shape": 0
+    },
+    {
+      "id": "1-s14",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3194,
+      "shape": 0
+    },
+    {
+      "id": "1-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6771,
+      "shape": 0
+    },
+    {
+      "id": "1-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8194,
+      "shape": 0
+    },
+    {
+      "id": "1-s15",
+      "test": "occluded",
+      "glyph": 0.0937,
+      "matched": null,
+      "score": 0.6887,
+      "shape": 0.5647
+    },
+    {
+      "id": "1-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5916,
+      "shape": 0
+    },
+    {
+      "id": "1-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6432,
+      "shape": 0
+    },
+    {
+      "id": "2-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9508,
+      "shape": 0
+    },
+    {
+      "id": "2-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4365,
+      "shape": 0
+    },
+    {
+      "id": "2-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6073,
+      "shape": 0
+    },
+    {
+      "id": "2-s1",
+      "test": "occluded",
+      "glyph": 0.1009,
+      "matched": null,
+      "score": 0.1595,
+      "shape": 0.0026
+    },
+    {
+      "id": "2-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2894,
+      "shape": 0
+    },
+    {
+      "id": "2-s1",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.1132,
+      "shape": 0
+    },
+    {
+      "id": "2-s2",
+      "test": "occluded",
+      "glyph": 0.0634,
+      "matched": null,
+      "score": 0.5372,
+      "shape": 0.554
+    },
+    {
+      "id": "2-s2",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3082,
+      "shape": 0
+    },
+    {
+      "id": "2-s2",
+      "test": "alternate",
+      "glyph": 0.138,
+      "matched": null,
+      "score": 0.2615,
+      "shape": 0.6206
+    },
+    {
+      "id": "2-s3",
+      "test": "occluded",
+      "glyph": 0.0659,
+      "matched": null,
+      "score": 0.7321,
+      "shape": 0.4936
+    },
+    {
+      "id": "2-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6922,
+      "shape": 0
+    },
+    {
+      "id": "2-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7241,
+      "shape": 0
+    },
+    {
+      "id": "2-s4",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.61,
+      "shape": 0
+    },
+    {
+      "id": "2-s4",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6213,
+      "shape": 0
+    },
+    {
+      "id": "2-s4",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6176,
+      "shape": 0
+    },
+    {
+      "id": "2-s5",
+      "test": "occluded",
+      "glyph": 0.1114,
+      "matched": null,
+      "score": 0.1817,
+      "shape": 0.3712
+    },
+    {
+      "id": "2-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6659,
+      "shape": 0
+    },
+    {
+      "id": "2-s5",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5854,
+      "shape": 0
+    },
+    {
+      "id": "2-s6",
+      "test": "occluded",
+      "glyph": 0.0748,
+      "matched": null,
+      "score": 0.4012,
+      "shape": 0.4725
+    },
+    {
+      "id": "2-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9509,
+      "shape": 0
+    },
+    {
+      "id": "2-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9779,
+      "shape": 0
+    },
+    {
+      "id": "2-s7",
+      "test": "occluded",
+      "glyph": 0.0735,
+      "matched": null,
+      "score": 0.9245,
+      "shape": 0.5403
+    },
+    {
+      "id": "2-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2564,
+      "shape": 0
+    },
+    {
+      "id": "2-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3102,
+      "shape": 0
+    },
+    {
+      "id": "2-s8",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3548,
+      "shape": 0
+    },
+    {
+      "id": "2-s8",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.1951,
+      "shape": 0
+    },
+    {
+      "id": "2-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3801,
+      "shape": 0
+    },
+    {
+      "id": "2-s9",
+      "test": "occluded",
+      "glyph": 0.0258,
+      "matched": null,
+      "score": 0.1282,
+      "shape": 0.1797
+    },
+    {
+      "id": "2-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2836,
+      "shape": 0
+    },
+    {
+      "id": "2-s9",
+      "test": "alternate",
+      "glyph": 0.0875,
+      "matched": null,
+      "score": 0.1301,
+      "shape": 0.5334
+    },
+    {
+      "id": "2-s10",
+      "test": "occluded",
+      "glyph": 0.063,
+      "matched": null,
+      "score": 0.3827,
+      "shape": 0.5574
+    },
+    {
+      "id": "2-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8413,
+      "shape": 0
+    },
+    {
+      "id": "2-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6815,
+      "shape": 0
+    },
+    {
+      "id": "2-s11",
+      "test": "occluded",
+      "glyph": 0.081,
+      "matched": null,
+      "score": 0.5689,
+      "shape": 0.5392
+    },
+    {
+      "id": "2-s11",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3114,
+      "shape": 0
+    },
+    {
+      "id": "2-s11",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.284,
+      "shape": 0
+    },
+    {
+      "id": "2-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2419,
+      "shape": 0
+    },
+    {
+      "id": "2-s12",
+      "test": "unseen",
+      "glyph": 0.1157,
+      "matched": null,
+      "score": 0.1255,
+      "shape": 0.485
+    },
+    {
+      "id": "2-s12",
+      "test": "alternate",
+      "glyph": 0.1555,
+      "matched": null,
+      "score": 0.1169,
+      "shape": 0.5565
+    },
+    {
+      "id": "2-s13",
+      "test": "occluded",
+      "glyph": 0.1752,
+      "matched": null,
+      "score": 0.1606,
+      "shape": 0.0269
+    },
+    {
+      "id": "2-s13",
+      "test": "unseen",
+      "glyph": 0.1478,
+      "matched": null,
+      "score": 0.1978,
+      "shape": 0.4569
+    },
+    {
+      "id": "2-s13",
+      "test": "alternate",
+      "glyph": 0.1072,
+      "matched": null,
+      "score": 0.1275,
+      "shape": 0.4541
+    },
+    {
+      "id": "2-s14",
+      "test": "occluded",
+      "glyph": 0.0723,
+      "matched": null,
+      "score": 0.8181,
+      "shape": 0.5487
+    },
+    {
+      "id": "2-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6088,
+      "shape": 0
+    },
+    {
+      "id": "2-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7661,
+      "shape": 0
+    },
+    {
+      "id": "2-s15",
+      "test": "occluded",
+      "glyph": 0.0544,
+      "matched": null,
+      "score": 0.8639,
+      "shape": 0.4978
+    },
+    {
+      "id": "2-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4025,
+      "shape": 0
+    },
+    {
+      "id": "2-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4576,
+      "shape": 0
+    },
+    {
+      "id": "3-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8625,
+      "shape": 0
+    },
+    {
+      "id": "3-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8418,
+      "shape": 0
+    },
+    {
+      "id": "3-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9082,
+      "shape": 0
+    },
+    {
+      "id": "3-s1",
+      "test": "occluded",
+      "glyph": 0.0705,
+      "matched": null,
+      "score": 0.4884,
+      "shape": 0.312
+    },
+    {
+      "id": "3-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5535,
+      "shape": 0
+    },
+    {
+      "id": "3-s1",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2891,
+      "shape": 0
+    },
+    {
+      "id": "3-s2",
+      "test": "occluded",
+      "glyph": 0.1929,
+      "matched": null,
+      "score": 0.4067,
+      "shape": 0.5274
+    },
+    {
+      "id": "3-s2",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6689,
+      "shape": 0
+    },
+    {
+      "id": "3-s2",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4876,
+      "shape": 0
+    },
+    {
+      "id": "3-s3",
+      "test": "occluded",
+      "glyph": 0.0846,
+      "matched": null,
+      "score": 0.3419,
+      "shape": 0.5195
+    },
+    {
+      "id": "3-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7955,
+      "shape": 0
+    },
+    {
+      "id": "3-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7695,
+      "shape": 0
+    },
+    {
+      "id": "3-s4",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7569,
+      "shape": 0
+    },
+    {
+      "id": "3-s4",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7939,
+      "shape": 0
+    },
+    {
+      "id": "3-s4",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7728,
+      "shape": 0
+    },
+    {
+      "id": "3-s5",
+      "test": "occluded",
+      "glyph": 0.0756,
+      "matched": null,
+      "score": 0.1706,
+      "shape": 0.2277
+    },
+    {
+      "id": "3-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2536,
+      "shape": 0
+    },
+    {
+      "id": "3-s5",
+      "test": "alternate",
+      "glyph": 0.1529,
+      "matched": null,
+      "score": 0.2387,
+      "shape": 0.5897
+    },
+    {
+      "id": "3-s6",
+      "test": "occluded",
+      "glyph": 0.0705,
+      "matched": null,
+      "score": 0.4548,
+      "shape": 0.5107
+    },
+    {
+      "id": "3-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8184,
+      "shape": 0
+    },
+    {
+      "id": "3-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9147,
+      "shape": 0
+    },
+    {
+      "id": "3-s7",
+      "test": "occluded",
+      "glyph": 0.1936,
+      "matched": null,
+      "score": 0.504,
+      "shape": 0.5339
+    },
+    {
+      "id": "3-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6054,
+      "shape": 0
+    },
+    {
+      "id": "3-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5734,
+      "shape": 0
+    },
+    {
+      "id": "3-s8",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9025,
+      "shape": 0
+    },
+    {
+      "id": "3-s8",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7345,
+      "shape": 0
+    },
+    {
+      "id": "3-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9064,
+      "shape": 0
+    },
+    {
+      "id": "3-s9",
+      "test": "occluded",
+      "glyph": 0.1223,
+      "matched": null,
+      "score": 0.1568,
+      "shape": 0.2753
+    },
+    {
+      "id": "3-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7941,
+      "shape": 0
+    },
+    {
+      "id": "3-s9",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5379,
+      "shape": 0
+    },
+    {
+      "id": "3-s10",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4006,
+      "shape": 0
+    },
+    {
+      "id": "3-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9283,
+      "shape": 0
+    },
+    {
+      "id": "3-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8317,
+      "shape": 0
+    },
+    {
+      "id": "3-s11",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4889,
+      "shape": 0
+    },
+    {
+      "id": "3-s11",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9006,
+      "shape": 0
+    },
+    {
+      "id": "3-s11",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.892,
+      "shape": 0
+    },
+    {
+      "id": "3-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5927,
+      "shape": 0
+    },
+    {
+      "id": "3-s12",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4714,
+      "shape": 0
+    },
+    {
+      "id": "3-s12",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4525,
+      "shape": 0
+    },
+    {
+      "id": "3-s13",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2973,
+      "shape": 0
+    },
+    {
+      "id": "3-s13",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9403,
+      "shape": 0
+    },
+    {
+      "id": "3-s13",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9055,
+      "shape": 0
+    },
+    {
+      "id": "3-s14",
+      "test": "occluded",
+      "glyph": 0.0928,
+      "matched": null,
+      "score": 0.5212,
+      "shape": 0.5605
+    },
+    {
+      "id": "3-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5461,
+      "shape": 0
+    },
+    {
+      "id": "3-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7264,
+      "shape": 0
+    },
+    {
+      "id": "3-s15",
+      "test": "occluded",
+      "glyph": 0.0724,
+      "matched": null,
+      "score": 0.3971,
+      "shape": 0.4901
+    },
+    {
+      "id": "3-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7367,
+      "shape": 0
+    },
+    {
+      "id": "3-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7032,
+      "shape": 0
+    },
+    {
+      "id": "4-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9514,
+      "shape": 0
+    },
+    {
+      "id": "4-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.935,
+      "shape": 0
+    },
+    {
+      "id": "4-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9489,
+      "shape": 0
+    },
+    {
+      "id": "4-s1",
+      "test": "occluded",
+      "glyph": 0.144,
+      "matched": null,
+      "score": 0.1015,
+      "shape": 0.3525
+    },
+    {
+      "id": "4-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3647,
+      "shape": 0
+    },
+    {
+      "id": "4-s1",
+      "test": "alternate",
+      "glyph": 0.0866,
+      "matched": null,
+      "score": 0.1966,
+      "shape": 0.5955
+    },
+    {
+      "id": "4-s2",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.49,
+      "shape": 0
+    },
+    {
+      "id": "4-s2",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8063,
+      "shape": 0
+    },
+    {
+      "id": "4-s2",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6616,
+      "shape": 0
+    },
+    {
+      "id": "4-s3",
+      "test": "occluded",
+      "glyph": 0.0707,
+      "matched": null,
+      "score": 0.745,
+      "shape": 0.5339
+    },
+    {
+      "id": "4-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6253,
+      "shape": 0
+    },
+    {
+      "id": "4-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6046,
+      "shape": 0
+    },
+    {
+      "id": "4-s4",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9786,
+      "shape": 0
+    },
+    {
+      "id": "4-s4",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9212,
+      "shape": 0
+    },
+    {
+      "id": "4-s4",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8852,
+      "shape": 0
+    },
+    {
+      "id": "4-s5",
+      "test": "occluded",
+      "glyph": 0.1566,
+      "matched": null,
+      "score": 0.1324,
+      "shape": 0.3826
+    },
+    {
+      "id": "4-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7944,
+      "shape": 0
+    },
+    {
+      "id": "4-s5",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7236,
+      "shape": 0
+    },
+    {
+      "id": "4-s6",
+      "test": "occluded",
+      "glyph": 0.0857,
+      "matched": null,
+      "score": 0.7395,
+      "shape": 0.5627
+    },
+    {
+      "id": "4-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5302,
+      "shape": 0
+    },
+    {
+      "id": "4-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7118,
+      "shape": 0
+    },
+    {
+      "id": "4-s7",
+      "test": "occluded",
+      "glyph": 0.0999,
+      "matched": null,
+      "score": 0.8093,
+      "shape": 0.4986
+    },
+    {
+      "id": "4-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7689,
+      "shape": 0
+    },
+    {
+      "id": "4-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7891,
+      "shape": 0
+    },
+    {
+      "id": "4-s8",
+      "test": "occluded",
+      "glyph": 0.0801,
+      "matched": null,
+      "score": 0.4576,
+      "shape": 0.5197
+    },
+    {
+      "id": "4-s8",
+      "test": "unseen",
+      "glyph": 0.0848,
+      "matched": null,
+      "score": 0.207,
+      "shape": 0.5845
+    },
+    {
+      "id": "4-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3359,
+      "shape": 0
+    },
+    {
+      "id": "4-s9",
+      "test": "occluded",
+      "glyph": 0.1033,
+      "matched": null,
+      "score": 0.298,
+      "shape": 0.461
+    },
+    {
+      "id": "4-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9486,
+      "shape": 0
+    },
+    {
+      "id": "4-s9",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8298,
+      "shape": 0
+    },
+    {
+      "id": "4-s10",
+      "test": "occluded",
+      "glyph": 0.0858,
+      "matched": null,
+      "score": 0.6869,
+      "shape": 0.5233
+    },
+    {
+      "id": "4-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7292,
+      "shape": 0
+    },
+    {
+      "id": "4-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5468,
+      "shape": 0
+    },
+    {
+      "id": "4-s11",
+      "test": "occluded",
+      "glyph": 0.113,
+      "matched": null,
+      "score": 0.9805,
+      "shape": 0.5009
+    },
+    {
+      "id": "4-s11",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2323,
+      "shape": 0
+    },
+    {
+      "id": "4-s11",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2333,
+      "shape": 0
+    },
+    {
+      "id": "4-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9802,
+      "shape": 0
+    },
+    {
+      "id": "4-s12",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9462,
+      "shape": 0
+    },
+    {
+      "id": "4-s12",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.941,
+      "shape": 0
+    },
+    {
+      "id": "4-s13",
+      "test": "occluded",
+      "glyph": 0.1285,
+      "matched": null,
+      "score": 0.4276,
+      "shape": 0.5929
+    },
+    {
+      "id": "4-s13",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9271,
+      "shape": 0
+    },
+    {
+      "id": "4-s13",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8854,
+      "shape": 0
+    },
+    {
+      "id": "4-s14",
+      "test": "occluded",
+      "glyph": 0.1018,
+      "matched": null,
+      "score": 0.3432,
+      "shape": 0.5188
+    },
+    {
+      "id": "4-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5954,
+      "shape": 0
+    },
+    {
+      "id": "4-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7735,
+      "shape": 0
+    },
+    {
+      "id": "4-s15",
+      "test": "occluded",
+      "glyph": 0.0737,
+      "matched": null,
+      "score": 0.6325,
+      "shape": 0.5115
+    },
+    {
+      "id": "4-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9028,
+      "shape": 0
+    },
+    {
+      "id": "4-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8964,
+      "shape": 0
+    },
+    {
+      "id": "5-s0",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6497,
+      "shape": 0
+    },
+    {
+      "id": "5-s0",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8236,
+      "shape": 0
+    },
+    {
+      "id": "5-s0",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9254,
+      "shape": 0
+    },
+    {
+      "id": "5-s1",
+      "test": "occluded",
+      "glyph": 0.0637,
+      "matched": null,
+      "score": 0.3596,
+      "shape": 0.178
+    },
+    {
+      "id": "5-s1",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.272,
+      "shape": 0
+    },
+    {
+      "id": "5-s1",
+      "test": "alternate",
+      "glyph": 0.0787,
+      "matched": null,
+      "score": 0.131,
+      "shape": 0.502
+    },
+    {
+      "id": "5-s2",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.9702,
+      "shape": 0
+    },
+    {
+      "id": "5-s2",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8252,
+      "shape": 0
+    },
+    {
+      "id": "5-s2",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7819,
+      "shape": 0
+    },
+    {
+      "id": "5-s3",
+      "test": "occluded",
+      "glyph": 0.0996,
+      "matched": null,
+      "score": 0.4429,
+      "shape": 0.4774
+    },
+    {
+      "id": "5-s3",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6814,
+      "shape": 0
+    },
+    {
+      "id": "5-s3",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5994,
+      "shape": 0
+    },
+    {
+      "id": "5-s4",
+      "test": "occluded",
+      "glyph": 0.0476,
+      "matched": null,
+      "score": 0.2698,
+      "shape": 0.5512
+    },
+    {
+      "id": "5-s4",
+      "test": "unseen",
+      "glyph": 0.2038,
+      "matched": null,
+      "score": 0.1431,
+      "shape": 0.5813
+    },
+    {
+      "id": "5-s4",
+      "test": "alternate",
+      "glyph": 0.091,
+      "matched": null,
+      "score": 0.131,
+      "shape": 0.5579
+    },
+    {
+      "id": "5-s5",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5111,
+      "shape": 0
+    },
+    {
+      "id": "5-s5",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7342,
+      "shape": 0
+    },
+    {
+      "id": "5-s5",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6205,
+      "shape": 0
+    },
+    {
+      "id": "5-s6",
+      "test": "occluded",
+      "glyph": 0.155,
+      "matched": null,
+      "score": 0.9771,
+      "shape": 0.5595
+    },
+    {
+      "id": "5-s6",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3166,
+      "shape": 0
+    },
+    {
+      "id": "5-s6",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.527,
+      "shape": 0
+    },
+    {
+      "id": "5-s7",
+      "test": "occluded",
+      "glyph": 0.0622,
+      "matched": null,
+      "score": 0.8055,
+      "shape": 0.5204
+    },
+    {
+      "id": "5-s7",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5971,
+      "shape": 0
+    },
+    {
+      "id": "5-s7",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5938,
+      "shape": 0
+    },
+    {
+      "id": "5-s8",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.845,
+      "shape": 0
+    },
+    {
+      "id": "5-s8",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5166,
+      "shape": 0
+    },
+    {
+      "id": "5-s8",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7214,
+      "shape": 0
+    },
+    {
+      "id": "5-s9",
+      "test": "occluded",
+      "glyph": 0.2182,
+      "matched": null,
+      "score": 0.3439,
+      "shape": 0.6293
+    },
+    {
+      "id": "5-s9",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7325,
+      "shape": 0
+    },
+    {
+      "id": "5-s9",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4429,
+      "shape": 0
+    },
+    {
+      "id": "5-s10",
+      "test": "occluded",
+      "glyph": 0.1554,
+      "matched": null,
+      "score": 0.7769,
+      "shape": 0.5489
+    },
+    {
+      "id": "5-s10",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7611,
+      "shape": 0
+    },
+    {
+      "id": "5-s10",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5869,
+      "shape": 0
+    },
+    {
+      "id": "5-s11",
+      "test": "occluded",
+      "glyph": 0.0961,
+      "matched": null,
+      "score": 0.4726,
+      "shape": 0.5274
+    },
+    {
+      "id": "5-s11",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5616,
+      "shape": 0
+    },
+    {
+      "id": "5-s11",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.5361,
+      "shape": 0
+    },
+    {
+      "id": "5-s12",
+      "test": "occluded",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.3606,
+      "shape": 0
+    },
+    {
+      "id": "5-s12",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2885,
+      "shape": 0
+    },
+    {
+      "id": "5-s12",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.2761,
+      "shape": 0
+    },
+    {
+      "id": "5-s13",
+      "test": "occluded",
+      "glyph": 0.067,
+      "matched": null,
+      "score": 0.4087,
+      "shape": 0.1721
+    },
+    {
+      "id": "5-s13",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.6,
+      "shape": 0
+    },
+    {
+      "id": "5-s13",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.4694,
+      "shape": 0
+    },
+    {
+      "id": "5-s14",
+      "test": "occluded",
+      "glyph": 0.062,
+      "matched": null,
+      "score": 0.306,
+      "shape": 0.536
+    },
+    {
+      "id": "5-s14",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7124,
+      "shape": 0
+    },
+    {
+      "id": "5-s14",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.8485,
+      "shape": 0
+    },
+    {
+      "id": "5-s15",
+      "test": "occluded",
+      "glyph": 0.0644,
+      "matched": null,
+      "score": 0.7645,
+      "shape": 0.5438
+    },
+    {
+      "id": "5-s15",
+      "test": "unseen",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7736,
+      "shape": 0
+    },
+    {
+      "id": "5-s15",
+      "test": "alternate",
+      "glyph": 0,
+      "matched": null,
+      "score": 0.7993,
+      "shape": 0
+    }
+  ]
+}

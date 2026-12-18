@@ -1,0 +1,42 @@
+{
+  "source": "FLEURS cmn_hans_cn test (CC BY 4.0, https://huggingface.co/datasets/google/fleurs) as background. Same 74 synthetic Mandarin commands per group.",
+  "manifest": {
+    "audio": "09d19ad18f5d7e91076880807e866cd16abd924c7052b55f71cdae91714fc166",
+    "text": "5734461648f816181d7dab5fc79204b18c4b9bc2cd5138225b25c72d18385d21"
+  },
+  "model": "sherpa-onnx-paraformer-zh-2023-09-14 INT8 + Silero VAD 5.1.2, WebAssembly",
+  "method": "The first 12 test clips of at least 18 s in archive order form two sets of six simultaneous recordings. Normalize their RMS separately, mix deterministic offsets at 10 dB over the original command, and continue them for two seconds after the file ends. No zero padding. Count results before window end only. All exact scores include non-endpoints as misses. No microphone, acoustic echo cancellation, room impulse response or real venue noise.",
+  "measures": "vadOnly and ended count automatic endpoints without and with the extra level rule. assisted counts triggers by that rule. tooEarly checks the known trailing break only. assistedOnBackgroundAlone checks the added rule only. scaled counts mixtures reduced to avoid clipping. The last two measures do not test speaker identification.",
+  "limitations": "Group one and the read speech guard were used in development. The second group reuses the commands with different background clips. These are synthetic stress tests.",
+  "readSpeechGuard": {
+    "eligible": 749,
+    "additionalEndpoints": 0,
+    "method": "FLEURS test clips up to 15 seconds, followed by 1.5 seconds of silence. Count new-rule endpoints that occur before the original VAD would have stopped."
+  },
+  "rounds": [
+    {
+      "set": 1,
+      "total": 74,
+      "vadOnly": 0,
+      "ended": 65,
+      "assisted": 65,
+      "raw": 43,
+      "draft": 49,
+      "tooEarly": 0,
+      "assistedOnBackgroundAlone": 0,
+      "scaled": 0
+    },
+    {
+      "set": 2,
+      "total": 74,
+      "vadOnly": 0,
+      "ended": 69,
+      "assisted": 69,
+      "raw": 52,
+      "draft": 55,
+      "tooEarly": 0,
+      "assistedOnBackgroundAlone": 0,
+      "scaled": 0
+    }
+  ]
+}

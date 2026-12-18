@@ -1,0 +1,49 @@
+{
+  "dataset": "FLEURS, cmn_hans_cn, test, CC BY 4.0",
+  "source": "https://huggingface.co/datasets/google/fleurs/tree/main/data/cmn_hans_cn",
+  "paper": "https://arxiv.org/abs/2205.12446",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "model": "sherpa-onnx-paraformer-zh-2023-09-14 (INT8)",
+  "runtime": "@sherpaw/asr and @sherpaw/vad 0.3.0 (WebAssembly)",
+  "method": "Full reference-bounded clips, unmodified ASR output. NFKC, lowercase, keep letters and numbers. No numeric conversion, spelling correction or text rewriting. CER uses total character edits divided by total reference code points.",
+  "limitations": "Read speech. No device, venue, conversational noise, route parsing or user confirmation. Cannot establish whether upstream pretraining contained overlapping material.",
+  "all": {
+    "clips": 945,
+    "exact": 338,
+    "changes": 3498,
+    "characters": 35655,
+    "seconds": 11065.18,
+    "cerPercent": 9.81
+  },
+  "hanOnlyReference": {
+    "clips": 654,
+    "exact": 334,
+    "changes": 665,
+    "characters": 22221,
+    "seconds": 7241.08,
+    "cerPercent": 2.99
+  },
+  "atMost15Seconds": {
+    "clips": 749,
+    "exact": 292,
+    "changes": 2224,
+    "characters": 25176,
+    "seconds": 7549.34,
+    "cerPercent": 8.83
+  },
+  "vad": {
+    "eligible": 749,
+    "detected": 749,
+    "ended": 749,
+    "method": "Separate endpoint check. Clips up to 15 seconds plus 1.5 s of zero padding. Detecting an endpoint does not verify its boundary or the transcription."
+  },
+  "manifest": {
+    "audio": "09d19ad18f5d7e91076880807e866cd16abd924c7052b55f71cdae91714fc166",
+    "text": "5734461648f816181d7dab5fc79204b18c4b9bc2cd5138225b25c72d18385d21"
+  },
+  "files": {
+    "tokens.txt": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6",
+    "model.int8.onnx": "f36a0433bcf096bd6d6f11b80a3ac8bed110bdca632fe0d731df8d1a84475945",
+    "silero_v5.onnx": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "destinations": 216,
+  "policies": 3,
+  "pairs": 139968,
+  "rides": 116628,
+  "comparisons": 1572,
+  "longestSeconds": 126.19,
+  "completed": 648
+}

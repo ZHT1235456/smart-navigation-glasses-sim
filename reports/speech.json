@@ -1,0 +1,781 @@
+{
+  "source": "zh-CN offline synthesis, development phrases",
+  "total": 80,
+  "exact": 76,
+  "sameIntent": 77,
+  "needsChoice": 4,
+  "wrongActionWithoutChoice": 0,
+  "unrelated": 16,
+  "unrelatedRoutes": 0,
+  "unrelatedChanges": 0,
+  "rows": [
+    {
+      "text": "去二楼书店",
+      "heard": "去二楼书店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|fast|"
+    },
+    {
+      "text": "带我回刚才那家咖啡店",
+      "heard": "带我回刚才那家咖啡店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "去最近的洗手间",
+      "heard": "去最近的洗手间",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-wc|fast|"
+    },
+    {
+      "text": "带我去五楼电影院，不走扶梯",
+      "heard": "带我去五楼电影院不走扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|5-s2|lift|"
+    },
+    {
+      "text": "我现在在哪里",
+      "heard": "我现在在哪里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|||"
+    },
+    {
+      "text": "去雾铃咖啡",
+      "heard": "去雾铃咖啡",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "带我回南门",
+      "heard": "带我回南门",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-gate|fast|"
+    },
+    {
+      "text": "暂停导航",
+      "heard": "暂停导航",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "pause|||"
+    },
+    {
+      "text": "去四楼吃火锅",
+      "heard": "去四楼吃火锅",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|4-s0,4-s2"
+    },
+    {
+      "text": "原路返回",
+      "heard": "原路返回",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "back||fast|"
+    },
+    {
+      "text": "我刚去的绿色门头咖啡馆",
+      "heard": "我刚去的绿色门头咖啡馆",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "请带我去五楼的星栈影城",
+      "heard": "请带我去五楼的星栈影城",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|5-s2|fast|"
+    },
+    {
+      "text": "我想喝拿铁",
+      "heard": "我想喝拿铁",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|1-s11,1-s3,2-s10,5-s9"
+    },
+    {
+      "text": "领我回之前去过的面包店",
+      "heard": "领我回之前去过的面包店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|0-s0|fast|"
+    },
+    {
+      "text": "请告诉我最近的洗手间在哪里",
+      "heard": "请告诉我最近的洗手间在哪里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|1-wc|fast|"
+    },
+    {
+      "text": "带我回二楼的书店",
+      "heard": "带我回二楼的书店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|fast|"
+    },
+    {
+      "text": "去花艺展廊",
+      "heard": "去花艺展廊",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-display12|fast|"
+    },
+    {
+      "text": "去一楼雾铃咖啡",
+      "heard": "去一楼雾铃咖啡",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "去二楼书店，不走扶梯",
+      "heard": "去二楼书店不走扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|lift|"
+    },
+    {
+      "text": "上次喝咖啡的那家店在几楼",
+      "heard": "上次喝咖啡的那家店在几楼",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|1-s3|fast|"
+    },
+    {
+      "text": "带我过去",
+      "heard": "带我过去",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "刚才喝咖啡的地方在哪一层",
+      "heard": "刚才喝咖啡的地方在哪一层",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|1-s3|fast|"
+    },
+    {
+      "text": "我想喝咖啡",
+      "heard": "我想喝咖啡",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|1-s11,1-s3,2-s10,5-s9"
+    },
+    {
+      "text": "二楼那家",
+      "heard": "二楼那家",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s10|fast|"
+    },
+    {
+      "text": "上次看书的地方在哪里",
+      "heard": "上次看书的地方在哪里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|2-s6|fast|"
+    },
+    {
+      "text": "去最近的卫生间",
+      "heard": "去最近的卫生间",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-wc|fast|"
+    },
+    {
+      "text": "刚才去过的那家店叫什么名字",
+      "heard": "刚才去过的那家店叫什么名字",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|1-s3|fast|"
+    },
+    {
+      "text": "回上次去过的绿色招牌咖啡店",
+      "heard": "回上次去过的绿色招牌咖啡店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "我不想坐扶梯",
+      "heard": "我不想坐扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "policy||lift|"
+    },
+    {
+      "text": "我要到地下的超市去",
+      "heard": "我要到地下的超市去",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|0-s8|fast|"
+    },
+    {
+      "text": "带我去离这儿最近的洗手间",
+      "heard": "带我去离这儿最近的洗手间",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-wc|fast|"
+    },
+    {
+      "text": "我想看电影",
+      "heard": "我想看电影",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|5-s2|fast|"
+    },
+    {
+      "text": "带我去三楼的玩具店",
+      "heard": "带我去三楼的玩具店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|3-s2,3-s3,3-s4,3-s8"
+    },
+    {
+      "text": "回到刚才的书店",
+      "heard": "回到刚才的书店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|fast|"
+    },
+    {
+      "text": "导航到最近的咖啡店",
+      "heard": "导航到最近的咖啡店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s11|fast|"
+    },
+    {
+      "text": "我想找个地方坐一坐",
+      "heard": "我想找个地方坐一坐",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-benchGarden|fast|"
+    },
+    {
+      "text": "能带我去买面包吗",
+      "heard": "能带我去买面包吗",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|1-s10,0-s0,0-s2"
+    },
+    {
+      "text": "我想去五楼看电影",
+      "heard": "我想去五楼看电影",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|5-s2|fast|"
+    },
+    {
+      "text": "这里有洗手间吗",
+      "heard": "这里有洗手间吗",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|1-wc|fast|"
+    },
+    {
+      "text": "去哪里能买到咖啡",
+      "heard": "去哪里能买到咖啡",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||fast|1-s11,1-s3,2-s10,5-s9"
+    },
+    {
+      "text": "我去过哪些地方",
+      "heard": "我去过哪些地方",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "list||fast|1-s3,2-s6,0-s0,1-west,0-west"
+    },
+    {
+      "text": "带我回刚才那家店",
+      "heard": "带我回刚才那家店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "我不想坐直梯",
+      "heard": "我不想坐直梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "policy||escalator|"
+    },
+    {
+      "text": "只乘扶梯",
+      "heard": "只乘扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": true,
+      "intent": "policy||escalator|"
+    },
+    {
+      "text": "去二楼书店，不坐电梯",
+      "heard": "去二楼书店不坐电梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|escalator|"
+    },
+    {
+      "text": "用时最快",
+      "heard": "用时最快",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "policy||fast|"
+    },
+    {
+      "text": "我想坐扶梯",
+      "heard": "我想坐扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "policy||escalator|"
+    },
+    {
+      "text": "可以坐扶梯",
+      "heard": "可以坐扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "policy||fast|"
+    },
+    {
+      "text": "别走扶梯",
+      "heard": "别走扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": true,
+      "intent": "policy||lift|"
+    },
+    {
+      "text": "只乘直梯",
+      "heard": "非常具体",
+      "exact": false,
+      "sameIntent": false,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "只坐扶梯",
+      "heard": "别走扶梯",
+      "exact": false,
+      "sameIntent": false,
+      "needsChoice": true,
+      "intent": "policy||lift|"
+    },
+    {
+      "text": "只走扶梯",
+      "heard": "别走扶梯",
+      "exact": false,
+      "sameIntent": false,
+      "needsChoice": true,
+      "intent": "policy||lift|"
+    },
+    {
+      "text": "我累了找个地方坐坐",
+      "heard": "国内来找个地方坐坐",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-benchGarden|fast|"
+    },
+    {
+      "text": "去花园长椅",
+      "heard": "去花园长椅",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-benchGarden|fast|"
+    },
+    {
+      "text": "找个空位",
+      "heard": "找个空位",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-benchGarden|fast|"
+    },
+    {
+      "text": "我想抓娃娃",
+      "heard": "我想抓娃娃",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-claw|fast|"
+    },
+    {
+      "text": "去五楼玩翻牌",
+      "heard": "去五楼玩翻牌",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|5-match|fast|"
+    },
+    {
+      "text": "带我去星团抓娃娃机",
+      "heard": "带我去星团抓娃娃机",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-claw|fast|"
+    },
+    {
+      "text": "去有折纸飞鸟的水池",
+      "heard": "去有折纸飞鸟的水池",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|0-west|fast|"
+    },
+    {
+      "text": "带我去有山水灯柱的地方",
+      "heard": "带我去有山水灯柱的地方",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|0-west|fast|"
+    },
+    {
+      "text": "去有金色圆环的喷泉",
+      "heard": "去有金色圆环的喷泉",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-west|fast|"
+    },
+    {
+      "text": "带我回刚才有金色圆环的喷泉",
+      "heard": "带我回刚才有金色圆环的喷泉",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-west|fast|"
+    },
+    {
+      "text": "刚才有折纸飞鸟的水池在哪一层",
+      "heard": "刚才有折纸飞鸟的水池在哪一层",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "where|0-west|fast|"
+    },
+    {
+      "text": "去三楼有蓝色环灯的花园",
+      "heard": "去三楼有蓝色环灯的花园",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|3-east|fast|"
+    },
+    {
+      "text": "去二楼那座透明的桥",
+      "heard": "去二楼那座透明的桥",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-west|fast|"
+    },
+    {
+      "text": "带我去四楼西庭玻璃连桥",
+      "heard": "带我去四楼西庭玻璃连桥",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|4-west|fast|"
+    },
+    {
+      "text": "去有飞鸟的水景，不走扶梯",
+      "heard": "去有飞鸟的水景不走扶梯",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|0-west|lift|"
+    },
+    {
+      "text": "去有铃铛标志的店",
+      "heard": "去有铃铛标志的店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "请机器人带我去有铃铛标志的店",
+      "heard": "请机器人带我去有铃铛标志的店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast||guide:join"
+    },
+    {
+      "text": "去有鲸尾图案的店",
+      "heard": "去有鲸尾图案的店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|2-s6|fast|"
+    },
+    {
+      "text": "回有铃铛商标的咖啡店",
+      "heard": "回有铃铛商标的咖啡店",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-s3|fast|"
+    },
+    {
+      "text": "带我回刚才看到金环喷泉的地方",
+      "heard": "带我回刚才看到金环喷泉的地方",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "go|1-west|fast|"
+    },
+    {
+      "text": "带我参观",
+      "heard": "带我参观",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:begin"
+    },
+    {
+      "text": "叫导游",
+      "heard": "叫导游",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:welcome"
+    },
+    {
+      "text": "导游换上蓝色披风",
+      "heard": "导游换上蓝色披风",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:manta"
+    },
+    {
+      "text": "换成银翼",
+      "heard": "换成银翼",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:alloy"
+    },
+    {
+      "text": "导游等一下",
+      "heard": "导游等一下",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "pause|||"
+    },
+    {
+      "text": "下一站",
+      "heard": "下一站",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:next"
+    },
+    {
+      "text": "结束导览",
+      "heard": "结束导览",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:dismiss"
+    },
+    {
+      "text": "介绍一下这里",
+      "heard": "介绍一下这里",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "||||guide:explain"
+    },
+    {
+      "text": "你听得到吗",
+      "heard": "你听得到吗",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "你知道现在几点吗",
+      "heard": "你知道现在几点了",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "今天天气怎么样",
+      "heard": "今天天气怎么样",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "你是谁",
+      "heard": "你说谁",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "商场人很多",
+      "heard": "乡长元很多",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "很好",
+      "heard": "可好",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "我不会点餐",
+      "heard": "我不会点单",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "我爱喝水",
+      "heard": "我爱喝水",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "结成夫妻",
+      "heard": "结成夫妻",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "今天天气真好",
+      "heard": "今天天气真好",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "这儿的灯光真亮",
+      "heard": "这的灯光见了",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "那只鸟飞得很高",
+      "heard": "那只鸟飞得很高",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "这些折纸飞鸟真好看",
+      "heard": "这些证据飞鸟真好看",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "那个金色圆环很漂亮",
+      "heard": "那个金色元还很漂亮",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "我喜欢这里的喷泉",
+      "heard": "我喜欢这里的跟前",
+      "exact": false,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    },
+    {
+      "text": "这件披风真好看",
+      "heard": "这件披风真好看",
+      "exact": true,
+      "sameIntent": true,
+      "needsChoice": false,
+      "intent": "|||"
+    }
+  ]
+}

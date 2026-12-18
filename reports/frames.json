@@ -1,0 +1,532 @@
+{
+  "engine": "Edge 159.0.4402.55",
+  "results": [
+    {
+      "scene": "入口行走",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 9.24,
+        "median": 8.1,
+        "p95": 15
+      },
+      "calls": 630,
+      "triangles": 1401754,
+      "glError": 0
+    },
+    {
+      "scene": "入口行走",
+      "density": "peak",
+      "count": 190,
+      "width": 2232,
+      "height": 1395,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 59.3,
+      "frameMs": {
+        "mean": 16.85,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 12.99,
+        "median": 11.3,
+        "p95": 21.7
+      },
+      "calls": 629,
+      "triangles": 1454509,
+      "glError": 0
+    },
+    {
+      "scene": "花园长椅",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 6.3,
+        "median": 5.7,
+        "p95": 10.3
+      },
+      "calls": 336,
+      "triangles": 930218,
+      "glError": 0
+    },
+    {
+      "scene": "西庭中庭",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 9.22,
+        "median": 8.3,
+        "p95": 14.8
+      },
+      "calls": 355,
+      "triangles": 1072838,
+      "glError": 0
+    },
+    {
+      "scene": "西庭上行",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 6.16,
+        "median": 5.8,
+        "p95": 9.3
+      },
+      "calls": 255,
+      "triangles": 774561,
+      "glError": 0
+    },
+    {
+      "scene": "东庭下行",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 6.45,
+        "median": 6.2,
+        "p95": 9.7
+      },
+      "calls": 274,
+      "triangles": 1033049,
+      "glError": 0
+    },
+    {
+      "scene": "二楼玻璃连桥",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 5.78,
+        "median": 5.1,
+        "p95": 9.1
+      },
+      "calls": 536,
+      "triangles": 1065600,
+      "glError": 0
+    },
+    {
+      "scene": "二楼俯看喷泉",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.9
+      },
+      "submissionMs": {
+        "mean": 5.57,
+        "median": 5.1,
+        "p95": 8.1
+      },
+      "calls": 175,
+      "triangles": 676620,
+      "glError": 0
+    },
+    {
+      "scene": "三楼东庭挑空",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 3.8,
+        "median": 3.6,
+        "p95": 5.5
+      },
+      "calls": 203,
+      "triangles": 747683,
+      "glError": 0
+    },
+    {
+      "scene": "四楼外廊",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.9
+      },
+      "submissionMs": {
+        "mean": 2.54,
+        "median": 2.5,
+        "p95": 3.3
+      },
+      "calls": 90,
+      "triangles": 552634,
+      "glError": 0
+    },
+    {
+      "scene": "五楼下行口",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 5.74,
+        "median": 5.2,
+        "p95": 8.5
+      },
+      "calls": 364,
+      "triangles": 908496,
+      "glError": 0
+    },
+    {
+      "scene": "地下光瀑",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 5.35,
+        "median": 5,
+        "p95": 8
+      },
+      "calls": 292,
+      "triangles": 1134617,
+      "glError": 0
+    },
+    {
+      "scene": "地下一层扶梯",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 5.14,
+        "median": 4.9,
+        "p95": 7.4
+      },
+      "calls": 255,
+      "triangles": 1111923,
+      "glError": 0
+    },
+    {
+      "scene": "星团抓娃娃",
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 3.98,
+        "median": 3.7,
+        "p95": 5.7
+      },
+      "calls": 218,
+      "triangles": 772403,
+      "glError": 0
+    },
+    {
+      "scene": "记忆翻牌",
+      "density": "peak",
+      "count": 190,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.9
+      },
+      "submissionMs": {
+        "mean": 3.9,
+        "median": 3.7,
+        "p95": 5.2
+      },
+      "calls": 236,
+      "triangles": 980184,
+      "glError": 0
+    },
+    {
+      "scene": "商场导游行走",
+      "movingGuideFrames": 180,
+      "density": "lively",
+      "count": 138,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 7.65,
+        "median": 6.7,
+        "p95": 12.7
+      },
+      "calls": 414,
+      "triangles": 1097556,
+      "glError": 0
+    },
+    {
+      "scene": "水族馆导游行走",
+      "movingGuideFrames": 180,
+      "density": "lively",
+      "count": 48,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.9
+      },
+      "submissionMs": {
+        "mean": 3.47,
+        "median": 3.1,
+        "p95": 7.8
+      },
+      "calls": 121,
+      "triangles": 406183,
+      "glError": 0
+    },
+    {
+      "scene": "远洋巨幕",
+      "density": "lively",
+      "count": 48,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 4.35,
+        "median": 4.1,
+        "p95": 6
+      },
+      "calls": 199,
+      "triangles": 1114339,
+      "glError": 0
+    },
+    {
+      "scene": "鲨影隧道",
+      "density": "peak",
+      "count": 76,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 3.03,
+        "median": 3,
+        "p95": 3.9
+      },
+      "calls": 78,
+      "triangles": 723573,
+      "glError": 0
+    },
+    {
+      "scene": "海月展厅 · 蓝光",
+      "density": "lively",
+      "count": 48,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 60,
+      "frameMs": {
+        "mean": 16.67,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "submissionMs": {
+        "mean": 3.75,
+        "median": 3.6,
+        "p95": 5.2
+      },
+      "calls": 171,
+      "triangles": 1110638,
+      "glError": 0
+    },
+    {
+      "scene": "海月展厅 · 粉光",
+      "density": "peak",
+      "count": 76,
+      "width": 1920,
+      "height": 1080,
+      "device": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 180,
+      "warm": 42,
+      "reflection": true,
+      "fps": 56.3,
+      "frameMs": {
+        "mean": 17.78,
+        "median": 16.7,
+        "p95": 33.2
+      },
+      "submissionMs": {
+        "mean": 4.12,
+        "median": 3.9,
+        "p95": 6
+      },
+      "calls": 195,
+      "triangles": 1598901,
+      "glError": 0
+    }
+  ]
+}

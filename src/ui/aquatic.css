@@ -1,0 +1,320 @@
+/* The marine HUD uses the same whale-tail symbol and exhibit colours as the
+   physical displays. The entire theme is local to this venue. */
+main.aquatic {
+  color-scheme: dark;
+  --ink: #effaff;
+  --bronze: #88e3ff;
+  --honey: #9ce8ff;
+  --sub: #b2cde2;
+  --line: #a3d3f335;
+  --wash: #6eb8f01c;
+  --deep: #041328;
+  --coral: #ffad92;
+  --pale: #d9ebfb;
+  --solid: linear-gradient(112deg, #a3edff, #63ccff);
+  --surface: linear-gradient(131deg, #0a2842e8, #05152bdc);
+  --haze: blur(16px) saturate(1.16);
+  --seam: 1px solid #b0e5ff42;
+  --depth: 0 7px 24px #010c2440, inset 0 1px #d6f7ff0f;
+  background: #061830;
+  color: var(--ink);
+  & ::selection {
+    background: #25799d;
+    color: white;
+  }
+  & button:focus-visible {
+    outline-color: var(--bronze);
+  }
+  & kbd {
+    color: var(--pale);
+    background: var(--wash);
+    border-color: var(--line);
+    border-radius: 6px;
+    box-shadow: none;
+  }
+  & input::placeholder {
+    color: #b5ccdf;
+    opacity: 1;
+  }
+  & input {
+    caret-color: #a8ebff;
+  }
+  & .glass {
+    background: var(--surface);
+    border: var(--seam);
+    box-shadow: var(--depth);
+    color: var(--ink);
+    backdrop-filter: var(--haze);
+  }
+  & button.glass:hover,
+  & .btn:hover {
+    background: #163b5bee;
+    border-color: #91ddfc9b;
+    color: white;
+  }
+  & .tour-progress {
+    display: flex;
+    gap: 5px;
+    margin: 7px 0;
+  }
+  & .tour-progress i {
+    height: 2px;
+    flex: 1;
+    border-radius: 4px;
+    background: #8cb8dc38;
+  }
+  & .tour-progress i.passed {
+    background: #7cd6ff;
+    box-shadow: 0 0 6px #7cd6ff50;
+  }
+  & .scrim {
+    background: radial-gradient(ellipse at 20% 0%, #184b7333, #000e26a3);
+    backdrop-filter: blur(6px);
+  }
+  & .modal,
+  & .marine-print {
+    background:
+      radial-gradient(ellipse at 0 -5%, #13466b8a, transparent 54%),
+      linear-gradient(136deg, #0c263efc, #06162cfb);
+    border: 1px solid #93dcff4d;
+    color: #eaf7ff;
+    box-shadow:
+      0 25px 110px #00081e88,
+      inset 0 1px #bcf2ff0d;
+  }
+  & .modal > header h2,
+  & .marine-print h2 {
+    font-size: 20px;
+    letter-spacing: 0.04em;
+  }
+  & .modal > header h2:before {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 17px;
+    vertical-align: -1px;
+    background: var(--bronze);
+    border-radius: 5px;
+    margin-right: 10px;
+  }
+  & .options,
+  & .modal-body,
+  & .place-list,
+  & .talk-log {
+    scrollbar-color: #66a6cf77 transparent;
+  }
+  & .modal .icon,
+  & .marine-print .icon {
+    border-radius: 50%;
+    color: var(--pale);
+  }
+  & .modal .btn,
+  & .marine-print footer button {
+    border-radius: 24px;
+  }
+  & .modal .primary,
+  & .marine-print footer button:last-child {
+    color: #08253f;
+    background: var(--solid);
+    font-weight: 670;
+  }
+  & .modal .primary:hover,
+  & .marine-print footer button:last-child:hover {
+    background: #b3efff;
+    color: #031733;
+  }
+  & .modal .danger {
+    background: #9c4553;
+    color: #fff3ee;
+  }
+  & .danger-link {
+    color: #ffb69e;
+  }
+  & .choices,
+  & .directory-tabs {
+    background: #000d254a;
+    border: 1px solid #9fdcff1d;
+  }
+  & .choices button[aria-pressed='true'],
+  & .directory-tabs button[aria-pressed='true'] {
+    background: #255479;
+    color: white;
+    box-shadow: inset 0 0 0 1px #6edcfb61;
+  }
+  & .switch {
+    background: #425b79;
+  }
+  & .switch.on {
+    background: #2c8bbe;
+  }
+  & .switch i {
+    box-shadow: 0 1px 5px #00143391;
+  }
+  & .keys {
+    color: #e0efff;
+  }
+  & .lookup,
+  & .talk-box form {
+    background: #020f25a1;
+    border-color: #86c4e959;
+  }
+  & .lookup:focus-within,
+  & .talk-box form:focus-within {
+    border-color: var(--bronze);
+  }
+  & .symbol {
+    background: var(--wash);
+    color: #aeebff;
+  }
+  & .symbol.exhibit {
+    border: 1px solid #70bbef49;
+  }
+  & .place-row img.arrival-photo {
+    border-color: var(--line);
+  }
+  & .trace-chart {
+    background: #04102361;
+  }
+  & .trace-chart line {
+    stroke: #5c7997;
+  }
+  & .trace-chart text {
+    fill: var(--sub);
+  }
+  & .trace-chart polyline:first-of-type {
+    stroke: #ffae91;
+  }
+  & .trace-chart polyline:last-of-type {
+    stroke: #7edfff;
+  }
+  & .chart-row span i {
+    background: #ffae91;
+  }
+  & .chart-row:last-child span i {
+    background: #7edfff;
+  }
+  & .escort-welcome {
+    background:
+      radial-gradient(ellipse at 95% -26%, #2874994f, transparent 72%),
+      linear-gradient(125deg, #153e5a, #0f2c4b);
+    border: 1px solid #76c7ff33;
+  }
+  & .armour-portrait::before {
+    background:
+      repeating-linear-gradient(119deg, transparent 0 9px, #97e1ff11 9px 11px),
+      radial-gradient(circle at 38% 40%, #57d3ff55 1%, transparent 72%);
+  }
+  & .suit-picker button {
+    background: #04122972;
+    border-color: #86d6ff40;
+    color: #cceaff;
+  }
+  & .suit-picker button:hover {
+    background: #286499;
+  }
+  & .suit-picker button[aria-pressed='true'] {
+    background: #176187;
+    border-color: #a6edff;
+    color: #f3ffff;
+    box-shadow: 0 0 8px #38b3ff30;
+  }
+  & .escort-agenda li {
+    line-height: 37px;
+  }
+  & .escort-agenda li small {
+    margin-left: auto;
+    color: var(--sub);
+    font-size: 12px;
+    font-weight: 400;
+  }
+  & .escort-agenda li svg.tide-mark {
+    width: 25px;
+    height: 25px;
+    display: block;
+  }
+  & .escort-agenda li.current em {
+    color: #0b243e;
+  }
+  & .talk-line p {
+    background: #214262;
+  }
+  & .talk-line.me p {
+    background: #226695;
+    color: #e9fbff;
+  }
+  & .route-chip {
+    background: var(--bronze);
+    color: #0b233d;
+  }
+  & .talk-quick button {
+    background: #11314d;
+    color: #dff3ff;
+    border-color: var(--line);
+  }
+  & .talk-quick button:hover {
+    background: #224e75;
+  }
+  & .collection-text strong,
+  & .marine-print .print-top {
+    color: #9be4ff;
+  }
+  & .marine-print p,
+  & .collection-text small {
+    color: var(--sub);
+  }
+  & .observation-cards button,
+  & .destinations-pair button {
+    background: #13355482;
+    border-color: #8ecfff32;
+    box-shadow: inset 0 1px #c5f8ff08;
+  }
+  & .destinations-pair button strong {
+    color: var(--coral);
+  }
+  & .destinations-pair button:last-child strong {
+    color: #99e3ff;
+  }
+  & .observation-cards button:hover,
+  & .destinations-pair button:hover {
+    border-color: #70c9f9;
+    box-shadow: 0 0 0 2px #91d7ff1f;
+  }
+  & .observation-cards button div,
+  & .subject-detail > div {
+    background: radial-gradient(ellipse at 45% 7%, #21537990, transparent 78%), #051930;
+  }
+  & .observation-cards button b {
+    color: #ecf8ff;
+  }
+  & .observations h3 {
+    color: #cbecff;
+    font-size: 14px;
+    letter-spacing: 0.045em;
+  }
+  & .observation-cards button div span {
+    color: #b4d7ed;
+  }
+  & .aim-ring.focused {
+    --aim: #ffb195;
+    outline-color: #fff0eb;
+    box-shadow: 0 0 0 3px #ff9c8242;
+  }
+  & .aim-ring.focused span {
+    color: #ffccb5;
+  }
+  & .camera-ctl button {
+    background: #e6f8ff;
+    color: #072e4e;
+    box-shadow:
+      0 0 0 2px #09243d8a,
+      0 0 0 5px #ace6ff;
+  }
+  & .camera-ctl button:hover,
+  & .optic-power button[aria-pressed='true'] {
+    background: var(--coral);
+    color: var(--deep);
+  }
+  & .render-failure {
+    background: #0b2439;
+  }
+}

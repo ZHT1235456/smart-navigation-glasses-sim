@@ -1,0 +1,136 @@
+[
+  {
+    "mode": "straight",
+    "hz": 60,
+    "frames": 720,
+    "stanceIntervals": 28,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.123366,
+    "stanceDriftM": {
+      "median": 0,
+      "p95": 0,
+      "max": 0.000077
+    },
+    "swingMps": {
+      "median": 3.290763,
+      "p95": 4.602154,
+      "max": 4.818191
+    },
+    "peakTurnRadPerSec": 0
+  },
+  {
+    "mode": "bend",
+    "hz": 60,
+    "frames": 720,
+    "stanceIntervals": 29,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.123396,
+    "stanceDriftM": {
+      "median": 0.000005,
+      "p95": 0.000085,
+      "max": 0.000085
+    },
+    "swingMps": {
+      "median": 3.380117,
+      "p95": 4.857898,
+      "max": 5.094018
+    },
+    "peakTurnRadPerSec": 1.70396
+  },
+  {
+    "mode": "stop",
+    "hz": 60,
+    "frames": 720,
+    "stanceIntervals": 24,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.123382,
+    "stanceDriftM": {
+      "median": 0,
+      "p95": 0.000065,
+      "max": 0.000065
+    },
+    "swingMps": {
+      "median": 2.112854,
+      "p95": 4.918726,
+      "max": 4.962511
+    },
+    "peakTurnRadPerSec": 0
+  },
+  {
+    "mode": "pivot",
+    "hz": 60,
+    "frames": 720,
+    "stanceIntervals": 52,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.066037,
+    "stanceDriftM": {
+      "median": 0,
+      "p95": 0.000079,
+      "max": 0.000098
+    },
+    "swingMps": {
+      "median": 1.352762,
+      "p95": 2.948714,
+      "max": 3.490123
+    },
+    "peakTurnRadPerSec": 5.340521
+  },
+  {
+    "mode": "demo",
+    "hz": 30,
+    "frames": 5077,
+    "stanceIntervals": 389,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.123396,
+    "stanceDriftM": {
+      "median": 0,
+      "p95": 0.000054,
+      "max": 0.000146
+    },
+    "swingMps": {
+      "median": 3.522594,
+      "p95": 5.980377,
+      "max": 9.568556
+    },
+    "peakTurnRadPerSec": 3.72,
+    "minViewerGapM": 1.27362
+  },
+  {
+    "mode": "aquarium",
+    "hz": 30,
+    "frames": 3298,
+    "stanceIntervals": 244,
+    "soleRangeM": [
+      0.001564,
+      0.001565
+    ],
+    "maxLiftM": 0.123395,
+    "stanceDriftM": {
+      "median": 0,
+      "p95": 0.000053,
+      "max": 0.000146
+    },
+    "swingMps": {
+      "median": 3.52577,
+      "p95": 6.203421,
+      "max": 9.023045
+    },
+    "peakTurnRadPerSec": 3.72,
+    "minViewerGapM": 1.179138
+  }
+]

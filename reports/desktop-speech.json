@@ -1,0 +1,61 @@
+{
+  "version": "1.4.0",
+  "bytes": 303941632,
+  "sha256": "5b116e82a09d35840d62ecc304db2cbe6549921ab70ecb68e916c82b987b752c",
+  "os": "Windows x64",
+  "presentation": "Tauri WebView2, 1920 × 1080, full screen, isolated test profile",
+  "method": "One run. UI times sampled from pressing V, including simulated microphone connection, playback and interface overhead. The first listening indicator, first provisional text and end-of-capture are polled, not fine-grained engine timings.",
+  "input": "Same fixtures as in tests/fixtures/mandarin. Synthetic MediaStream via Web Audio, not a physical microphone. The ASR worker fallback was not used. A separate detector worker was created for each utterance.",
+  "rows": [
+    {
+      "fixture": "cn0.wav",
+      "text": "去二楼书店",
+      "listeningMs": 610,
+      "partialMs": 3000,
+      "decodingMs": 3744,
+      "draftMs": 4545,
+      "track": "ended"
+    },
+    {
+      "fixture": "cn3.wav",
+      "text": "带我去五楼电影院不走扶梯",
+      "listeningMs": 197,
+      "partialMs": 2632,
+      "decodingMs": 5208,
+      "draftMs": 6030,
+      "track": "ended"
+    },
+    {
+      "fixture": "cn11.wav",
+      "text": "去看蓝色水母",
+      "listeningMs": 179,
+      "partialMs": 2475,
+      "decodingMs": 3635,
+      "draftMs": 4493,
+      "track": "ended"
+    }
+  ],
+  "reviewed": {
+    "cinema": "5F · 只乘直梯",
+    "bookRouteAfterConfirmation": true,
+    "tracksAfterModelTest": 3,
+    "modelTest": "检测通过 · 已识别“我现在在哪里”",
+    "closedFromWindowAction": true
+  },
+  "virtualDevice": {
+    "method": "Separate Windows desktop run with WebView2 virtual microphone and pre-granted test permission. The built-in getUserMedia implementation read the fixture. No physical device or human permission interaction was tested.",
+    "fixture": "cn3.wav",
+    "listening": true,
+    "text": "带我去五楼电影院不走扶梯",
+    "preview": "前往 5F 星栈影城 · 只乘直梯",
+    "withOngoingVoices": {
+      "input": "Same foreground, mixed with 12 s of six synthetic tracks at 10 dB as in tests/speech.spec.ts. Separate starts with a fresh test profile. The native app used the same configured device processing as normal.",
+      "draftMs": [
+        5920,
+        5671,
+        5208
+      ],
+      "sameTextAndPreview": true
+    }
+  }
+}

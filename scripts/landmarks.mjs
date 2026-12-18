@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict'
+export async function recordLandmarks({ page, shot, skip, type, travel, remembered, saved }) {
+  async function reach(floor, label, options) {
+    const p = await travel({ end: 1.68, ...options })
+    assert.equal(p.name, '西庭光瀑')
+    assert.equal((await saved()).truth.floor, floor)
+    await shot(label, 4.96)
+    await remembered(p.id)
+  }
+  await skip(1170)
+  await shot('西庭出发', 1.5)
+  await type('去有折纸飞鸟的水池，走扶梯')
+  await shot('去地下西庭', 2.06)
+  await reach(0, '灯柱、飞鸟与自动记忆', { lead: 2.44, station: '选择地下一层', ride: '扶梯' })
+  await type('去有金色圆环的喷泉')
+  await shot('同名地点，换到一楼', 2.0)
+  await reach(1, '金色圆环与喷泉', { lead: 1.98 })
+  await type('刚才有折纸飞鸟的水池在哪一层？')
+  await shot('根据到访记录问楼层', 3.2)
+  assert.ok((await page.locator('.assistant-caption').innerText()).includes('B1'))
+  await type('带我过去')
+  await shot('连续问路', 2.1)
+  await reach(0, '回到飞鸟水池')
+  await page.keyboard.press('Tab')
+  await shot('两层的到访记录', 4.18)
+  const diary = page.getByRole('dialog')
+  assert.equal(await diary.getByText('西庭光瀑', { exact: true }).count(), 2)
+  assert.equal(await diary.locator('img.arrival-photo[alt*="西庭光瀑"]').count(), 2)
+  assert.ok((await diary.innerText()).includes('2 次'))
+}
