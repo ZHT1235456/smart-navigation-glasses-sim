@@ -271,7 +271,7 @@ export function Voice({
           {s.percent === 100
             ? recording && s.secondsLeft <= 9
               ? '还可收音 ' + s.secondsLeft + ' 秒 · 说完可按 V 结束'
-              : '本机识别 · 核对后发送'
+              : '本机识别 · 说完自动处理'
             : s.percent >= 88
               ? '正在初始化离线模型…'
               : '正在加载离线模型 ' + s.percent + '%'}

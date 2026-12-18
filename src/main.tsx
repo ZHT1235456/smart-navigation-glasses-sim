@@ -447,7 +447,6 @@ function App() {
             key={sim.mode}
             sim={sim}
             ask={ask}
-            preview={parseRequest}
             quiet={quiet}
             blocked={busy || !!sim.transfer}
             typing={typing}

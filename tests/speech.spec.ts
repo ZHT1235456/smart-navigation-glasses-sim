@@ -20,7 +20,11 @@ function conversation() {
 
 // Never touch a physical microphone. Only inject the browser's stream source,
 // leaving the AudioWorklet, actual ONNX model, UI and routing unmodified.
-test.use({ launchOptions: { args: ['--enable-unsafe-swiftshader', '--use-fake-device-for-media-stream'] } })
+test.use({
+  launchOptions: {
+    args: ['--enable-unsafe-swiftshader', '--use-fake-device-for-media-stream'],
+  },
+})
 type Mock = typeof window & {
   sample:
     | 'denied'
@@ -113,7 +117,7 @@ async function setup(page: Page, initial: Mock['sample']) {
 }
 const streams = (page: Page) =>
   page.evaluate(() => (window as Mock).sources.flatMap((s) => s.getTracks().map((t) => t.readyState)))
-test('首次开口时保留语音，离线模型给出可改的预览，确认后才生成路线', async ({ page }) => {
+test('首次开口时保留语音，离线模型识别整句后直接生成路线', async ({ page }) => {
   test.setTimeout(190000)
   const external: string[] = [],
     weights: string[] = [],
@@ -141,14 +145,14 @@ test('首次开口时保留语音，离线模型给出可改的预览，确认�
     { timeout: 15000 },
   )
   await snap(page, 'voice-live')
-  await expect(input).toHaveValue('去二楼书店', { timeout: 80000 })
-  await expect(input).toBeFocused()
-  await expect(preview).toContainText('2F 折鲸书局')
-  await expect(route).toHaveCount(0)
+  await expect(page.locator('.route-summary')).toContainText('折鲸书局', {
+    timeout: 80000,
+  })
+  await expect(input).toHaveCount(0)
+  await expect(preview).toContainText('去二楼书店')
   expect(await streams(page)).toEqual(['ended'])
   await snap(page, 'voice-review')
-  await input.press('Enter')
-  await expect(route).toContainText('折鲸书局')
+
   await still(page, 740)
   const now = await saved(page)
   expect([now.truth, now.yaw, now.walked]).toEqual([initial.truth, initial.yaw, initial.walked])
@@ -157,14 +161,17 @@ test('首次开口时保留语音，离线模型给出可改的预览，确认�
     ;(window as Mock).sample = 'cinema'
   })
   await page.getByLabel('中文语音输入').click()
-  await expect(input).toHaveValue('带我去五楼电影院不走扶梯', { timeout: 48000 })
+  await expect(page.locator('.route-summary')).toContainText('星栈影城', {
+    timeout: 80000,
+  })
   await expect(preview).toContainText('直梯')
   await expect(preview).toContainText('5F')
-  await expect(route).toHaveCount(0)
+  await expect(input).toHaveCount(0)
   expect(await streams(page)).toEqual(['ended', 'ended'])
   await snap(page, 'voice-lift')
+  await page.keyboard.press('Enter')
+  await expect(page.getByLabel('发送指令')).toHaveCount(0)
   await input.fill('去雾铃咖啡')
-  await expect(preview).toContainText('雾铃咖啡')
   await input.press('Enter')
   await expect(route).toContainText('雾铃咖啡')
   expect(weights.filter((s) => s === '/speech/model.int8.onnx')).toHaveLength(1)
@@ -222,28 +229,27 @@ test('权限失败、无声和稍后授权，取消后即时释放音轨且不�
   await expect(page.locator('.route-summary')).toContainText('折鲸书局')
 })
 
-test('试音、取消预览、倒装的直梯要求和路人听写彼此独立', async ({ page }) => {
+test('试音、倒装的直梯要求和路人听写彼此独立', async ({ page }) => {
   test.setTimeout(210000)
   await prepareInputs(page)
   await setup(page, 'hear')
   const input = page.getByLabel('用自然语言导航')
   const preview = page.locator('.assistant-caption')
   await page.keyboard.press('v')
-  await expect(input).toHaveValue('你听得到吗', { timeout: 68000 })
-  await input.press('Enter')
+  await expect(preview).toContainText('你听得到吗', { timeout: 68000 })
   await expect(preview).toContainText('收到这句话')
   await expect(page.locator('.route-summary')).toHaveCount(0)
   await page.evaluate(() => {
     ;(window as Mock).sample = 'lift'
   })
   await page.keyboard.press('v')
-  await expect(input).toHaveValue('扶梯不能坐我要直梯', { timeout: 32000 })
-  await expect(preview).toContainText('只乘直梯')
-  await input.press('Escape')
+  await expect(preview).toContainText('扶梯不能坐我要直梯', { timeout: 32000 })
+  await expect(input).toHaveCount(0)
+  await page.keyboard.press('Escape')
   await page.keyboard.press('Enter')
   await expect(input).toHaveValue('')
   await input.press('Escape')
-  expect((await saved(page)).settings.policy).toBe('fast')
+  expect((await saved(page)).settings.policy).toBe('lift')
   await ask(page, '找个地方坐一坐')
   expect((await walk(page)).name).toContain('花园长椅')
   await still(page, 950)
@@ -263,14 +269,13 @@ test('试音、取消预览、倒装的直梯要求和路人听写彼此独立',
   await page.keyboard.press('v')
   await expect(chat.getByRole('meter')).toBeVisible()
   const field = chat.getByLabel('发给路人')
-  await expect(field).toHaveValue('我想抓娃娃', { timeout: 36000 })
-  await expect(field).toBeFocused()
-  await expect(input).toHaveCount(0)
-  await expect(chat.locator('.route-chip')).toHaveCount(0)
+  await expect(chat.locator('.route-chip')).toContainText('星团抓娃娃机', {
+    timeout: 38000,
+  })
+  await expect(field).toHaveCount(0)
   expect(await streams(page)).toEqual(['ended', 'ended', 'ended'])
   await snap(page, 'visitor-speech')
-  await field.press('Enter')
-  await expect(chat.locator('.route-chip')).toContainText('星团抓娃娃机', { timeout: 38000 })
+
   await expect(page.locator('.route-summary')).toHaveCount(0)
 })
 
@@ -290,16 +295,19 @@ test('模型文件不完整时明确报错并释放麦克风，重试可以恢�
   )
   await page.keyboard.press('v')
   const panel = page.locator('.soundcheck')
-  await expect(panel.getByRole('alert')).toContainText('离线模型加载失败', { timeout: 35000 })
+  await expect(panel.getByRole('alert')).toContainText('离线模型加载失败', {
+    timeout: 35000,
+  })
   expect(await streams(page)).toEqual(['ended'])
   await expect(panel.getByRole('meter')).toHaveCount(0)
   await expect(panel.getByRole('button', { name: '打字' })).toBeVisible()
   await panel.getByRole('button', { name: '重试' }).click()
   const input = page.getByLabel('用自然语言导航')
-  await expect(input).toHaveValue('去二楼书店', { timeout: 80000 })
+  await expect(page.locator('.route-summary')).toContainText('折鲸书局', {
+    timeout: 80000,
+  })
   expect(await streams(page)).toEqual(['ended', 'ended'])
-  await expect(page.locator('.route-summary')).toHaveCount(0)
-  await input.press('Escape')
+
   await expect(input).toHaveCount(0)
 })
 
@@ -307,18 +315,20 @@ test('连续人声下不需要等到静音，收音后仍保留楼层、目的�
   test.setTimeout(112000)
   await setup(page, 'crowd')
   await page.keyboard.press('v')
-  await expect(page.getByLabel('用自然语言导航')).toHaveValue('带我去五楼电影院不走扶梯', { timeout: 80000 })
+  await expect(page.locator('.route-summary')).toContainText('星栈影城', {
+    timeout: 80000,
+  })
   const stop = await page.evaluate(() => (window as Mock).stoppedAt)
   expect(stop).toBeGreaterThan(3.3)
   expect(stop).toBeLessThan(9)
   const preview = page.locator('.assistant-caption')
   await expect(preview).toContainText('5F')
-  await expect(preview).toContainText('只乘直梯')
-  await expect(page.locator('.route-summary')).toHaveCount(0)
+  await expect(preview).toContainText('直梯')
+
   expect(await streams(page)).toEqual(['ended'])
 })
 
-test('语音找店、到访后跨层说回刚才那家、切到水族馆再开口，确认前保持原地', async ({ page }) => {
+test('语音找店、到访后跨层说回刚才那家、切到水族馆再开口，出路线后保持原地', async ({ page }) => {
   test.setTimeout(320000)
   await prepareInputs(page)
   await setup(page, 'coffee')
@@ -331,11 +341,9 @@ test('语音找店、到访后跨层说回刚才那家、切到水族馆再开�
     }, sample)
     const before = await saved(page)
     await page.keyboard.press('v')
-    await expect(input).toHaveValue(text, { timeout: 65000 })
-    await expect(page.locator('.assistant-caption')).toContainText(name)
-    await expect(route).toHaveCount(0)
-    await input.press('Enter')
-    await expect(route).toContainText(name)
+    await expect(route).toContainText(name, { timeout: 65000 })
+    await expect(page.locator('.assistant-caption')).toContainText(text)
+    await expect(input).toHaveCount(0)
     await still(page, 360)
     const after = await saved(page)
     expect([after.truth, after.yaw, after.walked]).toEqual([before.truth, before.yaw, before.walked])
@@ -402,11 +410,10 @@ test('虚拟麦克风通过设备处理后，背景谈话尚未结束就完成�
     await expect(page.getByRole('meter')).toBeVisible()
     // Detection should end well before the 12 s of background speech does.
     await expect(page.getByRole('meter')).toHaveCount(0, { timeout: 9500 })
-    await expect(page.getByLabel('用自然语言导航')).toHaveValue('带我去五楼电影院不走扶梯', {
-      timeout: 65000,
+    await expect(page.locator('.route-summary')).toContainText('星栈影城', {
+      timeout: 80000,
     })
-    await expect(page.locator('.assistant-caption')).toContainText('只乘直梯')
-    await expect(page.locator('.route-summary')).toHaveCount(0)
+    await expect(page.locator('.assistant-caption')).toContainText('直梯')
   } finally {
     await browser.close()
   }
