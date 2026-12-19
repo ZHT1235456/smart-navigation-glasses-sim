@@ -1103,3 +1103,6 @@
   bottom: 13vh;
   font-size: 13px;
 }
+.assistant-caption.interpreter {width:min(425px,85vw);overflow-wrap:anywhere}
+.interpreter input,.interpreter button:not(.caption-close){color:inherit;font:inherit;background:#ffffff14;border:1px solid var(--rim);border-radius:14px;padding:5px 10px;margin:6px 6px 0 0;font-size:13px;max-width:100%}
+.interpreter input::placeholder{color:inherit;opacity:.7}

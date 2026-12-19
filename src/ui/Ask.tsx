@@ -1,3 +1,4 @@
+import Interpreter from "./Interpreter";
 import {
   useEffect,
   useLayoutEffect,
@@ -30,6 +31,7 @@ export default function Ask({
   typing,
   focus,
 }: Props) {
+  const [interpreting, interpret] = useState(false);
   const [draft, write] = useState("");
   const [last, reply] = useState<Turn>();
   const [visible, reveal] = useState(false);
@@ -70,7 +72,10 @@ export default function Ask({
     if (quiet) reveal(false);
   }, [quiet]);
   useEffect(() => {
-    if (blocked) close();
+    if (blocked) {
+      interpret(false);
+      close();
+    }
   }, [blocked]);
   useEffect(() => {
     if (!sim.memory.length) {
@@ -102,6 +107,13 @@ export default function Ask({
         e.repeat
       )
         return;
+      if (interpreting) {
+        if (e.code === "KeyL" || e.key === "Escape") {
+          e.preventDefault();
+          interpret(false);
+        }
+        return;
+      }
       if (e.key === "Escape" && (typing || visible)) {
         e.preventDefault();
         close();
@@ -111,6 +123,12 @@ export default function Ask({
         (e.target as Element).closest("input,textarea,select,[contenteditable]")
       )
         return;
+      if (e.code === "KeyL") {
+        e.preventDefault();
+        close();
+        interpret(true);
+        return;
+      }
       if (e.key === "Enter" || e.key === "/") {
         if (
           e.key === "Enter" &&
@@ -134,6 +152,11 @@ export default function Ask({
   function send(raw: string, fromVoice = false) {
     let q = raw.trim();
     if (!q || blocked || (!fromVoice && speech.busy)) return;
+    if (/^(请)?(打开|开启|开始|进入)?(实时|中英|双向)?翻译(模式)?[。！]?$/u.test(q)) {
+      close();
+      interpret(true);
+      return;
+    }
     setHeard(fromVoice ? q : "");
     const pending = ride.current;
     ride.current = "";
@@ -179,6 +202,7 @@ export default function Ask({
     }
   };
   if (blocked) return null;
+  if (interpreting) return <Interpreter exit={() => interpret(false)} />;
   return (
     <div ref={area} className="lens-ask">
       {!typing && (
@@ -186,7 +210,7 @@ export default function Ask({
           className="mic-dock"
           onClick={dictate}
           aria-label="中文语音输入"
-          title="语音问路 · V　打字 · Enter"
+          title="语音问路 · V　打字 · Enter　中英翻译 · L"
         >
           <Mic size={22} />
         </button>
